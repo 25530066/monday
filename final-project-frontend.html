@@ -34,7 +34,8 @@
       flex-wrap: nowrap;
       align-items: center;
       justify-content: space-between;
-      margin-inline: 50px;
+      
+         
     }
 
     .i a {
@@ -44,18 +45,23 @@
       text-decoration: none;
     }
 
-     
+     .j {
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      margin-inline: 50px;
+    }
 
 
 
    
-    body { padding-top: 150px; }
+    body { padding-top: 100px; }
   </style>
 </head>
 <body>
 
   <header class="position-fixed top-0 end-0 start-0 bg-white text-blue sticky-top" >
-    <hr style="border:0; border-top: 2px solid lightblue;">
+<hr style="border: 0; border-top: 3px solid #5BC0BE; margin: 0 0 5px; opacity: 1;">
       <div style="display: flex; justify-content: space-between; align-items: center;">
     <div style="display: flex; align-items: center; gap: 12px;">
     <a href="#" style="margin-left:50px;"><img src="https://plus.unsplash.com/premium_photo-1675808577247-2281dc17147a?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="logo" style="height: 48px; display: block;"></a>
@@ -313,17 +319,279 @@
 </div>
 </form>
 <br>
-<div class="i">
+<div class="i" style="gap:30px">
 <a href="#">尋找電子健康紀錄登記站</a>
 <a href="#">已獲認證可存放電子健康紀錄的醫護機構</a>
 <a href="#">特區政府或醫管局管理或控制的醫療機構</a>
+<button class="btn text-white"
+        style="background-color: #0033a0; border-color: #0033a0;" >以醫護機構可存放的電子健康紀錄類別搜尋</button>
+
 </div>
+</main>
+<hr style="border: 0; border-top: 2px solid #5BC0BE; margin: 0; opacity: 1;">
+<br>
+<br>
+<main>
+	<h3 class="text-center">參加電子健康系統（醫健通）</h3>
+	<h3 class="text-center">為你和家人提供終身的電子健康紀錄</h3>
+	<br>
+
+<div style="position: relative;">
+
+<img src="https://images.unsplash.com/photo-1542037104857-ffbb0b9155fb?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="" class="w-100 d-block object-fit-cover" style="height: 520px;">
+  
+  <div style="position: absolute; top:150px; left: 250px; width: 620px;
+              background: white; padding: 30px;">
+
+    <h2 style="margin: 0 0 12px;">你和家人</h2>
+    <p style="margin: 0 0 24px;">以電子方式儲存，讓獲授權的醫護機構，為你提供更有效率和優質的醫護服務。</p>
+
+    <div style="display: flex; gap: 12px; text-align: center;">
+
+      <a href="" style="flex: 1; text-decoration: none; color: #0033a0;">
+        <div style="width: 64px; height: 64px; margin: 0 auto 8px; border-radius: 18px;
+                    background: #F4BE38; color: #fff; font-size: 28px;
+                    display: flex; align-items: center; justify-content: center;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house-fill" viewBox="0 0 16 16">
+  <path d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L8 2.207l6.646 6.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293z"/>
+  <path d="m8 3.293 6 6V13.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5V9.293z"/>
+</svg>
+	</div>
+        如何登記
+      </a>
+
+      <a href="#" style="flex: 1; text-decoration: none; color: #0033a0;">
+        <div style="width: 64px; height: 64px; margin: 0 auto 8px; border-radius: 18px;
+                    background: #FA699E; color: #fff; font-size: 28px;
+                    display: flex; align-items: center; justify-content: center;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-check-lg" viewBox="0 0 16 16">
+  <path d="M12.736 3.97a.733.733 0 0 1 1.047 0c.286.289.29.756.01 1.05L7.88 12.01a.733.733 0 0 1-1.065.02L3.217 8.384a.757.757 0 0 1 0-1.06.733.733 0 0 1 1.047 0l3.052 3.093 5.4-6.425z"/>
+</svg></div>
+        核實身份
+      </a>
+
+      <a href="#" style="flex: 1; text-decoration: none; color: #0033a0;">
+        <div style="width: 64px; height: 64px; margin: 0 auto 8px; border-radius: 18px;
+                    background: #8E1EA2; color: #fff; font-size: 28px;
+                    display: flex; align-items: center; justify-content: center;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-hand-thumbs-up-fill" viewBox="0 0 16 16">
+  <path d="M6.956 1.745C7.021.81 7.908.087 8.864.325l.261.066c.463.116.874.456 1.012.965.22.816.533 2.511.062 4.51a10 10 0 0 1 .443-.051c.713-.065 1.669-.072 2.516.21.518.173.994.681 1.2 1.273.184.532.16 1.162-.234 1.733q.086.18.138.363c.077.27.113.567.113.856s-.036.586-.113.856c-.039.135-.09.273-.16.404.169.387.107.819-.003 1.148a3.2 3.2 0 0 1-.488.901c.054.152.076.312.076.465 0 .305-.089.625-.253.912C13.1 15.522 12.437 16 11.5 16H8c-.605 0-1.07-.081-1.466-.218a4.8 4.8 0 0 1-.97-.484l-.048-.03c-.504-.307-.999-.609-2.068-.722C2.682 14.464 2 13.846 2 13V9c0-.85.685-1.432 1.357-1.615.849-.232 1.574-.787 2.132-1.41.56-.627.914-1.28 1.039-1.639.199-.575.356-1.539.428-2.59z"/>
+</svg></div>
+        互通同意
+      </a>
+
+      <a href="#" style="flex: 1; text-decoration: none; color: #0033a0;">
+        <div style="width: 64px; height: 64px; margin: 0 auto 8px; border-radius: 18px;
+                    background: #fff; border: 2px solid #00A0A8; color: #00A0A8; font-size: 28px;
+                    display: flex; align-items: center; justify-content: center;">⋯</div>
+        更多內容
+      </a>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div style="position: relative;">
+
+<img src="https://images.unsplash.com/photo-1775947933085-30050ddad6b3?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="" class="w-100 d-block object-fit-cover" style="height: 520px;">
+  
+  <div style="position: absolute; top:150px; right: 250px; width: 620px;
+              background: white; padding: 30px;">
+
+    <h2 style="margin: 0 0 12px;">醫護機構和專業人員</h2>
+    <p style="margin: 0 0 24px;">不同醫護機構如私家醫院、診所、安老院舍和社福機構，歡迎加入。</p>
+
+    <div style="display: flex; gap: 12px; text-align: center;">
+
+      <a href="" style="flex: 1; text-decoration: none; color: #0033a0;">
+        <div style="width: 64px; height: 64px; margin: 0 auto 8px; border-radius: 18px;
+                    background: #65D0F4; color: #fff; font-size: 28px;
+                    display: flex; align-items: center; justify-content: center;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-amd" viewBox="0 0 16 16">
+  <path d="m.334 0 4.358 4.359h7.15v7.15l4.358 4.358V0zM.2 9.72l4.487-4.488v6.281h6.28L6.48 16H.2z"/>
+</svg>
+	</div>
+        如何登記
+      </a>
+
+      <a href="#" style="flex: 1; text-decoration: none; color: #0033a0;">
+        <div style="width: 64px; height: 64px; margin: 0 auto 8px; border-radius: 18px;
+                    background: #15D8B3; color: #fff; font-size: 28px;
+                    display: flex; align-items: center; justify-content: center;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-person-check-fill" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M15.854 5.146a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L12.5 7.793l2.646-2.647a.5.5 0 0 1 .708 0"/>
+  <path d="M1 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/>
+</svg></div>
+        支援病人
+      </a>
+
+      <a href="#" style="flex: 1; text-decoration: none; color: #0033a0;">
+        <div style="width: 64px; height: 64px; margin: 0 auto 8px; border-radius: 18px;
+                    background: #76C457; color: #fff; font-size: 28px;
+                    display: flex; align-items: center; justify-content: center;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-gear-fill" viewBox="0 0 16 16">
+  <path d="M9.405 1.05c-.413-1.4-2.397-1.4-2.81 0l-.1.34a1.464 1.464 0 0 1-2.105.872l-.31-.17c-1.283-.698-2.686.705-1.987 1.987l.169.311c.446.82.023 1.841-.872 2.105l-.34.1c-1.4.413-1.4 2.397 0 2.81l.34.1a1.464 1.464 0 0 1 .872 2.105l-.17.31c-.698 1.283.705 2.686 1.987 1.987l.311-.169a1.464 1.464 0 0 1 2.105.872l.1.34c.413 1.4 2.397 1.4 2.81 0l.1-.34a1.464 1.464 0 0 1 2.105-.872l.31.17c1.283.698 2.686-.705 1.987-1.987l-.169-.311a1.464 1.464 0 0 1 .872-2.105l.34-.1c1.4-.413 1.4-2.397 0-2.81l-.34-.1a1.464 1.464 0 0 1-.872-2.105l.17-.31c.698-1.283-.705-2.686-1.987-1.987l-.311.169a1.464 1.464 0 0 1-2.105-.872zM8 10.93a2.929 2.929 0 1 1 0-5.86 2.929 2.929 0 0 1 0 5.858z"/>
+</svg></div>
+        技術支援
+      </a>
+
+      <a href="#" style="flex: 1; text-decoration: none; color: #0033a0;">
+        <div style="width: 64px; height: 64px; margin: 0 auto 8px; border-radius: 18px;
+                    background: #fff; border: 2px solid #00A0A8; color: #00A0A8; font-size: 28px;
+                    display: flex; align-items: center; justify-content: center;">⋯</div>
+        更多內容
+      </a>
+
+    </div>
+  </div>
+</div>
+</main>
+<main>
+<br>
+<br>
+
+	<h3 class="text-center">什麽是醫健通</h3>
+	<h5 class="text-center">一個全港性，以病人爲本的免費電子互通平台。</h5>
+	<br>
+<div class="d-flex flex-wrap justify-content-center gap-4">
+	<div class="card" style="width: 18rem;">
+  <img src="https://plus.unsplash.com/premium_photo-1675808577247-2281dc17147a?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="card-img-top" alt="...">
+  <div class="card-body text-center">
+    <h5 class="card-title text-center"
+    style="width: fit-content; margin: 0 auto; padding-bottom: 8px;
+           border-bottom: 2px solid #ff4e33;">「醫健通+」發展</h5>
+
+    <p class="card-text text-center">將醫健通轉型為一個集合醫療數據互通、服務提供，以及流程管理功能的綜合醫療資訊基建</p>
+    <a href="#" class="btn btn-primary">了解更多</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="https://plus.unsplash.com/premium_photo-1673953509975-576678fa6710?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="card-img-top" alt="...">
+  <div class="card-body text-center">
+    <h5 class="card-title text-center"
+    style="width: fit-content; margin: 0 auto; padding-bottom: 8px;
+           border-bottom: 2px solid #ff4e33;">按職能取覽</h5>
+    <p class="card-text text-center">只有獲授權的<br>醫護專業人員才可按職能和臨床需要查閲你的紀錄</p>
+    <a href="#" class="btn btn-primary">了解更多</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="https://plus.unsplash.com/premium_photo-1661371394983-42485fed3a58?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="card-img-top" alt="...">
+  <div class="card-body text-center">
+    <h5 class="card-title text-center"
+    style="width: fit-content; margin: 0 auto; padding-bottom: 8px;
+           border-bottom: 2px solid #ff4e33;">互通同意</h5>
+    <p class="card-text">視乎你的需要<br>透過給予「互通同意」容許個別私營醫護機構取覽你的醫健通紀錄</p>
+    <a href="#" class="btn btn-primary">了解更多</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="https://images.unsplash.com/photo-1794940755592-1b49ae3ce354?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="card-img-top" alt="...">
+  <div class="card-body d-flex flex-column text-center">
+    <h5 class="card-title text-center"
+    style="width: fit-content; margin: 0 auto; padding-bottom: 8px;
+           border-bottom: 2px solid #ff4e33;">流動登記站</h5>
+    <p class="card-text text-center">我們的同事即場為你講解和登記</p>
+    <a href="#" class="btn btn-primary mt-auto align-self-center">更多登記地點</a>
+  </div>
+</div>
+</div>
+</main>
+<br>
+<br>
+<main>
+<div style="background-color: lightgray;">
+<section class="py-4">
+  <div class="container" style="max-width: 960px;">
+
+    <div class="d-flex align-items-center gap-4">
+
+      <div class="flex-shrink-0">
+        <img src="https://plus.unsplash.com/premium_photo-1676618539992-21c7d3b6df0f?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="" style="width: 200px;">
+      </div>
+
+      <div class="flex-grow-1">
+        <h3 class="mb-2"><b>如何保障你的私隱</b></h3>
+        <p class="mb-0">
+          只有得你授權的機構才能查閱，資料只會在「病人正接受其護理」和「有需要知道」的基礎上被取覽。
+        </p>
+      </div>
+
+      <div class="flex-shrink-0">
+        <a href="#" class="btn btn-primary px-4">保安及私隱</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</div>
+<br>
+<br>
+<section class="py-5">
+<div class="container">
+<h3 class="text-center"><b>醫健通參加者*</b></h3>
+<h5 class="text-center">截至2026年10月底</h5>
+<br>
+
+  
+
+
+    <div class="row g-4 align-items-center">
+
+      <div class="col-12 col-md-4">
+        <div class="d-flex align-items-center justify-content-center gap-3">
+          <img src="people.png" alt="" class="flex-shrink-0" style="height: 80px;">
+          <div class="text-start">
+            <div class="fs-1 fw-normal text-nowrap">6,610,000+</div>
+            <div class="text-secondary">市民</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <div class="d-flex align-items-center justify-content-center gap-3">
+          <img src="hospital.png" alt="" class="flex-shrink-0" style="height: 80px;">
+          <div class="text-start">
+            <div class="fs-1 fw-normal text-nowrap">4,800+</div>
+            <div class="text-secondary">醫護機構</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <div class="d-flex align-items-center justify-content-center gap-3">
+          <img src="staff.png" alt="" class="flex-shrink-0" style="height: 80px;">
+          <div class="text-start">
+            <div class="fs-1 fw-normal text-nowrap">65,700+</div>
+            <div class="text-secondary">醫護專業人員</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<div style="margin-inline: 250px;">*截至2023年11月底，申請登記醫健通的人數已達6百萬。</div>
+
+
+
+
+
+
+
+
 
 
 
 </main>
 
 
-  
+
+
+
+
+
+
+
+
+
+ 
 </body>
 </html>
