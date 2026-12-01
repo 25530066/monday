@@ -3,19 +3,14 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>誰可參加醫健通</title>
-    <link
-      rel="icon"
-      href="href="img/ehealth-logo.svg"
-    />
-
+    <title>誰可參加 - 醫健通</title>
+    <link rel="icon" href="img/ehealth/ehealth-logo.jpg" />
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
       rel="stylesheet"
       integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
       crossorigin="anonymous"
     />
-
     <style>
       .top-bt {
         width: 5em;
@@ -54,38 +49,303 @@
       body {
         padding-top: 150px;
       }
-      @media (max-width: 767px){
-      header.position-fixed.sticky-top {
-            position: static !important;
+
+      header {
+        z-index: 1000;
       }
-      body {
-        padding-top: 0;
-    }
-    header > div:first-of-type > div:nth-child(2) {
-        display: none;
-    }
-    header > div:first-of-type > div:first-child > a:first-child {
-        margin-left: 12px !important;
-    }
-    header > div:first-of-type > div:first-child > a:nth-child(2) {
-        white-space: nowrap;
-    }
-    .i {
-        flex-wrap: wrap;
-        justify-content: flex-start;
-        margin-inline: 12px;
-        gap: 8px 16px;
-    }
-    .i a {
-        white-space: normal;
-    }
-}
+      footer {
+        clear: both;
+        margin-top: 24px;
+      }
+      footer .text a {
+        color: #0750a0;
+        text-decoration: none;
+      }
+
+      .eh-page {
+        margin: 0;
+        color: #333333;
+        background-color: white;
+        font-family: Arial, "Microsoft JhengHei", sans-serif;
+        font-size: 16px;
+        line-height: 1.6;
+      }
+      .eh-page p {
+        margin-top: 8px;
+        margin-bottom: 12px;
+      }
+      .eh-page button {
+        font-family: inherit;
+        font-size: 14px;
+        opacity: 1;
+      }
+      .eh-clear {
+        clear: both;
+      }
+      .eh-header {
+        padding: 8px 3% 0;
+        border-top: 3px solid #63aab5;
+      }
+      .eh-logo {
+        float: left;
+        color: #174d71;
+        font-size: 24px;
+      }
+      .eh-logo img {
+        width: 75px;
+        vertical-align: middle;
+        margin-right: 12px;
+      }
+      .eh-tools {
+        float: right;
+        margin-top: 14px;
+        font-size: 14px;
+      }
+      .eh-menu {
+        padding-top: 8px;
+        padding-bottom: 8px;
+      }
+      .eh-menu span {
+        display: inline-block;
+        margin-right: 26px;
+        padding: 8px 0;
+        color: #233b50;
+      }
+      .eh-menu .eh-active {
+        border-bottom: 2px solid #b46658;
+      }
+      .eh-menu button {
+        float: right;
+        margin-top: 5px;
+      }
+      .eh-button {
+        display: inline-block;
+        padding: 5px 13px;
+        border: 0;
+        border-radius: 3px;
+        background-color: #0750a0;
+        color: white;
+        font-size: 14px;
+        line-height: 1.5;
+        text-decoration: none;
+      }
+      .eh-banner {
+        height: 180px;
+        background-color: #edf7fa;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: auto 180px;
+      }
+      .eh-container {
+        width: 90%;
+        max-width: 1140px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .eh-banner h1 {
+        margin: 0;
+        padding-top: 63px;
+        font-size: 30px;
+        font-weight: normal;
+        color: #18212b;
+      }
+      .eh-tabs {
+        background-color: #074596;
+        text-align: center;
+        padding-top: 4px;
+      }
+      .eh-tabs span {
+        display: inline-block;
+        padding: 9px 12px;
+        color: white;
+      }
+      .eh-tabs .eh-current {
+        background-color: white;
+        color: #234c7e;
+        border-radius: 4px 4px 0 0;
+      }
+      .eh-actions {
+        margin: 10px 0 18px;
+        text-align: right;
+      }
+      .eh-actions button {
+        border: 0;
+        background-color: white;
+        color: #8b6651;
+      }
+      .eh-blue {
+        color: #3f689a;
+      }
+      .eh-page h2 {
+        font-size: 24px;
+        font-weight: normal;
+      }
+      .eh-hotline {
+        width: 76%;
+        margin-top: 36px;
+        margin-bottom: 30px;
+        padding: 24px 2%;
+        background-color: #edf5f7;
+      }
+      .eh-phone-icon {
+        float: left;
+        margin-right: 18px;
+        padding: 12px;
+        border-radius: 15px;
+        background-color: #00a7b6;
+        color: white;
+        font-size: 24px;
+      }
+      .eh-phone-text {
+        float: left;
+      }
+      .eh-phone-text h2 {
+        margin: 0 0 8px;
+        font-size: 22px;
+      }
+      .eh-phone-text p {
+        margin: 0;
+      }
+      .eh-number {
+        margin-left: 20px;
+        color: #27568d;
+        font-size: 26px;
+      }
+      .eh-contact {
+        float: right;
+        padding: 10px 0 10px 16px;
+        border-left: 1px solid #bbcbd1;
+        color: #3f689a;
+        font-size: 14px;
+      }
+      .eh-back {
+        margin: 12px 3%;
+        text-align: right;
+        font-size: 13px;
+        color: #27568d;
+      }
+      .eh-footer {
+        padding: 24px 3%;
+        border-top: 4px solid #234d96;
+        background-color: #fafafa;
+        font-size: 13px;
+      }
+      .eh-footer-left {
+        float: left;
+      }
+      .eh-footer-right {
+        float: right;
+      }
+
+      .eh-banner {
+        background-image: url("img/ehealth/who-can-join-desktop.jpg");
+      }
+      .eh-card {
+        float: left;
+        width: 48.5%;
+      }
+      .eh-card-right {
+        float: right;
+      }
+      .eh-card-box {
+        border: 1px solid #d3d3d3;
+        border-radius: 3px;
+      }
+      .eh-card img {
+        display: block;
+        width: 100%;
+        border-bottom: 1px solid #dddddd;
+      }
+      .eh-card-content {
+        min-height: 165px;
+        padding: 15px 20px;
+      }
+      .eh-card h2 {
+        display: inline-block;
+        margin: 0 0 8px;
+        padding-bottom: 4px;
+        border-bottom: 2px solid #cc8577;
+        font-size: 19px;
+      }
+      .eh-card p {
+        font-size: 15px;
+      }
+
+      @media (max-width: 760px) {
+        .eh-logo,
+        .eh-tools,
+        .eh-phone-text,
+        .eh-contact,
+        .eh-footer-left,
+        .eh-footer-right {
+          float: none;
+        }
+        .eh-tools {
+          margin-bottom: 10px;
+        }
+        .eh-menu span {
+          margin-right: 14px;
+        }
+        .eh-menu button {
+          float: none;
+        }
+        .eh-tabs span {
+          padding: 6px 8px;
+        }
+        .eh-hotline {
+          width: auto;
+        }
+        .eh-contact {
+          margin-top: 14px;
+          padding-left: 0;
+          border: 0;
+        }
+        .eh-phone-text {
+          margin-left: 78px;
+        }
+        .eh-number {
+          display: block;
+          margin-left: 0;
+          font-size: 22px;
+        }
+        .eh-card,
+        .eh-document {
+          float: none;
+          width: 100%;
+          margin-bottom: 20px;
+        }
+        .eh-card-content,
+        .eh-document-content {
+          min-height: 0;
+        }
+        .eh-step,
+        .eh-gift {
+          width: 50%;
+          min-height: 190px;
+        }
+        .eh-setup img {
+          width: 65px;
+          height: 65px;
+        }
+        .eh-setup-text {
+          margin-left: 82px;
+        }
+      }
+
+      .eh-page,
+      .eh-page * {
+        box-sizing: content-box;
+      }
+      .eh-page h2 {
+        line-height: 1.5;
+      }
+      .eh-page button:disabled {
+        opacity: 1;
+      }
     </style>
   </head>
   <body>
-    <header
-      class="position-fixed top-0 end-0 start-0 bg-white text-blue sticky-top"
-    >
+    <header class="position-fixed top-0 end-0 start-0 bg-white text-blue">
       <hr
         style="
           border: 0;
@@ -102,16 +362,14 @@
         "
       >
         <div style="display: flex; align-items: center; gap: 12px">
-          <a href="#" style="margin-left: 50px"
+          <a style="margin-left: 50px"
             ><img
-              src="img/ehealth-logo.svg"
+              src="https://plus.unsplash.com/premium_photo-1675808577247-2281dc17147a?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
               alt="logo"
               style="height: 48px; display: block"
           /></a>
-          <a
-            href="#"
-            style="text-decoration: none; font-size: 1.75rem; color: inherit"
-            >電子健康系統</a
+          <a style="text-decoration: none; font-size: 1.75rem; color: inherit"
+            >原子健康系統</a
           >
         </div>
 
@@ -119,60 +377,183 @@
           style="display: flex; align-items: center; gap: 8px"
           class="margin"
         >
-          <a href="#" class="top-bt">文字大小</a>
-          <a href="#" class="top-bt" style="width: 3em">Eng</a>
+          <a class="top-bt">文字大小</a>
+          <a class="top-bt" style="width: 3em">Eng</a>
           <span>|</span>
-          <a href="#" class="top-bt" style="width: 3em">简体</a>
+          <a class="top-bt" style="width: 3em">简体</a>
           <input type="text" placeholder="搜尋🔍" class="top-bt" />
         </div>
       </div>
       <div class="i margin">
-        <a href="">什麽是醫健通</a>
-        <a href="who-can-join.html">你和家人</a >
-        <a href="">醫護機構和專業人員</a>
-        <a href="items.html">醫健通流動應用程式</a >
-        <a href="">最新消息</a>
-        <a href="">聯絡我們</a>
-        <a href="" style="padding-left: 80px"
+        <a>什麽是醫健通</a>
+        <a>你和家人</a>
+        <a>醫護機構和專業人員</a>
+        <a>醫健通流動應用程式</a>
+        <a>最新消息</a>
+        <a>聯絡我們</a>
+        <a style="padding-left: 80px"
           ><button type="button" class="btn btn-primary">立刻登記</button></a
         >
       </div>
     </header>
-    <main class="container">
-      <h1 class="mb-4">誰可參加醫健通？</h1>
-      <p class="lead">
-        市民、合資格醫護機構及醫護專業人員都可以按各自的條件參加醫健通。
-      </p>
-      <!-- Eligibility groups -->
-      <div class="row g-4 mt-2">
-        <div class="col-md-6">
-          <div class="card h-100 shadow-sm">
-            <img src="img/family.png" class="card-img-top" alt="家庭插圖" style="height: 180px; object-fit: contain;">
-            <div class="card-body">
-              <h2 class="h4 card-title">你和家人</h2>
-              <p class="card-text">
-                任何持有有效身份證明文件的人士，均可加入醫健通。
+    <div class="eh-page">
+      <div class="eh-banner">
+        <div class="eh-container">
+          <h1>誰可參加</h1>
+        </div>
+      </div>
+      <div class="eh-tabs">
+        <span>概覽</span>
+        <span>「醫健通+」發展</span>
+        <span class="eh-current">誰可參加</span>
+        <span>好處</span>
+        <span>可互通資料</span>
+        <span>取覽限制</span>
+        <span>保安及私隱</span>
+        <span>條例</span>
+        <span>我們的團隊</span>
+      </div>
+      <div class="eh-container">
+        <div class="eh-actions">
+          <button type="button" disabled>分享</button>
+          <button type="button" disabled>列印</button>
+        </div>
+        <div class="eh-card">
+          <div class="eh-card-box">
+            <img
+              src="img/ehealth/you-and-family-graphic.png"
+              alt="你和家人插圖"
+            />
+            <div class="eh-card-content">
+              <h2>你和家人</h2>
+              <p>
+                任何持有有效<span class="eh-blue">身份證明文件</span
+                >的人士，均可加入醫健通。
               </p>
+              <button type="button" class="eh-button" disabled>
+                如何登記？
+              </button>
             </div>
           </div>
         </div>
-        <div class="col-md-6">
-          <div class="card h-100 shadow-sm">
-            <img src="img/healthcare.png" class="card-img-top" alt="醫護人員插圖" style="height: 180px; object-fit: contain;">
-            <div class="card-body">
-              <h2 class="h4 card-title">醫護機構和醫護專業人員</h2>
-              <p class="card-text">
-                持有有效證明文件的合資格醫護機構可以加入醫健通。持有有效專業登記的醫護專業人員，可向其服務的機構申請開設帳戶。
+        <div class="eh-card eh-card-right">
+          <div class="eh-card-box">
+            <img
+              src="img/ehealth/organization-graphic.png"
+              alt="醫護人員插圖"
+            />
+            <div class="eh-card-content">
+              <h2>醫護機構和醫護專業人員</h2>
+              <p>
+                任何持有有效證明文件的<span class="eh-blue">合資格醫護機構</span
+                >，均可加入醫健通。
               </p>
+              <p>
+                持有有效專業登記的<span class="eh-blue">醫護專業人員</span
+                >，可向其服務的醫護機構申請開設醫健通帳戶。
+              </p>
+              <a href="item-detail.html" class="eh-button">如何登記？</a>
+            </div>
+          </div>
+        </div>
+        <div class="eh-clear"></div>
+        <div class="eh-hotline">
+          <div class="eh-phone-icon">Tel</div>
+          <div class="eh-phone-text">
+            <h2>查詢熱線</h2>
+            <p>市民<span class="eh-number">(852) 3467 6300</span></p>
+            <p>醫護人員<span class="eh-number">(852) 3467 6230</span></p>
+          </div>
+          <div class="eh-contact">其他聯絡方法</div>
+          <div class="eh-clear"></div>
+        </div>
+      </div>
+      <div class="eh-back">返回頁頂</div>
+    </div>
+
+    <footer>
+      <div class="margin">
+        <hr />
+        <div class="container-fluid">
+          <div class="row">
+            <div class="container details">
+              <div style="float: left">
+                <div class="icons">
+                  <a>
+                    <img
+                      src="https://plus.unsplash.com/premium_photo-1711134826471-437ee57e8455?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                      alt="電子健康紀錄互通系統獲2017香港資訊及通訊科技獎"
+                      title="電子健康紀錄互通系統獲2017香港資訊及通訊科技獎"
+                      style="height: 60px; width: auto; object-fit: contain"
+                  /></a>
+                  <a target="_blank" rel="noopener noreferrer">
+                    <img
+                      src="https://images.unsplash.com/photo-1655199798186-23a85b12c4e4?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                      alt="電子健康紀錄互通系統獲亞太資訊及通訊科技大獎"
+                      title="電子健康紀錄互通系統獲亞太資訊及通訊科技大獎"
+                      style="height: 60px; width: auto; object-fit: contain"
+                  /></a>
+                  <a target="_blank" rel="noopener noreferrer">
+                    <img
+                      src="https://images.unsplash.com/photo-1683117927786-f146451082fb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                      alt="互通系統獲國際資訊及通訊科技奬項"
+                      title="互通系統獲國際資訊及通訊科技奬項"
+                      style="height: 60px; width: auto; object-fit: contain"
+                  /></a>
+                </div>
+              </div>
+              <div style="float: right">
+                <div class="icons">
+                  <a target="_blank" rel="noopener noreferrer">
+                    <img
+                      src="https://images.unsplash.com/photo-1612810806695-30f7a8258391?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                      alt="符合萬維網聯盟有關無障礙網頁設計指引中2.1AA級別的要求"
+                      title="符合萬維網聯盟有關無障礙網頁設計指引中2.1AA級別的要求"
+                      style="height: 60px; width: auto; object-fit: contain"
+                  /></a>
+                  <a>
+                    <img
+                      src="https://plus.unsplash.com/premium_photo-1666739387996-2a45b0a5dab7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                      alt="醫健通助理 - 健仔"
+                      title="醫健通助理 - 健仔"
+                      style="height: 60px; width: auto; object-fit: contain"
+                  /></a>
+                  <a target="_blank" rel="noopener noreferrer">
+                    <img
+                      src="https://images.unsplash.com/photo-1611606063065-ee7946f0787a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                      alt="香港品牌 - 亞洲國際都會"
+                      title="香港品牌 - 亞洲國際都會"
+                      style="height: 60px; width: auto; object-fit: contain"
+                    />
+                  </a>
+                </div>
+              </div>
+
+              <div style="clear: both"></div>
+            </div>
+            <div style="clear: both"></div>
+            <br />
+            <hr class="my-3" />
+          </div>
+          <div class="row p-2">
+            <div class="container details footermenu">
+              <div style="float: left">
+                <div class="text">
+                  2020 醫健通 | <a>重要告示</a> | <a>私隱政策</a> |
+                  <a>網頁指南</a>
+                </div>
+              </div>
+              <div style="float: right">
+                <div class="text" id="lastmodify_box">
+                  修訂日期: 2026年11月5日
+                </div>
+              </div>
+
+              <div style="clear: both"></div>
             </div>
           </div>
         </div>
       </div>
-    </main>
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
-      crossorigin="anonymous"
-    ></script>
+    </footer>
   </body>
 </html>
