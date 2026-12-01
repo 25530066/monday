@@ -1,222 +1,103 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>ehell</title>
-    <link
-      rel="icon"
-      href="https://plus.unsplash.com/premium_photo-1673953509975-576678fa6710?w=700&auto=format&fit=crop&q=60"
-    />
+<!DOCTYPE html>
+<html lang="zh-Hant">
 
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
-      crossorigin="anonymous"
-    />
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ehell</title>
+  <link rel="icon"
+    href="https://plus.unsplash.com/premium_photo-1673953509975-576678fa6710?w=700&auto=format&fit=crop&q=60">
 
-    <style>
-      :root {
-        --brand: #0033a0;
-        --navy: #021250;
-        --teal: #5bc0be;
-        --orange: #ff4e33;
-      }
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 
-      .brand-link,
-      .nav-link-plain {
-        color: var(--navy);
-        text-decoration: none;
-      }
+  <style>
+    .top-bt {
+      width: 5em;
+      height: 2.2em;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      border: 0;
+      background: none;
+      color: black;
+      text-decoration: none;
+      font: inherit;
+      cursor: pointer;
+    }
 
-      .nav-link-plain {
-        white-space: nowrap;
-      }
+    .margin {
+      margin-inline: 50px;
+    }
 
-      .top-bt {
-        min-width: 3em;
-        height: 2.2em;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        padding: 0 0.4em;
-        border: 0;
-        background: none;
-        color: #000;
-        text-decoration: none;
-        font: inherit;
-        cursor: pointer;
-      }
+    .i {
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      justify-content: space-between;
 
-      #carouselExampleInterval .carousel-item img {
-        width: 100%;
-        height: 220px;
-        object-fit: cover;
-        object-position: center 20%;
-      }
 
-      @media (min-width: 576px) {
-        #carouselExampleInterval .carousel-item img {
-          height: 340px;
-        }
-      }
+    }
 
-      @media (min-width: 992px) {
-        #carouselExampleInterval .carousel-item img {
-          height: 520px;
-        }
-      }
+    .i a {
+      text-decoration: none;
+    }
 
-      .hero-wrap {
-        position: relative;
-      }
+    .j {
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      margin-inline: 50px;
+    }
 
-      .hero-img {
-        width: 100%;
-        display: block;
-        height: 240px;
-        object-fit: cover;
-      }
+    #carouselExampleInterval .carousel-item img {
+      width: 100%;
+      height: 520px;
+      object-fit: cover;
+      object-position: center 20%;
+    }
 
-      .hero-card {
-        background: #fff;
-        padding: 20px;
-      }
 
-      @media (min-width: 768px) {
-        .hero-img {
-          height: 340px;
-        }
-        .hero-card {
-          padding: 24px;
-        }
-      }
+    #logoCarousel .carousel-indicators {
+      bottom: -25px;
+      z-index: 10;
+    }
 
-      @media (min-width: 992px) {
-        .hero-img {
-          height: 520px;
-        }
+    .haha {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px 30px;
+    }
 
-        .hero-card {
-          position: absolute;
-          top: 50%;
-          transform: translateY(-50%);
-          width: 46%;
-          max-width: 620px;
-          padding: 30px;
-        }
+    .haha a {
+      color: #021250;
+      text-decoration: none;
+      white-space: nowrap;
+    }
 
-        .hero-card-start {
-          left: 6%;
-        }
-        .hero-card-end {
-          right: 6%;
-        }
-      }
 
-      .hero-icon {
-        width: 56px;
-        height: 56px;
-        margin: 0 auto 8px;
-        border-radius: 18px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 24px;
-      }
 
-      @media (min-width: 992px) {
-        .hero-icon {
-          width: 64px;
-          height: 64px;
-          font-size: 28px;
-        }
-      }
 
-      .card-title-line {
-        width: fit-content;
-        margin: 0 auto 1rem;
-        padding-bottom: 8px;
-        border-bottom: 2px solid var(--orange);
-      }
 
-      .stat-icon {
-        height: 60px;
-      }
 
-      @media (min-width: 992px) {
-        .stat-icon {
-          height: 80px;
-        }
-      }
 
-      .brand-icon {
-        width: 44px;
-        height: 44px;
-      }
 
-      @media (min-width: 992px) {
-        .brand-icon {
-          width: 70px;
-          height: 70px;
-        }
-      }
+    body {
+      padding-top: 100px;
+    }
+  </style>
+</head>
 
-      #logoCarousel .carousel-indicators {
-        bottom: -25px;
-        z-index: 10;
-      }
+<body>
 
-      .footer-logo {
-        height: 40px;
-        width: auto;
-        object-fit: contain;
-      }
-
-      @media (min-width: 992px) {
-        .footer-logo {
-          height: 60px;
-        }
-      }
-
-      .link-row {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: space-between;
-        gap: 16px 30px;
-      }
-
-      .link-row a {
-        color: var(--navy);
-        text-decoration: none;
-      }
-    </style>
-  </head>
-
-  <body>
-    <header class="site-header bg-white sticky-top">
-      <hr
-        style="
-          border: 0;
-          border-top: 3px solid var(--teal);
-          margin: 0 0 5px;
-          opacity: 1;
-        "
-      />
-
-      <div
-        class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 py-2"
-      >
+  <header class="position-fixed top-0 end-0 start-0 bg-white text-blue sticky-top">
+    <hr style="border: 0; border-top: 3px solid #5BC0BE; margin: 0 0 5px; opacity: 1;">
+    <div class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 py-2">
         <div class="d-flex align-items-center gap-3">
-          <a href="#"
-            ><img
-              src="https://plus.unsplash.com/premium_photo-1675808577247-2281dc17147a?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-              alt="logo"
-              class="d-block"
-              style="height: 48px"
-          /></a>
+          <a href="#"><img src="https://plus.unsplash.com/premium_photo-1675808577247-2281dc17147a?w=700&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="logo" class="d-block" style="height: 48px"></a>
           <a href="#" class="brand-link fs-4">原子健康系統</a>
         </div>
 
@@ -225,84 +106,67 @@
           <a href="#" class="top-bt">Eng</a>
           <span>|</span>
           <a href="#" class="top-bt">简体</a>
-          <input
-            type="text"
-            placeholder="搜尋🔍"
-            class="top-bt border rounded px-2 w-auto"
-          />
+          <input type="text" placeholder="搜尋🔍" class="top-bt border rounded px-2 w-auto">
         </div>
       </div>
-
-      <nav
-        class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 pb-2"
-      >
+    <nav class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 pb-2">
         <div class="d-flex flex-wrap gap-3">
-          <a href="#" class="nav-link-plain">什麽是醫健通</a>
-          <a href="#" class="nav-link-plain">你和家人</a>
-          <a href="#" class="nav-link-plain">醫護機構和專業人員</a>
-          <a href="#" class="nav-link-plain">醫健通流動應用程式</a>
-          <a href="#" class="nav-link-plain">最新消息</a>
-          <a href="#" class="nav-link-plain">聯絡我們</a>
+          <a href="#" class="white-space: nowrap;">什麽是醫健通</a>
+          <a href="#" class="white-space: nowrap;">你和家人</a>
+          <a href="#" class="white-space: nowrap;">醫護機構和專業人員</a>
+          <a href="#" class="white-space: nowrap;">醫健通流動應用程式</a>
+          <a href="#" class="white-space: nowrap;">最新消息</a>
+          <a href="#" class="white-space: nowrap;">聯絡我們</a>
         </div>
         <a href="#" class="btn btn-primary">立刻登記</a>
       </nav>
-    </header>
 
-    <div
-      id="carouselExampleInterval"
-      class="carousel slide"
-      data-bs-ride="carousel"
-    >
-      <div class="carousel-inner">
-        <div class="carousel-item active" data-bs-interval="1500">
-          <img
-            src="https://media.istockphoto.com/id/2217159727/photo/group-of-medical-students-walking-in-the-corridor-at-the-hospital.webp?a=1&b=1&s=612x612&w=0&k=20&c=5yvk9tvdtTuE4AeEZmvoJPcxqqtvXUKilx5PcXjYlHU="
-            class="d-block w-100"
-            alt="..."
-          />
-        </div>
-        <div class="carousel-item" data-bs-interval="1500">
-          <img
-            src="https://media.istockphoto.com/id/1413603540/photo/doctor-researcher-or-scientist-browsing-the-internet-on-a-tablet-for-information-while.webp?a=1&b=1&s=612x612&w=0&k=20&c=3gR1O1ouJJr5dleMv2nnisjvpjcyjlMvrEesiltJjtk="
-            class="d-block w-100"
-            alt="..."
-          />
-        </div>
-        <div class="carousel-item" data-bs-interval="1500">
-          <img
-            src="https://media.istockphoto.com/id/2262800119/photo/middle-aged-woman-being-examined-by-a-doctor.webp?a=1&b=1&s=612x612&w=0&k=20&c=1mLbsEhNb9G9qY6zEAmdrQZ9rzOKzZ7UXL63xgv9aqU="
-            class="d-block w-100"
-            alt="..."
-          />
-        </div>
+
+  </header>
+
+
+
+
+
+
+  <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active" data-bs-interval="1500">
+        <img
+          src="https://media.istockphoto.com/id/2217159727/photo/group-of-medical-students-walking-in-the-corridor-at-the-hospital.webp?a=1&b=1&s=612x612&w=0&k=20&c=5yvk9tvdtTuE4AeEZmvoJPcxqqtvXUKilx5PcXjYlHU="
+          class="d-block w-100" alt="...">
       </div>
-      <button
-        class="carousel-control-prev"
-        type="button"
-        data-bs-target="#carouselExampleInterval"
-        data-bs-slide="prev"
-      >
-        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Previous</span>
-      </button>
-      <button
-        class="carousel-control-next"
-        type="button"
-        data-bs-target="#carouselExampleInterval"
-        data-bs-slide="next"
-      >
-        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Next</span>
-      </button>
+      <div class="carousel-item" data-bs-interval="1500">
+        <img
+          src="https://media.istockphoto.com/id/1413603540/photo/doctor-researcher-or-scientist-browsing-the-internet-on-a-tablet-for-information-while.webp?a=1&b=1&s=612x612&w=0&k=20&c=3gR1O1ouJJr5dleMv2nnisjvpjcyjlMvrEesiltJjtk="
+          class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item" data-bs-interval="1500">
+        <img
+          src="https://media.istockphoto.com/id/2262800119/photo/middle-aged-woman-being-examined-by-a-doctor.webp?a=1&b=1&s=612x612&w=0&k=20&c=1mLbsEhNb9G9qY6zEAmdrQZ9rzOKzZ7UXL63xgv9aqU="
+          class="d-block w-100" alt="...">
+      </div>
     </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
 
-    <main style="background-color: lightblue">
-      <div class="container py-4">
-        <button
-          type="button"
-          class="border-0 bg-transparent fw-normal p-0"
-          style="width: 150px; height: 40px; font: inherit; cursor: pointer"
-        >
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"></script>
+
+  <main style="background-color: lightblue; padding: 20px 0;">
+    <div class="container py-4">
+        <button type="button" class="border-0 bg-transparent fw-normal p-0" style="width: 150px; height: 40px; font: inherit; cursor: pointer">
           搜尋醫護機構
         </button>
 
@@ -318,93 +182,55 @@
 
         <form class="row g-2 g-lg-3 align-items-center mt-3">
           <div class="col-12 col-lg-4">
-            <input
-              type="text"
-              class="form-control"
-              placeholder="尋找診所，醫院或其他醫護機構"
-            />
+            <input type="text" class="form-control" placeholder="尋找診所，醫院或其他醫護機構">
           </div>
 
           <div class="col-6 col-lg-3">
             <div class="dropdown w-100">
-              <button
-                class="btn btn-light border dropdown-toggle w-100 d-flex justify-content-between align-items-center"
-                type="button"
-                data-bs-toggle="dropdown"
-                data-bs-auto-close="outside"
-                aria-expanded="false"
-              >
+              <button class="btn btn-light border dropdown-toggle w-100 d-flex justify-content-between align-items-center" type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
                 <span>醫護機構類別</span>
               </button>
 
               <ul class="dropdown-menu p-1 w-100">
                 <li>
                   <label class="dropdown-item d-flex align-items-center gap-2">
-                    <input
-                      class="form-check-input m-0"
-                      type="checkbox"
-                      value="衞生署"
-                    />
+                    <input class="form-check-input m-0" type="checkbox" value="衞生署">
                     <span>衞生署</span>
                   </label>
                 </li>
                 <li>
                   <label class="dropdown-item d-flex align-items-center gap-2">
-                    <input
-                      class="form-check-input m-0"
-                      type="checkbox"
-                      value="醫院管理局"
-                    />
+                    <input class="form-check-input m-0" type="checkbox" value="醫院管理局">
                     <span>醫院管理局</span>
                   </label>
                 </li>
                 <li>
                   <label class="dropdown-item d-flex align-items-center gap-2">
-                    <input
-                      class="form-check-input m-0"
-                      type="checkbox"
-                      value="基層醫療署"
-                    />
+                    <input class="form-check-input m-0" type="checkbox" value="基層醫療署">
                     <span>基層醫療署</span>
                   </label>
                 </li>
                 <li>
                   <label class="dropdown-item d-flex align-items-center gap-2">
-                    <input
-                      class="form-check-input m-0"
-                      type="checkbox"
-                      value="香港中醫醫院"
-                    />
+                    <input class="form-check-input m-0" type="checkbox" value="香港中醫醫院">
                     <span>香港中醫醫院</span>
                   </label>
                 </li>
                 <li>
                   <label class="dropdown-item d-flex align-items-center gap-2">
-                    <input
-                      class="form-check-input m-0"
-                      type="checkbox"
-                      value="中醫診所暨教研中心"
-                    />
+                    <input class="form-check-input m-0" type="checkbox" value="中醫診所暨教研中心">
                     <span>中醫診所暨教研中心</span>
                   </label>
                 </li>
                 <li>
                   <label class="dropdown-item d-flex align-items-center gap-2">
-                    <input
-                      class="form-check-input m-0"
-                      type="checkbox"
-                      value="私家醫院"
-                    />
+                    <input class="form-check-input m-0" type="checkbox" value="私家醫院">
                     <span>私家醫院</span>
                   </label>
                 </li>
                 <li>
                   <label class="dropdown-item d-flex align-items-center gap-2">
-                    <input
-                      class="form-check-input m-0"
-                      type="checkbox"
-                      value="私家診所及其他"
-                    />
+                    <input class="form-check-input m-0" type="checkbox" value="私家診所及其他">
                     <span>私家診所及其他</span>
                   </label>
                 </li>
@@ -414,84 +240,42 @@
 
           <div class="col-6 col-lg-3">
             <div class="dropdown w-100">
-              <button
-                class="btn btn-light border dropdown-toggle w-100 d-flex align-items-center"
-                type="button"
-                data-bs-toggle="dropdown"
-                data-bs-auto-close="outside"
-                aria-expanded="false"
-              >
+              <button class="btn btn-light border dropdown-toggle w-100 d-flex align-items-center" type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
                 <span class="flex-grow-1 text-center">地區</span>
               </button>
 
-              <div
-                class="dropdown-menu p-0"
-                style="min-width: 16rem; max-height: 440px; overflow-y: auto"
-              >
+              <div class="dropdown-menu p-0" style="min-width: 16rem; max-height: 440px; overflow-y: auto">
                 <div class="dropdown-item-text text-center fw-bold">地區</div>
 
                 <div class="px-3 py-2 bg-light">
                   <div class="form-check mb-0">
-                    <input
-                      class="form-check-input"
-                      type="checkbox"
-                      id="g-hk"
-                      data-group="hk"
-                    />
-                    <label class="form-check-label fw-bold" for="g-hk"
-                      >香港</label
-                    >
+                    <input class="form-check-input" type="checkbox" id="g-hk" data-group="hk">
+                    <label class="form-check-label fw-bold" for="g-hk">香港</label>
                   </div>
                 </div>
                 <div class="px-3 py-2">
                   <div class="row row-cols-2 row-cols-sm-3 g-2">
                     <div class="col">
                       <div class="form-check mb-0">
-                        <input
-                          class="form-check-input"
-                          type="checkbox"
-                          id="d-cw"
-                          data-child="hk"
-                          value="中西區"
-                        />
-                        <label class="form-check-label" for="d-cw"
-                          >中西區</label
-                        >
+                        <input class="form-check-input" type="checkbox" id="d-cw" data-child="hk" value="中西區">
+                        <label class="form-check-label" for="d-cw">中西區</label>
                       </div>
                     </div>
                     <div class="col">
                       <div class="form-check mb-0">
-                        <input
-                          class="form-check-input"
-                          type="checkbox"
-                          id="d-e"
-                          data-child="hk"
-                          value="東區"
-                        />
+                        <input class="form-check-input" type="checkbox" id="d-e" data-child="hk" value="東區">
                         <label class="form-check-label" for="d-e">東區</label>
                       </div>
                     </div>
                     <div class="col">
                       <div class="form-check mb-0">
-                        <input
-                          class="form-check-input"
-                          type="checkbox"
-                          id="d-s"
-                          data-child="hk"
-                          value="南區"
-                        />
+                        <input class="form-check-input" type="checkbox" id="d-s" data-child="hk" value="南區">
                         <label class="form-check-label" for="d-s">南區</label>
                       </div>
                     </div>
                     <div class="col">
                       <div class="form-check mb-0">
-                        <input
-                          class="form-check-input"
-                          type="checkbox"
-                          id="d-wc"
-                          data-child="hk"
-                          value="灣仔"
-                        />
+                        <input class="form-check-input" type="checkbox" id="d-wc" data-child="hk" value="灣仔">
                         <label class="form-check-label" for="d-wc">灣仔</label>
                       </div>
                     </div>
@@ -500,85 +284,40 @@
 
                 <div class="px-3 py-2 bg-light">
                   <div class="form-check mb-0">
-                    <input
-                      class="form-check-input"
-                      type="checkbox"
-                      id="g-kln"
-                      data-group="kln"
-                    />
-                    <label class="form-check-label fw-bold" for="g-kln"
-                      >九龍</label
-                    >
+                    <input class="form-check-input" type="checkbox" id="g-kln" data-group="kln">
+                    <label class="form-check-label fw-bold" for="g-kln">九龍</label>
                   </div>
                 </div>
                 <div class="px-3 py-2">
                   <div class="row row-cols-2 row-cols-sm-3 g-2">
                     <div class="col">
                       <div class="form-check mb-0">
-                        <input
-                          class="form-check-input"
-                          type="checkbox"
-                          id="k-kc"
-                          data-child="kln"
-                          value="九龍城"
-                        />
-                        <label class="form-check-label" for="k-kc"
-                          >九龍城</label
-                        >
+                        <input class="form-check-input" type="checkbox" id="k-kc" data-child="kln" value="九龍城">
+                        <label class="form-check-label" for="k-kc">九龍城</label>
                       </div>
                     </div>
                     <div class="col">
                       <div class="form-check mb-0">
-                        <input
-                          class="form-check-input"
-                          type="checkbox"
-                          id="k-kt"
-                          data-child="kln"
-                          value="觀塘"
-                        />
+                        <input class="form-check-input" type="checkbox" id="k-kt" data-child="kln" value="觀塘">
                         <label class="form-check-label" for="k-kt">觀塘</label>
                       </div>
                     </div>
                     <div class="col">
                       <div class="form-check mb-0">
-                        <input
-                          class="form-check-input"
-                          type="checkbox"
-                          id="k-ssp"
-                          data-child="kln"
-                          value="深水埗"
-                        />
-                        <label class="form-check-label" for="k-ssp"
-                          >深水埗</label
-                        >
+                        <input class="form-check-input" type="checkbox" id="k-ssp" data-child="kln" value="深水埗">
+                        <label class="form-check-label" for="k-ssp">深水埗</label>
                       </div>
                     </div>
                     <div class="col">
                       <div class="form-check mb-0">
-                        <input
-                          class="form-check-input"
-                          type="checkbox"
-                          id="k-wts"
-                          data-child="kln"
-                          value="黃大仙"
-                        />
-                        <label class="form-check-label" for="k-wts"
-                          >黃大仙</label
-                        >
+                        <input class="form-check-input" type="checkbox" id="k-wts" data-child="kln" value="黃大仙">
+                        <label class="form-check-label" for="k-wts">黃大仙</label>
                       </div>
                     </div>
                     <div class="col">
                       <div class="form-check mb-0">
-                        <input
-                          class="form-check-input"
-                          type="checkbox"
-                          id="k-ytm"
-                          data-child="kln"
-                          value="油尖旺"
-                        />
-                        <label class="form-check-label" for="k-ytm"
-                          >油尖旺</label
-                        >
+                        <input class="form-check-input" type="checkbox" id="k-ytm" data-child="kln" value="油尖旺">
+                        <label class="form-check-label" for="k-ytm">油尖旺</label>
                       </div>
                     </div>
                   </div>
@@ -586,143 +325,64 @@
 
                 <div class="px-3 py-2 bg-light">
                   <div class="form-check mb-0">
-                    <input
-                      class="form-check-input"
-                      type="checkbox"
-                      id="g-nt"
-                      data-group="nt"
-                    />
-                    <label class="form-check-label fw-bold" for="g-nt"
-                      >新界</label
-                    >
+                    <input class="form-check-input" type="checkbox" id="g-nt" data-group="nt">
+                    <label class="form-check-label fw-bold" for="g-nt">新界</label>
                   </div>
                 </div>
                 <div class="px-3 py-2">
                   <div class="row row-cols-2 row-cols-sm-3 g-2">
                     <div class="col">
                       <div class="form-check mb-0">
-                        <input
-                          class="form-check-input"
-                          type="checkbox"
-                          id="n-island"
-                          data-child="nt"
-                          value="離島"
-                        />
-                        <label class="form-check-label" for="n-island"
-                          >離島</label
-                        >
+                        <input class="form-check-input" type="checkbox" id="n-island" data-child="nt" value="離島">
+                        <label class="form-check-label" for="n-island">離島</label>
                       </div>
                     </div>
                     <div class="col">
                       <div class="form-check mb-0">
-                        <input
-                          class="form-check-input"
-                          type="checkbox"
-                          id="n-kwai"
-                          data-child="nt"
-                          value="葵青"
-                        />
-                        <label class="form-check-label" for="n-kwai"
-                          >葵青</label
-                        >
+                        <input class="form-check-input" type="checkbox" id="n-kwai" data-child="nt" value="葵青">
+                        <label class="form-check-label" for="n-kwai">葵青</label>
                       </div>
                     </div>
                     <div class="col">
                       <div class="form-check mb-0">
-                        <input
-                          class="form-check-input"
-                          type="checkbox"
-                          id="n-north"
-                          data-child="nt"
-                          value="北區"
-                        />
-                        <label class="form-check-label" for="n-north"
-                          >北區</label
-                        >
+                        <input class="form-check-input" type="checkbox" id="n-north" data-child="nt" value="北區">
+                        <label class="form-check-label" for="n-north">北區</label>
                       </div>
                     </div>
                     <div class="col">
                       <div class="form-check mb-0">
-                        <input
-                          class="form-check-input"
-                          type="checkbox"
-                          id="n-saikung"
-                          data-child="nt"
-                          value="西貢"
-                        />
-                        <label class="form-check-label" for="n-saikung"
-                          >西貢</label
-                        >
+                        <input class="form-check-input" type="checkbox" id="n-saikung" data-child="nt" value="西貢">
+                        <label class="form-check-label" for="n-saikung">西貢</label>
                       </div>
                     </div>
                     <div class="col">
                       <div class="form-check mb-0">
-                        <input
-                          class="form-check-input"
-                          type="checkbox"
-                          id="n-shatin"
-                          data-child="nt"
-                          value="沙田"
-                        />
-                        <label class="form-check-label" for="n-shatin"
-                          >沙田</label
-                        >
+                        <input class="form-check-input" type="checkbox" id="n-shatin" data-child="nt" value="沙田">
+                        <label class="form-check-label" for="n-shatin">沙田</label>
                       </div>
                     </div>
                     <div class="col">
                       <div class="form-check mb-0">
-                        <input
-                          class="form-check-input"
-                          type="checkbox"
-                          id="n-taipo"
-                          data-child="nt"
-                          value="大埔"
-                        />
-                        <label class="form-check-label" for="n-taipo"
-                          >大埔</label
-                        >
+                        <input class="form-check-input" type="checkbox" id="n-taipo" data-child="nt" value="大埔">
+                        <label class="form-check-label" for="n-taipo">大埔</label>
                       </div>
                     </div>
                     <div class="col">
                       <div class="form-check mb-0">
-                        <input
-                          class="form-check-input"
-                          type="checkbox"
-                          id="n-tsuen"
-                          data-child="nt"
-                          value="荃灣"
-                        />
-                        <label class="form-check-label" for="n-tsuen"
-                          >荃灣</label
-                        >
+                        <input class="form-check-input" type="checkbox" id="n-tsuen" data-child="nt" value="荃灣">
+                        <label class="form-check-label" for="n-tsuen">荃灣</label>
                       </div>
                     </div>
                     <div class="col">
                       <div class="form-check mb-0">
-                        <input
-                          class="form-check-input"
-                          type="checkbox"
-                          id="n-tuen"
-                          data-child="nt"
-                          value="屯門"
-                        />
-                        <label class="form-check-label" for="n-tuen"
-                          >屯門</label
-                        >
+                        <input class="form-check-input" type="checkbox" id="n-tuen" data-child="nt" value="屯門">
+                        <label class="form-check-label" for="n-tuen">屯門</label>
                       </div>
                     </div>
                     <div class="col">
                       <div class="form-check mb-0">
-                        <input
-                          class="form-check-input"
-                          type="checkbox"
-                          id="n-yuen"
-                          data-child="nt"
-                          value="元朗"
-                        />
-                        <label class="form-check-label" for="n-yuen"
-                          >元朗</label
-                        >
+                        <input class="form-check-input" type="checkbox" id="n-yuen" data-child="nt" value="元朗">
+                        <label class="form-check-label" for="n-yuen">元朗</label>
                       </div>
                     </div>
                   </div>
@@ -732,11 +392,7 @@
           </div>
 
           <div class="col-12 col-lg-2 d-grid">
-            <button
-              type="submit"
-              class="btn text-white"
-              style="background-color: #0033a0; border-color: #0033a0"
-            >
+            <button type="submit" class="btn text-white" style="background-color: #0033a0; border-color: #0033a0">
               搜索🔍
             </button>
           </div>
@@ -746,966 +402,620 @@
           <a href="#">尋找電子健康紀錄登記站</a>
           <a href="#">已獲認證可存放電子健康紀錄的醫護機構</a>
           <a href="#">特區政府或醫管局管理或控制的醫療機構</a>
-          <button
-            class="btn text-white ms-auto"
-            style="background-color: #0033a0; border-color: #0033a0"
-          >
+          <button class="btn text-white ms-auto" style="background-color: #0033a0; border-color: #0033a0">
             以醫護機構可存放的電子健康紀錄類別搜尋
           </button>
         </div>
       </div>
-    </main>
-    <hr
-      style="border: 0; border-top: 2px solid #5bc0be; margin: 0; opacity: 1"
-    />
-    <br />
-    <br />
-    <main>
-      <h3 class="text-center">參加電子健康系統（醫健通）</h3>
-      <h3 class="text-center">為你和家人提供終身的電子健康紀錄</h3>
-      <br />
+  </main>
+  <hr style="border: 0; border-top: 2px solid #5BC0BE; margin: 0; opacity: 1;">
+  <br>
+  <br>
+  <main>
+    <h3 class="text-center">參加電子健康系統（醫健通）</h3>
+    <h3 class="text-center">為你和家人提供終身的電子健康紀錄</h3>
+    <br>
 
-      <div class="hero-wrap mb-4 mb-lg-5">
+    <div style="position: relative;">
+
+      <img
+        src="https://images.unsplash.com/photo-1542037104857-ffbb0b9155fb?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        alt="" class="w-100 d-block object-fit-cover" style="height: 520px;">
+
+      <div style="position: absolute; top:150px; left: 250px; width: 620px;
+              background: white; padding: 30px;">
+
+        <h2 style="margin: 0 0 12px;">你和家人</h2>
+        <p style="margin: 0 0 24px;">以電子方式儲存，讓獲授權的醫護機構，為你提供更有效率和優質的醫護服務。</p>
+
+        <div style="display: flex; gap: 12px; text-align: center;">
+
+          <a href="" style="flex: 1; text-decoration: none; color: #0033a0;">
+            <div style="width: 64px; height: 64px; margin: 0 auto 8px; border-radius: 18px;
+                    background: #F4BE38; color: #fff; font-size: 28px;
+                    display: flex; align-items: center; justify-content: center;"><svg
+                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house-fill"
+                viewBox="0 0 16 16">
+                <path
+                  d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L8 2.207l6.646 6.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293z" />
+                <path d="m8 3.293 6 6V13.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5V9.293z" />
+              </svg>
+            </div>
+            如何登記
+          </a>
+
+          <a href="#" style="flex: 1; text-decoration: none; color: #0033a0;">
+            <div style="width: 64px; height: 64px; margin: 0 auto 8px; border-radius: 18px;
+                    background: #FA699E; color: #fff; font-size: 28px;
+                    display: flex; align-items: center; justify-content: center;"><svg
+                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-check-lg"
+                viewBox="0 0 16 16">
+                <path
+                  d="M12.736 3.97a.733.733 0 0 1 1.047 0c.286.289.29.756.01 1.05L7.88 12.01a.733.733 0 0 1-1.065.02L3.217 8.384a.757.757 0 0 1 0-1.06.733.733 0 0 1 1.047 0l3.052 3.093 5.4-6.425z" />
+              </svg></div>
+            核實身份
+          </a>
+
+          <a href="#" style="flex: 1; text-decoration: none; color: #0033a0;">
+            <div style="width: 64px; height: 64px; margin: 0 auto 8px; border-radius: 18px;
+                    background: #8E1EA2; color: #fff; font-size: 28px;
+                    display: flex; align-items: center; justify-content: center;"><svg
+                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                class="bi bi-hand-thumbs-up-fill" viewBox="0 0 16 16">
+                <path
+                  d="M6.956 1.745C7.021.81 7.908.087 8.864.325l.261.066c.463.116.874.456 1.012.965.22.816.533 2.511.062 4.51a10 10 0 0 1 .443-.051c.713-.065 1.669-.072 2.516.21.518.173.994.681 1.2 1.273.184.532.16 1.162-.234 1.733q.086.18.138.363c.077.27.113.567.113.856s-.036.586-.113.856c-.039.135-.09.273-.16.404.169.387.107.819-.003 1.148a3.2 3.2 0 0 1-.488.901c.054.152.076.312.076.465 0 .305-.089.625-.253.912C13.1 15.522 12.437 16 11.5 16H8c-.605 0-1.07-.081-1.466-.218a4.8 4.8 0 0 1-.97-.484l-.048-.03c-.504-.307-.999-.609-2.068-.722C2.682 14.464 2 13.846 2 13V9c0-.85.685-1.432 1.357-1.615.849-.232 1.574-.787 2.132-1.41.56-.627.914-1.28 1.039-1.639.199-.575.356-1.539.428-2.59z" />
+              </svg></div>
+            互通同意
+          </a>
+
+          <a href="#" style="flex: 1; text-decoration: none; color: #0033a0;">
+            <div style="width: 64px; height: 64px; margin: 0 auto 8px; border-radius: 18px;
+                    background: #fff; border: 2px solid #00A0A8; color: #00A0A8; font-size: 28px;
+                    display: flex; align-items: center; justify-content: center;">⋯</div>
+            更多內容
+          </a>
+        </div>
+      </div>
+    </div>
+
+
+
+
+    <div style="position: relative;">
+
+      <img
+        src="https://images.unsplash.com/photo-1775947933085-30050ddad6b3?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        alt="" class="w-100 d-block object-fit-cover" style="height: 520px;">
+
+      <div style="position: absolute; top:150px; right: 250px; width: 620px;
+              background: white; padding: 30px;">
+
+        <h2 style="margin: 0 0 12px;">醫護機構和專業人員</h2>
+        <p style="margin: 0 0 24px;">不同醫護機構如私家醫院、診所、安老院舍和社福機構，歡迎加入。</p>
+
+        <div style="display: flex; gap: 12px; text-align: center;">
+
+          <a href="" style="flex: 1; text-decoration: none; color: #0033a0;">
+            <div style="width: 64px; height: 64px; margin: 0 auto 8px; border-radius: 18px;
+                    background: #65D0F4; color: #fff; font-size: 28px;
+                    display: flex; align-items: center; justify-content: center;"><svg
+                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-amd"
+                viewBox="0 0 16 16">
+                <path d="m.334 0 4.358 4.359h7.15v7.15l4.358 4.358V0zM.2 9.72l4.487-4.488v6.281h6.28L6.48 16H.2z" />
+              </svg>
+            </div>
+            如何登記
+          </a>
+
+          <a href="#" style="flex: 1; text-decoration: none; color: #0033a0;">
+            <div style="width: 64px; height: 64px; margin: 0 auto 8px; border-radius: 18px;
+                    background: #15D8B3; color: #fff; font-size: 28px;
+                    display: flex; align-items: center; justify-content: center;"><svg
+                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                class="bi bi-person-check-fill" viewBox="0 0 16 16">
+                <path fill-rule="evenodd"
+                  d="M15.854 5.146a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L12.5 7.793l2.646-2.647a.5.5 0 0 1 .708 0" />
+                <path d="M1 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+              </svg></div>
+            支援病人
+          </a>
+
+          <a href="#" style="flex: 1; text-decoration: none; color: #0033a0;">
+            <div style="width: 64px; height: 64px; margin: 0 auto 8px; border-radius: 18px;
+                    background: #76C457; color: #fff; font-size: 28px;
+                    display: flex; align-items: center; justify-content: center;"><svg
+                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-gear-fill"
+                viewBox="0 0 16 16">
+                <path
+                  d="M9.405 1.05c-.413-1.4-2.397-1.4-2.81 0l-.1.34a1.464 1.464 0 0 1-2.105.872l-.31-.17c-1.283-.698-2.686.705-1.987 1.987l.169.311c.446.82.023 1.841-.872 2.105l-.34.1c-1.4.413-1.4 2.397 0 2.81l.34.1a1.464 1.464 0 0 1 .872 2.105l-.17.31c-.698 1.283.705 2.686 1.987 1.987l.311-.169a1.464 1.464 0 0 1 2.105.872l.1.34c.413 1.4 2.397 1.4 2.81 0l.1-.34a1.464 1.464 0 0 1 2.105-.872l.31.17c1.283.698 2.686-.705 1.987-1.987l-.169-.311a1.464 1.464 0 0 1 .872-2.105l.34-.1c1.4-.413 1.4-2.397 0-2.81l-.34-.1a1.464 1.464 0 0 1-.872-2.105l.17-.31c.698-1.283-.705-2.686-1.987-1.987l-.311.169a1.464 1.464 0 0 1-2.105-.872zM8 10.93a2.929 2.929 0 1 1 0-5.86 2.929 2.929 0 0 1 0 5.858z" />
+              </svg></div>
+            技術支援
+          </a>
+
+          <a href="#" style="flex: 1; text-decoration: none; color: #0033a0;">
+            <div style="width: 64px; height: 64px; margin: 0 auto 8px; border-radius: 18px;
+                    background: #fff; border: 2px solid #00A0A8; color: #00A0A8; font-size: 28px;
+                    display: flex; align-items: center; justify-content: center;">⋯</div>
+            更多內容
+          </a>
+
+        </div>
+      </div>
+    </div>
+  </main>
+  <main>
+    <br>
+    <br>
+
+    <h3 class="text-center">什麽是醫健通</h3>
+    <h5 class="text-center">一個全港性，以病人爲本的免費電子互通平台。</h5>
+    <br>
+    <div class="d-flex flex-wrap justify-content-center gap-4">
+      <div class="card" style="width: 18rem;">
         <img
-          src="https://images.unsplash.com/photo-1542037104857-ffbb0b9155fb?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-          alt=""
-          class="hero-img"
-        />
+          src="https://plus.unsplash.com/premium_photo-1675808577247-2281dc17147a?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+          class="card-img-top" alt="...">
+        <div class="card-body text-center">
+          <h5 class="card-title text-center" style="width: fit-content; margin: 0 auto; padding-bottom: 8px;
+           border-bottom: 2px solid #ff4e33;">「醫健通+」發展</h5>
 
-        <div class="hero-card hero-card-start">
-          <h2 style="margin: 0 0 12px">你和家人</h2>
-          <p style="margin: 0 0 24px">
-            以電子方式儲存，讓獲授權的醫護機構，為你提供更有效率和優質的醫護服務。
-          </p>
-
-          <div class="d-flex gap-2 gap-lg-3 text-center">
-            <a href="#" style="flex: 1; text-decoration: none; color: #0033a0">
-              <div class="hero-icon" style="background: #f4be38; color: #fff">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="16"
-                  height="16"
-                  fill="currentColor"
-                  class="bi bi-house-fill"
-                  viewBox="0 0 16 16"
-                >
-                  <path
-                    d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L8 2.207l6.646 6.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293z"
-                  />
-                  <path
-                    d="m8 3.293 6 6V13.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5V9.293z"
-                  />
-                </svg>
-              </div>
-              如何登記
-            </a>
-
-            <a href="#" style="flex: 1; text-decoration: none; color: #0033a0">
-              <div class="hero-icon" style="background: #fa699e; color: #fff">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="16"
-                  height="16"
-                  fill="currentColor"
-                  class="bi bi-check-lg"
-                  viewBox="0 0 16 16"
-                >
-                  <path
-                    d="M12.736 3.97a.733.733 0 0 1 1.047 0c.286.289.29.756.01 1.05L7.88 12.01a.733.733 0 0 1-1.065.02L3.217 8.384a.757.757 0 0 1 0-1.06.733.733 0 0 1 1.047 0l3.052 3.093 5.4-6.425z"
-                  />
-                </svg>
-              </div>
-              核實身份
-            </a>
-
-            <a href="#" style="flex: 1; text-decoration: none; color: #0033a0">
-              <div class="hero-icon" style="background: #8e1ea2; color: #fff">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="16"
-                  height="16"
-                  fill="currentColor"
-                  class="bi bi-hand-thumbs-up-fill"
-                  viewBox="0 0 16 16"
-                >
-                  <path
-                    d="M6.956 1.745C7.021.81 7.908.087 8.864.325l.261.066c.463.116.874.456 1.012.965.22.816.533 2.511.062 4.51a10 10 0 0 1 .443-.051c.713-.065 1.669-.072 2.516.21.518.173.994.681 1.2 1.273.184.532.16 1.162-.234 1.733q.086.18.138.363c.077.27.113.567.113.856s-.036.586-.113.856c-.039.135-.09.273-.16.404.169.387.107.819-.003 1.148a3.2 3.2 0 0 1-.488.901c.054.152.076.312.076.465 0 .305-.089.625-.253.912C13.1 15.522 12.437 16 11.5 16H8c-.605 0-1.07-.081-1.466-.218a4.8 4.8 0 0 1-.97-.484l-.048-.03c-.504-.307-.999-.609-2.068-.722C2.682 14.464 2 13.846 2 13V9c0-.85.685-1.432 1.357-1.615.849-.232 1.574-.787 2.132-1.41.56-.627.914-1.28 1.039-1.639.199-.575.356-1.539.428-2.59z"
-                  />
-                </svg>
-              </div>
-              互通同意
-            </a>
-
-            <a href="#" style="flex: 1; text-decoration: none; color: #0033a0">
-              <div
-                class="hero-icon"
-                style="
-                  background: #fff;
-                  border: 2px solid #00a0a8;
-                  color: #00a0a8;
-                "
-              >
-                ⋯
-              </div>
-              更多內容
-            </a>
-          </div>
+          <p class="card-text text-center">將醫健通轉型為一個集合醫療數據互通、服務提供，以及流程管理功能的綜合醫療資訊基建</p>
+          <a href="#" class="btn btn-primary">了解更多</a>
         </div>
       </div>
-
-      <div class="hero-wrap mb-4 mb-lg-5">
+      <div class="card" style="width: 18rem;">
         <img
-          src="https://images.unsplash.com/photo-1775947933085-30050ddad6b3?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-          alt=""
-          class="hero-img"
-        />
-
-        <div class="hero-card hero-card-end">
-          <h2 style="margin: 0 0 12px">醫護機構和專業人員</h2>
-          <p style="margin: 0 0 24px">
-            不同醫護機構如私家醫院、診所、安老院舍和社福機構，歡迎加入。
-          </p>
-
-          <div class="d-flex gap-2 gap-lg-3 text-center">
-            <a href="#" style="flex: 1; text-decoration: none; color: #0033a0">
-              <div class="hero-icon" style="background: #65d0f4; color: #fff">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="16"
-                  height="16"
-                  fill="currentColor"
-                  class="bi bi-amd"
-                  viewBox="0 0 16 16"
-                >
-                  <path
-                    d="m.334 0 4.358 4.359h7.15v7.15l4.358 4.358V0zM.2 9.72l4.487-4.488v6.281h6.28L6.48 16H.2z"
-                  />
-                </svg>
-              </div>
-              如何登記
-            </a>
-
-            <a href="#" style="flex: 1; text-decoration: none; color: #0033a0">
-              <div class="hero-icon" style="background: #15d8b3; color: #fff">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="16"
-                  height="16"
-                  fill="currentColor"
-                  class="bi bi-person-check-fill"
-                  viewBox="0 0 16 16"
-                >
-                  <path
-                    fill-rule="evenodd"
-                    d="M15.854 5.146a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L12.5 7.793l2.646-2.647a.5.5 0 0 1 .708 0"
-                  />
-                  <path
-                    d="M1 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6"
-                  />
-                </svg>
-              </div>
-              支援病人
-            </a>
-
-            <a href="#" style="flex: 1; text-decoration: none; color: #0033a0">
-              <div class="hero-icon" style="background: #76c457; color: #fff">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="16"
-                  height="16"
-                  fill="currentColor"
-                  class="bi bi-gear-fill"
-                  viewBox="0 0 16 16"
-                >
-                  <path
-                    d="M9.405 1.05c-.413-1.4-2.397-1.4-2.81 0l-.1.34a1.464 1.464 0 0 1-2.105.872l-.31-.17c-1.283-.698-2.686.705-1.987 1.987l.169.311c.446.82.023 1.841-.872 2.105l-.34.1c-1.4.413-1.4 2.397 0 2.81l.34.1a1.464 1.464 0 0 1 .872 2.105l-.17.31c-.698 1.283.705 2.686 1.987 1.987l.311-.169a1.464 1.464 0 0 1 2.105.872l.1.34c.413 1.4 2.397 1.4 2.81 0l.1-.34a1.464 1.464 0 0 1 2.105-.872l.31.17c1.283.698 2.686-.705 1.987-1.987l-.169-.311a1.464 1.464 0 0 1 .872-2.105l.34-.1c1.4-.413 1.4-2.397 0-2.81l-.34-.1a1.464 1.464 0 0 1-.872-2.105l.17-.31c.698-1.283-.705-2.686-1.987-1.987l-.311.169a1.464 1.464 0 0 1-2.105-.872zM8 10.93a2.929 2.929 0 1 1 0-5.86 2.929 2.929 0 0 1 0 5.858z"
-                  />
-                </svg>
-              </div>
-              技術支援
-            </a>
-
-            <a href="#" style="flex: 1; text-decoration: none; color: #0033a0">
-              <div
-                class="hero-icon"
-                style="
-                  background: #fff;
-                  border: 2px solid #00a0a8;
-                  color: #00a0a8;
-                "
-              >
-                ⋯
-              </div>
-              更多內容
-            </a>
-          </div>
+          src="https://plus.unsplash.com/premium_photo-1673953509975-576678fa6710?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+          class="card-img-top" alt="...">
+        <div class="card-body text-center">
+          <h5 class="card-title text-center" style="width: fit-content; margin: 0 auto; padding-bottom: 8px;
+           border-bottom: 2px solid #ff4e33;">按職能取覽</h5>
+          <p class="card-text text-center">只有獲授權的<br>醫護專業人員才可按職能和臨床需要查閲你的紀錄</p>
+          <a href="#" class="btn btn-primary">了解更多</a>
         </div>
       </div>
-    </main>
-    <main>
-      <br />
-      <br />
-
-      <h3 class="text-center">什麽是醫健通</h3>
-      <h5 class="text-center">一個全港性，以病人爲本的免費電子互通平台。</h5>
-      <br />
-      <div class="container">
-        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
-          <div class="col">
-            <div class="card h-100">
-              <img
-                src="https://plus.unsplash.com/premium_photo-1675808577247-2281dc17147a?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                class="card-img-top"
-                alt="..."
-              />
-              <div class="card-body d-flex flex-column text-center">
-                <h5 class="card-title card-title-line">「醫健通+」發展</h5>
-                <p class="card-text">
-                  將醫健通轉型為一個集合醫療數據互通、服務提供，以及流程管理功能的綜合醫療資訊基建
-                </p>
-                <a href="#" class="btn btn-primary mt-auto align-self-center"
-                  >了解更多</a
-                >
-              </div>
-            </div>
-          </div>
-
-          <div class="col">
-            <div class="card h-100">
-              <img
-                src="https://plus.unsplash.com/premium_photo-1673953509975-576678fa6710?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                class="card-img-top"
-                alt="..."
-              />
-              <div class="card-body d-flex flex-column text-center">
-                <h5 class="card-title card-title-line">按職能取覽</h5>
-                <p class="card-text">
-                  只有獲授權的醫護專業人員才可按職能和臨床需要查閲你的紀錄
-                </p>
-                <a href="#" class="btn btn-primary mt-auto align-self-center"
-                  >了解更多</a
-                >
-              </div>
-            </div>
-          </div>
-
-          <div class="col">
-            <div class="card h-100">
-              <img
-                src="https://plus.unsplash.com/premium_photo-1661371394983-42485fed3a58?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                class="card-img-top"
-                alt="..."
-              />
-              <div class="card-body d-flex flex-column text-center">
-                <h5 class="card-title card-title-line">互通同意</h5>
-                <p class="card-text">
-                  視乎你的需要，透過給予「互通同意」容許個別私營醫護機構取覽你的醫健通紀錄
-                </p>
-                <a href="#" class="btn btn-primary mt-auto align-self-center"
-                  >了解更多</a
-                >
-              </div>
-            </div>
-          </div>
-
-          <div class="col">
-            <div class="card h-100">
-              <img
-                src="https://images.unsplash.com/photo-1794940755592-1b49ae3ce354?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                class="card-img-top"
-                alt="..."
-              />
-              <div class="card-body d-flex flex-column text-center">
-                <h5 class="card-title card-title-line">流動登記站</h5>
-                <p class="card-text">我們的同事即場為你講解和登記</p>
-                <a href="#" class="btn btn-primary mt-auto align-self-center"
-                  >更多登記地點</a
-                >
-              </div>
-            </div>
-          </div>
+      <div class="card" style="width: 18rem;">
+        <img
+          src="https://plus.unsplash.com/premium_photo-1661371394983-42485fed3a58?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+          class="card-img-top" alt="...">
+        <div class="card-body text-center">
+          <h5 class="card-title text-center" style="width: fit-content; margin: 0 auto; padding-bottom: 8px;
+           border-bottom: 2px solid #ff4e33;">互通同意</h5>
+          <p class="card-text">視乎你的需要<br>透過給予「互通同意」容許個別私營醫護機構取覽你的醫健通紀錄</p>
+          <a href="#" class="btn btn-primary">了解更多</a>
         </div>
       </div>
-    </main>
-    <br />
-    <br />
-    <main>
-      <div class="bg-light">
-        <section class="py-4">
-          <div class="container">
-            <div class="row g-4 align-items-center text-center text-md-start">
-              <div class="col-12 col-md-3">
-                <img
-                  src="https://plus.unsplash.com/premium_photo-1676618539992-21c7d3b6df0f?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                  alt=""
-                  class="img-fluid mx-auto d-block"
-                  style="max-width: 200px"
-                />
-              </div>
-
-              <div class="col-12 col-md-6">
-                <h3 class="h4 fw-bold mb-2">如何保障你的私隱</h3>
-                <p class="mb-0">
-                  只有得你授權的機構才能查閱，資料只會在「病人正接受其護理」和「有需要知道」的基礎上被取覽。
-                </p>
-              </div>
-
-              <div class="col-12 col-md-3 text-center text-md-end">
-                <a href="#" class="btn btn-primary px-4">保安及私隱</a>
-              </div>
-            </div>
-          </div>
-        </section>
+      <div class="card" style="width: 18rem;">
+        <img
+          src="https://images.unsplash.com/photo-1794940755592-1b49ae3ce354?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+          class="card-img-top" alt="...">
+        <div class="card-body d-flex flex-column text-center">
+          <h5 class="card-title text-center" style="width: fit-content; margin: 0 auto; padding-bottom: 8px;
+           border-bottom: 2px solid #ff4e33;">流動登記站</h5>
+          <p class="card-text text-center">我們的同事即場為你講解和登記</p>
+          <a href="#" class="btn btn-primary mt-auto align-self-center">更多登記地點</a>
+        </div>
       </div>
-      <br />
-      <br />
-      <section class="py-5">
-        <div class="container">
-          <h3 class="text-center"><b>醫健通參加者*</b></h3>
-          <h5 class="text-center">截至2026年10月底</h5>
-          <br />
+    </div>
+  </main>
+  <br>
+  <br>
+  <main>
+    <div style="background-color: lightgray;">
+      <section class="py-4">
+        <div class="container" style="max-width: 960px;">
 
-          <div class="row g-4 align-items-center">
-            <div class="col-12 col-md-4">
-              <div
-                class="d-flex align-items-center justify-content-center gap-3"
-              >
-                <img
-                  src="https://images.unsplash.com/photo-1625630529864-51328a9a25a7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                  alt=""
-                  class="stat-icon flex-shrink-0"
-                />
-                <div class="text-start">
-                  <div class="fs-1 fw-normal text-nowrap">6,610,000+</div>
-                  <div class="text-secondary">市民</div>
-                </div>
-              </div>
+          <div class="d-flex align-items-center gap-4">
+
+            <div class="flex-shrink-0">
+              <img
+                src="https://plus.unsplash.com/premium_photo-1676618539992-21c7d3b6df0f?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                alt="" style="width: 200px;">
             </div>
 
-            <div class="col-12 col-md-4">
-              <div
-                class="d-flex align-items-center justify-content-center gap-3"
-              >
-                <img
-                  src="https://images.unsplash.com/photo-1749087869560-1f00fe44b58e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                  alt=""
-                  class="stat-icon flex-shrink-0"
-                />
-                <div class="text-start">
-                  <div class="fs-1 fw-normal text-nowrap">4,800+</div>
-                  <div class="text-secondary">醫護機構</div>
-                </div>
-              </div>
+            <div class="flex-grow-1">
+              <h3 class="mb-2"><b>如何保障你的私隱</b></h3>
+              <p class="mb-0">
+                只有得你授權的機構才能查閱，資料只會在「病人正接受其護理」和「有需要知道」的基礎上被取覽。
+              </p>
             </div>
 
-            <div class="col-12 col-md-4">
-              <div
-                class="d-flex align-items-center justify-content-center gap-3"
-              >
-                <img
-                  src="https://images.unsplash.com/photo-1740953448394-86122e98c1be?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                  alt=""
-                  class="stat-icon flex-shrink-0"
-                />
-                <div class="text-start">
-                  <div class="fs-1 fw-normal text-nowrap">65,700+</div>
-                  <div class="text-secondary">醫護專業人員</div>
-                </div>
-              </div>
+            <div class="flex-shrink-0">
+              <a href="#" class="btn btn-primary px-4">保安及私隱</a>
             </div>
+
           </div>
         </div>
       </section>
+
+    </div>
+    <br>
+    <br>
+    <section class="py-5">
       <div class="container">
-        *截至2023年11月底，申請登記醫健通的人數已達6百萬。
+        <h3 class="text-center"><b>醫健通參加者*</b></h3>
+        <h5 class="text-center">截至2026年10月底</h5>
+        <br>
+
+
+
+
+        <div class="row g-4 align-items-center">
+
+          <div class="col-12 col-md-4">
+            <div class="d-flex align-items-center justify-content-center gap-3">
+              <img
+                src="https://images.unsplash.com/photo-1625630529864-51328a9a25a7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                alt="" class="flex-shrink-0" style="height: 80px;">
+              <div class="text-start">
+                <div class="fs-1 fw-normal text-nowrap">6,610,000+</div>
+                <div class="text-secondary">市民</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="d-flex align-items-center justify-content-center gap-3">
+              <img
+                src="https://images.unsplash.com/photo-1749087869560-1f00fe44b58e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                alt="" class="flex-shrink-0" style="height: 80px;">
+              <div class="text-start">
+                <div class="fs-1 fw-normal text-nowrap">4,800+</div>
+                <div class="text-secondary">醫護機構</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="d-flex align-items-center justify-content-center gap-3">
+              <img
+                src="https://images.unsplash.com/photo-1740953448394-86122e98c1be?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                alt="" class="flex-shrink-0" style="height: 80px;">
+              <div class="text-start">
+                <div class="fs-1 fw-normal text-nowrap">65,700+</div>
+                <div class="text-secondary">醫護專業人員</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
       </div>
-      <br />
-      <br />
-      <a
-        href="#"
-        class="d-inline-flex flex-column align-items-center gap-2 text-decoration-none position-fixed bottom-0 end-0 m-2 m-lg-4"
-      >
-        <span
-          class="btn btn-primary rounded-circle shadow d-flex align-items-center justify-content-center"
-          style="width: 56px; height: 56px"
-        >
-          <span class="fs-4"
-            ><svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="16"
-              height="16"
-              fill="currentColor"
-              class="bi bi-arrow-bar-up"
-              viewBox="0 0 16 16"
-            >
-              <path
-                fill-rule="evenodd"
-                d="M8 10a.5.5 0 0 0 .5-.5V3.707l2.146 2.147a.5.5 0 0 0 .708-.708l-3-3a.5.5 0 0 0-.708 0l-3 3a.5.5 0 1 0 .708.708L7.5 3.707V9.5a.5.5 0 0 0 .5.5m-7 2.5a.5.5 0 0 1 .5-.5h13a.5.5 0 0 1 0 1h-13a.5.5 0 0 1-.5-.5"
-              /></svg
-          ></span>
-        </span>
+    </section>
+    <div style="margin-inline: 250px;">*截至2023年11月底，申請登記醫健通的人數已達6百萬。</div>
+    <br>
+    <br>
+    <a href="#" class="d-inline-flex flex-column align-items-center gap-2
+                   text-decoration-none position-fixed bottom-0 end-0 m-4">
 
-        <span class="small">返回頁頂</span>
-      </a>
+      <span class="btn btn-primary rounded-circle shadow
+               d-flex align-items-center justify-content-center" style="width: 56px; height: 56px;">
+        <span class="fs-4"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+            class="bi bi-arrow-bar-up" viewBox="0 0 16 16">
+            <path fill-rule="evenodd"
+              d="M8 10a.5.5 0 0 0 .5-.5V3.707l2.146 2.147a.5.5 0 0 0 .708-.708l-3-3a.5.5 0 0 0-.708 0l-3 3a.5.5 0 1 0 .708.708L7.5 3.707V9.5a.5.5 0 0 0 .5.5m-7 2.5a.5.5 0 0 1 .5-.5h13a.5.5 0 0 1 0 1h-13a.5.5 0 0 1-.5-.5" />
+          </svg></span>
+      </span>
 
-      <div class="bg-primary text-white">
-        <div class="container py-4">
-          <div class="row row-cols-2 row-cols-md-3 row-cols-lg-6 g-3">
-            <div class="col">
-              <h2 class="h5 fw-bold">快速連結</h2>
-            </div>
+      <span class="small">返回頁頂</span>
+    </a>
 
-            <div class="col">
-              <a href="#" class="text-white text-decoration-none">
-                <h5 class="fw-bold mb-3">什麽是醫健通</h5>
-              </a>
-              <ul class="mb-0 ps-3">
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none"
-                    >「醫健通+」發展</a
-                  >
-                </li>
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none"
-                    >誰可參加</a
-                  >
-                </li>
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none">好處</a>
-                </li>
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none"
-                    >可互通資料</a
-                  >
-                </li>
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none"
-                    >取覽限制</a
-                  >
-                </li>
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none"
-                    >保安及私隱</a
-                  >
-                </li>
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none">條例</a>
-                </li>
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none"
-                    >我們的團隊</a
-                  >
-                </li>
-              </ul>
-            </div>
 
-            <div class="col">
-              <a href="#" class="text-white text-decoration-none">
-                <h5 class="fw-bold mb-3">你和家人</h5>
-              </a>
-              <ul class="mb-0 ps-3">
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none"
-                    >如何登記</a
-                  >
-                </li>
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none"
-                    >核實身份</a
-                  >
-                </li>
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none"
-                    >互通同意</a
-                  >
-                </li>
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none">支援</a>
-                </li>
-              </ul>
-            </div>
 
-            <div class="col">
-              <a href="#" class="text-white text-decoration-none">
-                <h5 class="fw-bold mb-3">醫護機構和專業人員</h5>
-              </a>
-              <ul class="mb-0 ps-3">
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none"
-                    >如何登記</a
-                  >
-                </li>
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none"
-                    >技術要求</a
-                  >
-                </li>
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none"
-                    >eHealth Pro</a
-                  >
-                </li>
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none">資源</a>
-                </li>
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none">支援</a>
-                </li>
-              </ul>
-            </div>
+    <div class="bg-primary py-1 m-0 text-white margin">
+      <div class="mx-auto" style="padding: 0 20px;">
 
-            <div class="col">
-              <a href="#" class="text-white text-decoration-none">
-                <h5 class="fw-bold mb-3">醫健通流動應用程式</h5>
-              </a>
-            </div>
+        <div class="d-grid  column-gap-3 mx-5 justify-items-center align-items-start my-4"
+          style="grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;">
+          <div class="p-2 d-flex flex-column gap-2">
+            <h2>快速連結</h2>
+          </div>
 
-            <div class="col">
-              <a href="#" class="text-white text-decoration-none">
-                <h5 class="fw-bold mb-3">最新消息</h5>
-              </a>
-              <ul class="mb-0 ps-3">
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none"
-                    >醫健通訊</a
-                  >
-                </li>
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none">活動</a>
-                </li>
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none">短片</a>
-                </li>
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none"
-                    >宣傳刊物</a
-                  >
-                </li>
-                <li class="mb-2">
-                  <a href="#" class="text-white text-decoration-none">協作</a>
-                </li>
-              </ul>
-            </div>
+          <div class="p-3">
+            <a href="#" class="text-white text-decoration-none">
+              <h5 class="fw-bold mb-3">什麽是醫健通</h5>
+            </a>
+            <ul class="mb-0 ps-3">
+              <li class="mb-2"><a href="url" class="text-white text-decoration-none">「醫健通+」發展</a></li>
+              <li class="mb-2"><a href="url" class="text-white text-decoration-none">誰可參加</a></li>
+              <li class="mb-2"><a href="url" class="text-white text-decoration-none">好處</a></li>
+              <li class="mb-2"><a href="url" class="text-white text-decoration-none">可互通資料</a></li>
+              <li class="mb-2"><a href="url" class="text-white text-decoration-none">取覽限制</a></li>
+              <li class="mb-2"><a href="url" class="text-white text-decoration-none">保安及私隱</a></li>
+              <li class="mb-2"><a href="url" class="text-white text-decoration-none">條例</a></li>
+              <li class="mb-2"><a href="url" class="text-white text-decoration-none">我們的團隊</a></li>
+            </ul>
+          </div>
+
+          <div class="p-3">
+            <a href="#" class="text-white text-decoration-none">
+              <h5 class="fw-bold mb-3">你和家人</h5>
+            </a>
+
+
+            <ul class="mb-0 ps-3">
+              <li class="mb-2"><a href="#" class="text-white text-decoration-none">如何登記</a></li>
+              <li class="mb-2"><a href="#" class="text-white text-decoration-none">核實身份</a></li>
+              <li class="mb-2"><a href="#" class="text-white text-decoration-none">互通同意</a></li>
+              <li class="mb-2"><a href="#" class="text-white text-decoration-none">支援</a></li>
+            </ul>
+          </div>
+
+
+          <div class="p-3">
+            <a href="#" class="text-white text-decoration-none">
+              <h5 class="fw-bold mb-3">醫護機構和專業人員</h5>
+            </a>
+            <ul class="mb-0 ps-3">
+              <li class="mb-2"><a href="#" class="text-white text-decoration-none">如何登記</a></li>
+              <li class="mb-2"><a href="#" class="text-white text-decoration-none">技術要求</a></li>
+              <li class="mb-2"><a href="#" class="text-white text-decoration-none">eHealth Pro</a></li>
+              <li class="mb-2"><a href="#" class="text-white text-decoration-none">資源</a></li>
+              <li class="mb-2"><a href="#" class="text-white text-decoration-none">支援</a></li>
+            </ul>
+          </div>
+
+          <div class="p-3">
+            <a href="#" class="text-white text-decoration-none">
+              <h5 class="fw-bold mb-3">醫健通流動應用程式</h5>
+            </a>
+          </div>
+          <br>
+          <div class="p-3">
+          </div>
+          <div class="p-3">
+            <a href="#" class="text-white text-decoration-none">
+              <h5 class="fw-bold mb-3">最新消息</h5>
+            </a>
+            <ul class="mb-0 ps-3">
+              <li class="mb-2"><a href="#" class="text-white text-decoration-none">醫健通訊</a></li>
+              <li class="mb-2"><a href="#" class="text-white text-decoration-none">活動</a></li>
+              <li class="mb-2"><a href="#" class="text-white text-decoration-none">短片</a></li>
+              <li class="mb-2"><a href="#" class="text-white text-decoration-none">宣傳刊物</a></li>
+              <li class="mb-2"><a href="#" class="text-white text-decoration-none">協作</a></li>
+            </ul>
           </div>
         </div>
       </div>
-      <div class="py-3" style="background: #f0f8fc">
-        <div class="container">
-          <div class="row g-4 g-lg-5">
-            <div class="col-12 col-md-4">
-              <h5 class="fw-bold mb-4 text-primary">查詢熱線</h5>
-              <div class="d-flex align-items-center gap-3">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="16"
-                  height="16"
-                  fill="currentColor"
-                  class="bi bi-telephone-fill"
-                  viewBox="0 0 16 16"
-                >
-                  <path
-                    fill-rule="evenodd"
-                    d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"
-                  />
-                </svg>
-                <div>
-                  <p class="mb-1">
-                    市民 &nbsp;
-                    <a href="tel:+85234676300" class="text-decoration-none"
-                      >(852) 3467 6300</a
-                    >
-                  </p>
-                  <p class="mb-0">
-                    醫護人員 &nbsp;
-                    <a href="tel:+85234676230" class="text-decoration-none"
-                      >(852) 3467 6230</a
-                    >
-                  </p>
-                </div>
+    </div>
+
+
+
+    <div class="py-3" style="background:#f0f8fc;">
+      <div>
+        <div class="row g-5 margin">
+
+          <div class="col-md-4">
+            <h5 class="fw-bold mb-4 text-primary">查詢熱線</h5>
+            <div class="d-flex align-items-center gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                class="bi bi-telephone-fill" viewBox="0 0 16 16">
+                <path fill-rule="evenodd"
+                  d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z" />
+              </svg>
+              <div>
+                <p class="mb-1">市民 &nbsp; <a href="tel:+85234676300" class="text-decoration-none">(852) 3467 6300</a>
+                </p>
+                <p class="mb-0">醫護人員 &nbsp; <a href="tel:+85234676230" class="text-decoration-none">(852) 3467 6230</a>
+                </p>
               </div>
             </div>
+          </div>
 
-            <div class="col-12 col-md-4">
-              <h5 class="fw-bold mb-4">流動應用程式</h5>
-              <div class="d-flex align-items-center gap-3">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="16"
-                  height="16"
-                  fill="currentColor"
-                  class="bi bi-app"
-                  viewBox="0 0 16 16"
-                >
-                  <path
-                    d="M11 2a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3zM5 1a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h6a4 4 0 0 0 4-4V5a4 4 0 0 0-4-4z"
-                  />
-                </svg>
-                <div>
-                  <p class="mb-1">
-                    <a href="#" class="text-decoration-none"
-                      ><svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="16"
-                        height="16"
-                        fill="currentColor"
-                        class="bi bi-caret-right-fill"
-                        viewBox="0 0 16 16"
-                      >
-                        <path
-                          d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z"
-                        /></svg
-                      >功能介紹</a
-                    >
-                  </p>
-                  <p class="mb-0">
-                    <a href="#" class="text-decoration-none"
-                      ><svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="16"
-                        height="16"
-                        fill="currentColor"
-                        class="bi bi-caret-right-fill"
-                        viewBox="0 0 16 16"
-                      >
-                        <path
-                          d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z"
-                        /></svg
-                      >下載流動應用程式</a
-                    >
-                  </p>
-                </div>
+          <div class="col-md-4">
+            <h5 class="fw-bold mb-4">流動應用程式</h5>
+            <div class="d-flex align-items-center gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-app"
+                viewBox="0 0 16 16">
+                <path
+                  d="M11 2a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3zM5 1a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h6a4 4 0 0 0 4-4V5a4 4 0 0 0-4-4z" />
+              </svg>
+              <div>
+                <p class="mb-1"><a href="#" class="text-decoration-none"><svg xmlns="http://www.w3.org/2000/svg"
+                      width="16" height="16" fill="currentColor" class="bi bi-caret-right-fill" viewBox="0 0 16 16">
+                      <path
+                        d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z" />
+                    </svg>功能介紹</a></p>
+                <p class="mb-0"><a href="#" class="text-decoration-none"><svg xmlns="http://www.w3.org/2000/svg"
+                      width="16" height="16" fill="currentColor" class="bi bi-caret-right-fill" viewBox="0 0 16 16">
+                      <path
+                        d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z" />
+                    </svg>下載流動應用程式</a></p>
               </div>
             </div>
+          </div>
 
-            <div class="col-12 col-md-4">
-              <h5 class="fw-bold mb-4">關注我們</h5>
-              <div class="d-flex align-items-center gap-3">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="16"
-                  height="16"
-                  fill="currentColor"
-                  class="bi bi-app-indicator"
-                  viewBox="0 0 16 16"
-                >
-                  <path
-                    d="M5.5 2A3.5 3.5 0 0 0 2 5.5v5A3.5 3.5 0 0 0 5.5 14h5a3.5 3.5 0 0 0 3.5-3.5V8a.5.5 0 0 1 1 0v2.5a4.5 4.5 0 0 1-4.5 4.5h-5A4.5 4.5 0 0 1 1 10.5v-5A4.5 4.5 0 0 1 5.5 1H8a.5.5 0 0 1 0 1z"
-                  />
-                  <path d="M16 3a3 3 0 1 1-6 0 3 3 0 0 1 6 0" />
-                </svg>
-                <div>
-                  <p class="mb-1">
-                    <a href="#" class="text-decoration-none">▶ YouTube頻道</a>
-                  </p>
-                  <p class="mb-1">
-                    <a href="#" class="text-decoration-none">▶ Facebook專頁</a>
-                  </p>
-                  <p class="mb-0">
-                    <a href="#" class="text-decoration-none">▶ Instagram</a>
-                  </p>
-                </div>
+          <div class="col-md-4">
+            <h5 class="fw-bold mb-4">關注我們</h5>
+            <div class="d-flex align-items-center gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                class="bi bi-app-indicator" viewBox="0 0 16 16">
+                <path
+                  d="M5.5 2A3.5 3.5 0 0 0 2 5.5v5A3.5 3.5 0 0 0 5.5 14h5a3.5 3.5 0 0 0 3.5-3.5V8a.5.5 0 0 1 1 0v2.5a4.5 4.5 0 0 1-4.5 4.5h-5A4.5 4.5 0 0 1 1 10.5v-5A4.5 4.5 0 0 1 5.5 1H8a.5.5 0 0 1 0 1z" />
+                <path d="M16 3a3 3 0 1 1-6 0 3 3 0 0 1 6 0" />
+              </svg>
+              <div>
+                <p class="mb-1"><a href="#" class="text-decoration-none">▶ YouTube頻道</a></p>
+                <p class="mb-1"><a href="#" class="text-decoration-none">▶ Facebook專頁</a></p>
+                <p class="mb-0"><a href="#" class="text-decoration-none">▶ Instagram</a></p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+
+
+
+    <div id="logoCarousel" class="carousel slide carousel-dark p-3" data-bs-ride="carousel">
+
+
+      <div class="carousel-inner">
+
+
+        <div class="carousel-item active">
+          <div class="row row-cols-5 g-3 px-5">
+            <div class="col"><svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" fill="currentColor"
+                class="d-block mx-auto" viewBox="0 0 16 16">
+                <path
+                  d="m10.213 1.471.691-1.26q.069-.124-.048-.192-.128-.057-.195.058l-.7 1.27A4.8 4.8 0 0 0 8.005.941q-1.032 0-1.956.404l-.7-1.27Q5.281-.037 5.154.02q-.117.069-.049.193l.691 1.259a4.25 4.25 0 0 0-1.673 1.476A3.7 3.7 0 0 0 3.5 5.02h9q0-1.125-.623-2.072a4.27 4.27 0 0 0-1.664-1.476ZM6.22 3.303a.37.37 0 0 1-.267.11.35.35 0 0 1-.263-.11.37.37 0 0 1-.107-.264.37.37 0 0 1 .107-.265.35.35 0 0 1 .263-.11q.155 0 .267.11a.36.36 0 0 1 .112.265.36.36 0 0 1-.112.264m4.101 0a.35.35 0 0 1-.262.11.37.37 0 0 1-.268-.11.36.36 0 0 1-.112-.264q0-.154.112-.265a.37.37 0 0 1 .268-.11q.155 0 .262.11a.37.37 0 0 1 .107.265q0 .153-.107.264M3.5 11.77q0 .441.311.75.311.306.76.307h.758l.01 2.182q0 .414.292.703a.96.96 0 0 0 .7.288.97.97 0 0 0 .71-.288.95.95 0 0 0 .292-.703v-2.182h1.343v2.182q0 .414.292.703a.97.97 0 0 0 .71.288.97.97 0 0 0 .71-.288.95.95 0 0 0 .292-.703v-2.182h.76q.436 0 .749-.308.31-.307.311-.75V5.365h-9zm10.495-6.587a.98.98 0 0 0-.702.278.9.9 0 0 0-.293.685v4.063q0 .406.293.69a.97.97 0 0 0 .702.284q.42 0 .712-.284a.92.92 0 0 0 .293-.69V6.146a.9.9 0 0 0-.293-.685 1 1 0 0 0-.712-.278m-12.702.283a1 1 0 0 1 .712-.283q.41 0 .702.283a.9.9 0 0 1 .293.68v4.063a.93.93 0 0 1-.288.69.97.97 0 0 1-.707.284 1 1 0 0 1-.712-.284.92.92 0 0 1-.293-.69V6.146q0-.396.293-.68" />
+              </svg></div>
+            <div class="col"><svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" fill="currentColor"
+                class="d-block mx-auto" viewBox="0 0 16 16">
+                <path
+                  d="M2.541 0H13.5a2.55 2.55 0 0 1 2.54 2.563v8.297c-.006 0-.531-.046-2.978-.813-.412-.14-.916-.327-1.479-.536q-.456-.17-.957-.353a13 13 0 0 0 1.325-3.373H8.822V4.649h3.831v-.634h-3.83V2.121H7.26c-.274 0-.274.273-.274.273v1.621H3.11v.634h3.875v1.136h-3.2v.634H9.99c-.227.789-.532 1.53-.894 2.202-2.013-.67-4.161-1.212-5.51-.878-.864.214-1.42.597-1.746.998-1.499 1.84-.424 4.633 2.741 4.633 1.872 0 3.675-1.053 5.072-2.787 2.08 1.008 6.37 2.738 6.387 2.745v.105A2.55 2.55 0 0 1 13.5 16H2.541A2.55 2.55 0 0 1 0 13.437V2.563A2.55 2.55 0 0 1 2.541 0" />
+                <path
+                  d="M2.309 9.27c-1.22 1.073-.49 3.034 1.978 3.034 1.434 0 2.868-.925 3.994-2.406-1.602-.789-2.959-1.353-4.425-1.207-.397.04-1.14.217-1.547.58Z" />
+              </svg></div>
+            <div class="col"><svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" fill="currentColor"
+                class="d-block mx-auto" viewBox="0 0 16 16">
+                <path
+                  d="M10.813 11.968c.157.083.36.074.5-.05l.005.005a90 90 0 0 1 1.623-1.405c.173-.143.143-.372.006-.563l-.125-.17c-.345-.465-.673-.906-.673-1.791v-3.3l.001-.335c.008-1.265.014-2.421-.933-3.305C10.404.274 9.06 0 8.03 0 6.017 0 3.77.75 3.296 3.24c-.047.264.143.404.316.443l2.054.22c.19-.009.33-.196.366-.387.176-.857.896-1.271 1.703-1.271.435 0 .929.16 1.188.55.264.39.26.91.257 1.376v.432q-.3.033-.621.065c-1.113.114-2.397.246-3.36.67C3.873 5.91 2.94 7.08 2.94 8.798c0 2.2 1.387 3.298 3.168 3.298 1.506 0 2.328-.354 3.489-1.54l.167.246c.274.405.456.675 1.047 1.166ZM6.03 8.431C6.03 6.627 7.647 6.3 9.177 6.3v.57c.001.776.002 1.434-.396 2.133-.336.595-.87.961-1.465.961-.812 0-1.286-.619-1.286-1.533M.435 12.174c2.629 1.603 6.698 4.084 13.183.997.28-.116.475.078.199.431C13.538 13.96 11.312 16 7.57 16 3.832 16 .968 13.446.094 12.386c-.24-.275.036-.4.199-.299z" />
+                <path
+                  d="M13.828 11.943c.567-.07 1.468-.027 1.645.204.135.176-.004.966-.233 1.533-.23.563-.572.961-.762 1.115s-.333.094-.23-.137c.105-.23.684-1.663.455-1.963-.213-.278-1.177-.177-1.625-.13l-.09.009q-.142.013-.233.024c-.193.021-.245.027-.274-.032-.074-.209.779-.556 1.347-.623" />
+              </svg></div>
+            <div class="col"><svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" fill="currentColor"
+                class="d-block mx-auto" viewBox="0 0 16 16">
+                <path
+                  d="M2.76 3.061a.5.5 0 0 1 .679.2l1.283 2.352A8.9 8.9 0 0 1 8 5a8.9 8.9 0 0 1 3.278.613l1.283-2.352a.5.5 0 1 1 .878.478l-1.252 2.295C14.475 7.266 16 9.477 16 12H0c0-2.523 1.525-4.734 3.813-5.966L2.56 3.74a.5.5 0 0 1 .2-.678ZM5 10a1 1 0 1 0 0-2 1 1 0 0 0 0 2m6 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2" />
+              </svg></div>
+            <div class="col"><svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" fill="currentColor"
+                class="d-block mx-auto" viewBox="0 0 16 16">
+                <path
+                  d="m10.213 1.471.691-1.26q.069-.124-.048-.192-.128-.057-.195.058l-.7 1.27A4.8 4.8 0 0 0 8.005.941q-1.032 0-1.956.404l-.7-1.27Q5.281-.037 5.154.02q-.117.069-.049.193l.691 1.259a4.25 4.25 0 0 0-1.673 1.476A3.7 3.7 0 0 0 3.5 5.02h9q0-1.125-.623-2.072a4.27 4.27 0 0 0-1.664-1.476ZM6.22 3.303a.37.37 0 0 1-.267.11.35.35 0 0 1-.263-.11.37.37 0 0 1-.107-.264.37.37 0 0 1 .107-.265.35.35 0 0 1 .263-.11q.155 0 .267.11a.36.36 0 0 1 .112.265.36.36 0 0 1-.112.264m4.101 0a.35.35 0 0 1-.262.11.37.37 0 0 1-.268-.11.36.36 0 0 1-.112-.264q0-.154.112-.265a.37.37 0 0 1 .268-.11q.155 0 .262.11a.37.37 0 0 1 .107.265q0 .153-.107.264M3.5 11.77q0 .441.311.75.311.306.76.307h.758l.01 2.182q0 .414.292.703a.96.96 0 0 0 .7.288.97.97 0 0 0 .71-.288.95.95 0 0 0 .292-.703v-2.182h1.343v2.182q0 .414.292.703a.97.97 0 0 0 .71.288.97.97 0 0 0 .71-.288.95.95 0 0 0 .292-.703v-2.182h.76q.436 0 .749-.308.31-.307.311-.75V5.365h-9zm10.495-6.587a.98.98 0 0 0-.702.278.9.9 0 0 0-.293.685v4.063q0 .406.293.69a.97.97 0 0 0 .702.284q.42 0 .712-.284a.92.92 0 0 0 .293-.69V6.146a.9.9 0 0 0-.293-.685 1 1 0 0 0-.712-.278m-12.702.283a1 1 0 0 1 .712-.283q.41 0 .702.283a.9.9 0 0 1 .293.68v4.063a.93.93 0 0 1-.288.69.97.97 0 0 1-.707.284 1 1 0 0 1-.712-.284.92.92 0 0 1-.293-.69V6.146q0-.396.293-.68" />
+              </svg></div>
+          </div>
+        </div>
+
+
+        <div class="carousel-item">
+          <div class="row row-cols-5 g-3 px-5">
+            <div class="col"><svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" fill="currentColor"
+                class="d-block mx-auto" viewBox="0 0 16 16">
+                <path fill-rule="evenodd"
+                  d="M9.218 2h2.402L16 12.987h-2.402zM4.379 2h2.512l4.38 10.987H8.82l-.895-2.308h-4.58l-.896 2.307H0L4.38 2.001zm2.755 6.64L5.635 4.777 4.137 8.64z" />
+              </svg></div>
+            <div class="col"><svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" fill="currentColor"
+                class="d-block mx-auto" viewBox="0 0 16 16">
+                <path
+                  d="M11.182.008C11.148-.03 9.923.023 8.857 1.18c-1.066 1.156-.902 2.482-.878 2.516s1.52.087 2.475-1.258.762-2.391.728-2.43m3.314 11.733c-.048-.096-2.325-1.234-2.113-3.422s1.675-2.789 1.698-2.854-.597-.79-1.254-1.157a3.7 3.7 0 0 0-1.563-.434c-.108-.003-.483-.095-1.254.116-.508.139-1.653.589-1.968.607-.316.018-1.256-.522-2.267-.665-.647-.125-1.333.131-1.824.328-.49.196-1.422.754-2.074 2.237-.652 1.482-.311 3.83-.067 4.56s.625 1.924 1.273 2.796c.576.984 1.34 1.667 1.659 1.899s1.219.386 1.843.067c.502-.308 1.408-.485 1.766-.472.357.013 1.061.154 1.782.539.571.197 1.111.115 1.652-.105.541-.221 1.324-1.059 2.238-2.758q.52-1.185.473-1.282" />
+                <path
+                  d="M11.182.008C11.148-.03 9.923.023 8.857 1.18c-1.066 1.156-.902 2.482-.878 2.516s1.52.087 2.475-1.258.762-2.391.728-2.43m3.314 11.733c-.048-.096-2.325-1.234-2.113-3.422s1.675-2.789 1.698-2.854-.597-.79-1.254-1.157a3.7 3.7 0 0 0-1.563-.434c-.108-.003-.483-.095-1.254.116-.508.139-1.653.589-1.968.607-.316.018-1.256-.522-2.267-.665-.647-.125-1.333.131-1.824.328-.49.196-1.422.754-2.074 2.237-.652 1.482-.311 3.83-.067 4.56s.625 1.924 1.273 2.796c.576.984 1.34 1.667 1.659 1.899s1.219.386 1.843.067c.502-.308 1.408-.485 1.766-.472.357.013 1.061.154 1.782.539.571.197 1.111.115 1.652-.105.541-.221 1.324-1.059 2.238-2.758q.52-1.185.473-1.282" />
+              </svg></div>
+            <div class="col"><svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" fill="currentColor"
+                class="d-block mx-auto" viewBox="0 0 16 16">
+                <path fill-rule="evenodd"
+                  d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073" />
+              </svg></div>
+            <div class="col"><svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" fill="currentColor"
+                class="d-block mx-auto" viewBox="0 0 16 16">
+                <path
+                  d="M4.654 3c.461 0 .887.035 1.278.14.39.07.711.216.996.391s.497.426.641.747c.14.32.216.711.216 1.137 0 .496-.106.922-.356 1.242-.215.32-.566.606-.997.817.606.176 1.067.496 1.348.922s.461.957.461 1.563c0 .496-.105.922-.285 1.278a2.3 2.3 0 0 1-.782.887c-.32.215-.711.39-1.137.496a5.3 5.3 0 0 1-1.278.176L0 12.803V3zm-.285 3.978c.39 0 .71-.105.957-.285.246-.18.355-.497.355-.887 0-.216-.035-.426-.105-.567a1 1 0 0 0-.32-.355 1.8 1.8 0 0 0-.461-.176c-.176-.035-.356-.035-.567-.035H2.17v2.31c0-.005 2.2-.005 2.2-.005zm.105 4.193c.215 0 .426-.035.606-.07.176-.035.356-.106.496-.216s.25-.215.356-.39c.07-.176.14-.391.14-.641 0-.496-.14-.852-.426-1.102-.285-.215-.676-.32-1.137-.32H2.17v2.734h2.305zm6.858-.035q.428.427 1.278.426c.39 0 .746-.106 1.032-.286q.426-.32.53-.64h1.74c-.286.851-.712 1.457-1.278 1.848-.566.355-1.243.566-2.06.566a4.1 4.1 0 0 1-1.527-.285 2.8 2.8 0 0 1-1.137-.782 2.85 2.85 0 0 1-.712-1.172c-.175-.461-.25-.957-.25-1.528 0-.531.07-1.032.25-1.493.18-.46.426-.852.747-1.207.32-.32.711-.606 1.137-.782a4 4 0 0 1 1.493-.285c.606 0 1.137.105 1.598.355.46.25.817.532 1.102.958.285.39.496.851.641 1.348.07.496.105.996.07 1.563h-5.15c0 .58.21 1.11.496 1.396m2.24-3.732c-.25-.25-.642-.391-1.103-.391-.32 0-.566.07-.781.176s-.356.25-.496.39a.96.96 0 0 0-.25.497c-.036.175-.07.32-.07.46h3.196c-.07-.526-.25-.882-.497-1.132zm-3.127-3.728h3.978v.957h-3.978z" />
+              </svg></div>
+            <div class="col"><svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" fill="currentColor"
+                class="d-block mx-auto" viewBox="0 0 16 16">
+                <path
+                  d="M8.35 5.046a.615.615 0 0 0-.54.575c-.009.13-.006.14.289.899.67 1.727.833 2.142.86 2.2q.101.215.277.395c.089.092.148.141.247.208.176.117.262.15.944.351.664.197 1.026.327 1.338.482.405.201.688.43.866.7.128.195.242.544.291.896.02.137.02.44 0 .564-.041.27-.124.495-.252.684-.067.1-.044.084.055-.039.278-.346.562-.938.707-1.475a4.42 4.42 0 0 0-2.14-5.028 70 70 0 0 0-.888-.465l-.53-.277-.353-.184c-.16-.082-.266-.138-.345-.18-.368-.192-.523-.27-.568-.283a1 1 0 0 0-.194-.03z" />
+                <path
+                  d="M9.152 11.493a3 3 0 0 0-.135.083 320 320 0 0 0-1.513.934l-.8.496c-.012.01-.587.367-.876.543a1.9 1.9 0 0 1-.732.257c-.12.017-.349.017-.47 0a1.9 1.9 0 0 1-.884-.358 2.5 2.5 0 0 1-.365-.364 1.9 1.9 0 0 1-.34-.76 1 1 0 0 0-.027-.121c-.005-.006.004.092.022.22.018.132.057.324.098.489a4.1 4.1 0 0 0 2.487 2.796c.359.142.72.23 1.114.275.147.016.566.023.72.011a4.1 4.1 0 0 0 1.956-.661l.235-.149.394-.248.258-.163 1.164-.736c.51-.32.663-.433.9-.665.099-.097.248-.262.255-.283.002-.005.028-.046.059-.091a1.64 1.64 0 0 0 .25-.682c.02-.124.02-.427 0-.565a3 3 0 0 0-.213-.758c-.15-.314-.47-.6-.928-.83a2 2 0 0 0-.273-.12c-.006 0-.433.26-.948.58l-1.113.687z" />
+                <path
+                  d="m3.004 12.184.03.129c.089.402.245.693.515.963a1.82 1.82 0 0 0 1.312.543c.361 0 .673-.09.994-.287l.472-.29.373-.23V5.334c0-1.537-.003-2.45-.008-2.521a1.82 1.82 0 0 0-.535-1.177c-.097-.096-.18-.16-.427-.33L4.183.24c-.239-.163-.258-.175-.33-.2a.63.63 0 0 0-.842.464c-.009.042-.01.603-.01 3.646l.003 8.035Z" />
+              </svg></div>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#logoCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#logoCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#logoCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#logoCarousel" data-bs-slide-to="1"></button>
+      </div>
+
+    </div>
+
+
+
+
+  </main>
+
+
+
+  <footer>
+    <div class="margin">
+      <hr>
+      <div class="container-fluid">
+        <div class="row">
+          <div class="container details">
+            <div style="float: left;">
+              <div class="icons">
+                <a href="whats-new/events/20170331-ehrss-won-hkict-award-2017.html">
+                  <img
+                    src="https://plus.unsplash.com/premium_photo-1711134826471-437ee57e8455?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    alt="電子健康紀錄互通系統獲2017香港資訊及通訊科技獎" title="電子健康紀錄互通系統獲2017香港資訊及通訊科技獎" style="height: 60px;
+    width: auto;  object-fit: contain;"></a>
+                <a href="http://www.info.gov.hk/gia/general/201712/11/P2017121100684.htm" target="_blank"
+                  rel="noopener noreferrer">
+                  <img
+                    src="https://images.unsplash.com/photo-1655199798186-23a85b12c4e4?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    alt="電子健康紀錄互通系統獲亞太資訊及通訊科技大獎" title="電子健康紀錄互通系統獲亞太資訊及通訊科技大獎" style="height: 60px;
+    width: auto; object-fit: contain;"></a>
+                <a href="http://www.info.gov.hk/gia/general/201802/20/P2018022000285.htm" target="_blank"
+                  rel="noopener noreferrer">
+                  <img
+                    src="https://images.unsplash.com/photo-1683117927786-f146451082fb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    alt="互通系統獲國際資訊及通訊科技奬項" title="互通系統獲國際資訊及通訊科技奬項"
+                    style="height: 60px;  width: auto; object-fit: contain;"></a>
+              </div>
+            </div>
+            <div style="float: right;">
+              <div class="icons">
+                <a href="http://www.w3.org/WAI/WCAG2AA-Conformance" target="_blank" rel="noopener noreferrer">
+                  <img
+                    src="https://images.unsplash.com/photo-1612810806695-30f7a8258391?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    alt="符合萬維網聯盟有關無障礙網頁設計指引中2.1AA級別的要求" title="符合萬維網聯盟有關無障礙網頁設計指引中2.1AA級別的要求"
+                    style="height: 60px;  width: auto; object-fit: contain;"></a>
+                <a href="https://www.ehealth.gov.hk/tc/chatbot/index.html">
+                  <img
+                    src="https://plus.unsplash.com/premium_photo-1666739387996-2a45b0a5dab7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    alt="醫健通助理 - 健仔" title="醫健通助理 - 健仔" style="height: 60px;  width: auto; object-fit: contain;"></a>
+                <a href="https://www.brandhk.gov.hk/zh-hk" target="_blank" rel="noopener noreferrer">
+                  <img
+                    src="https://images.unsplash.com/photo-1611606063065-ee7946f0787a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    alt="香港品牌 - 亞洲國際都會" title="香港品牌 - 亞洲國際都會" style="height: 60px;  width: auto; object-fit: contain;">
+                </a>
+              </div>
+            </div>
+          </div>
+          <br>
+          <hr class="my-3">
+        </div>
+        <div class="row p-2">
+          <div class="container details footermenu">
+            <div style="float:left">
+              <div class="text">2020 © 醫健通 |
+                <a href="https://www.ehealth.gov.hk/tc/important-notices/index.html">重要告示</a> |
+                <a href="https://www.ehealth.gov.hk/tc/privacy-policy/index.html">私隱政策</a> |
+                <a href="https://www.ehealth.gov.hk/tc/sitemap/index.html">網頁指南</a>
+              </div>
+            </div>
+            <div style="float:right">
+              <div class="text" id="lastmodify_box">修訂日期: 2026年11月5日
+                <script nonce="3saQK8MBAEORJop6">lastmodify();</script>
               </div>
             </div>
           </div>
         </div>
       </div>
+    </div>
+  </footer>
+</body>
 
-      <div
-        id="logoCarousel"
-        class="carousel slide carousel-dark p-3"
-        data-bs-ride="carousel"
-      >
-        <div class="carousel-inner">
-          <div class="carousel-item active">
-            <div class="row row-cols-3 row-cols-md-5 g-3 px-2 px-lg-5">
-              <div class="col">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  fill="currentColor"
-                  class="brand-icon d-block mx-auto"
-                  viewBox="0 0 16 16"
-                >
-                  <path
-                    d="m10.213 1.471.691-1.26q.069-.124-.048-.192-.128-.057-.195.058l-.7 1.27A4.8 4.8 0 0 0 8.005.941q-1.032 0-1.956.404l-.7-1.27Q5.281-.037 5.154.02q-.117.069-.049.193l.691 1.259a4.25 4.25 0 0 0-1.673 1.476A3.7 3.7 0 0 0 3.5 5.02h9q0-1.125-.623-2.072a4.27 4.27 0 0 0-1.664-1.476ZM6.22 3.303a.37.37 0 0 1-.267.11.35.35 0 0 1-.263-.11.37.37 0 0 1-.107-.264.37.37 0 0 1 .107-.265.35.35 0 0 1 .263-.11q.155 0 .267.11a.36.36 0 0 1 .112.265.36.36 0 0 1-.112.264m4.101 0a.35.35 0 0 1-.262.11.37.37 0 0 1-.268-.11.36.36 0 0 1-.112-.264q0-.154.112-.265a.37.37 0 0 1 .268-.11q.155 0 .262.11a.37.37 0 0 1 .107.265q0 .153-.107.264M3.5 11.77q0 .441.311.75.311.306.76.307h.758l.01 2.182q0 .414.292.703a.96.96 0 0 0 .7.288.97.97 0 0 0 .71-.288.95.95 0 0 0 .292-.703v-2.182h1.343v2.182q0 .414.292.703a.97.97 0 0 0 .71.288.97.97 0 0 0 .71-.288.95.95 0 0 0 .292-.703v-2.182h.76q.436 0 .749-.308.31-.307.311-.75V5.365h-9zm10.495-6.587a.98.98 0 0 0-.702.278.9.9 0 0 0-.293.685v4.063q0 .406.293.69a.97.97 0 0 0 .702.284q.42 0 .712-.284a.92.92 0 0 0 .293-.69V6.146a.9.9 0 0 0-.293-.685 1 1 0 0 0-.712-.278m-12.702.283a1 1 0 0 1 .712-.283q.41 0 .702.283a.9.9 0 0 1 .293.68v4.063a.93.93 0 0 1-.288.69.97.97 0 0 1-.707.284 1 1 0 0 1-.712-.284.92.92 0 0 1-.293-.69V6.146q0-.396.293-.68"
-                  />
-                </svg>
-              </div>
-              <div class="col">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  fill="currentColor"
-                  class="brand-icon d-block mx-auto"
-                  viewBox="0 0 16 16"
-                >
-                  <path
-                    d="M2.541 0H13.5a2.55 2.55 0 0 1 2.54 2.563v8.297c-.006 0-.531-.046-2.978-.813-.412-.14-.916-.327-1.479-.536q-.456-.17-.957-.353a13 13 0 0 0 1.325-3.373H8.822V4.649h3.831v-.634h-3.83V2.121H7.26c-.274 0-.274.273-.274.273v1.621H3.11v.634h3.875v1.136h-3.2v.634H9.99c-.227.789-.532 1.53-.894 2.202-2.013-.67-4.161-1.212-5.51-.878-.864.214-1.42.597-1.746.998-1.499 1.84-.424 4.633 2.741 4.633 1.872 0 3.675-1.053 5.072-2.787 2.08 1.008 6.37 2.738 6.387 2.745v.105A2.55 2.55 0 0 1 13.5 16H2.541A2.55 2.55 0 0 1 0 13.437V2.563A2.55 2.55 0 0 1 2.541 0"
-                  />
-                  <path
-                    d="M2.309 9.27c-1.22 1.073-.49 3.034 1.978 3.034 1.434 0 2.868-.925 3.994-2.406-1.602-.789-2.959-1.353-4.425-1.207-.397.04-1.14.217-1.547.58Z"
-                  />
-                </svg>
-              </div>
-              <div class="col">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  fill="currentColor"
-                  class="brand-icon d-block mx-auto"
-                  viewBox="0 0 16 16"
-                >
-                  <path
-                    d="M10.813 11.968c.157.083.36.074.5-.05l.005.005a90 90 0 0 1 1.623-1.405c.173-.143.143-.372.006-.563l-.125-.17c-.345-.465-.673-.906-.673-1.791v-3.3l.001-.335c.008-1.265.014-2.421-.933-3.305C10.404.274 9.06 0 8.03 0 6.017 0 3.77.75 3.296 3.24c-.047.264.143.404.316.443l2.054.22c.19-.009.33-.196.366-.387.176-.857.896-1.271 1.703-1.271.435 0 .929.16 1.188.55.264.39.26.91.257 1.376v.432q-.3.033-.621.065c-1.113.114-2.397.246-3.36.67C3.873 5.91 2.94 7.08 2.94 8.798c0 2.2 1.387 3.298 3.168 3.298 1.506 0 2.328-.354 3.489-1.54l.167.246c.274.405.456.675 1.047 1.166ZM6.03 8.431C6.03 6.627 7.647 6.3 9.177 6.3v.57c.001.776.002 1.434-.396 2.133-.336.595-.87.961-1.465.961-.812 0-1.286-.619-1.286-1.533M.435 12.174c2.629 1.603 6.698 4.084 13.183.997.28-.116.475.078.199.431C13.538 13.96 11.312 16 7.57 16 3.832 16 .968 13.446.094 12.386c-.24-.275.036-.4.199-.299z"
-                  />
-                  <path
-                    d="M13.828 11.943c.567-.07 1.468-.027 1.645.204.135.176-.004.966-.233 1.533-.23.563-.572.961-.762 1.115s-.333.094-.23-.137c.105-.23.684-1.663.455-1.963-.213-.278-1.177-.177-1.625-.13l-.09.009q-.142.013-.233.024c-.193.021-.245.027-.274-.032-.074-.209.779-.556 1.347-.623"
-                  />
-                </svg>
-              </div>
-              <div class="col">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  fill="currentColor"
-                  class="brand-icon d-block mx-auto"
-                  viewBox="0 0 16 16"
-                >
-                  <path
-                    d="M2.76 3.061a.5.5 0 0 1 .679.2l1.283 2.352A8.9 8.9 0 0 1 8 5a8.9 8.9 0 0 1 3.278.613l1.283-2.352a.5.5 0 1 1 .878.478l-1.252 2.295C14.475 7.266 16 9.477 16 12H0c0-2.523 1.525-4.734 3.813-5.966L2.56 3.74a.5.5 0 0 1 .2-.678ZM5 10a1 1 0 1 0 0-2 1 1 0 0 0 0 2m6 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2"
-                  />
-                </svg>
-              </div>
-              <div class="col">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  fill="currentColor"
-                  class="brand-icon d-block mx-auto"
-                  viewBox="0 0 16 16"
-                >
-                  <path
-                    d="m10.213 1.471.691-1.26q.069-.124-.048-.192-.128-.057-.195.058l-.7 1.27A4.8 4.8 0 0 0 8.005.941q-1.032 0-1.956.404l-.7-1.27Q5.281-.037 5.154.02q-.117.069-.049.193l.691 1.259a4.25 4.25 0 0 0-1.673 1.476A3.7 3.7 0 0 0 3.5 5.02h9q0-1.125-.623-2.072a4.27 4.27 0 0 0-1.664-1.476ZM6.22 3.303a.37.37 0 0 1-.267.11.35.35 0 0 1-.263-.11.37.37 0 0 1-.107-.264.37.37 0 0 1 .107-.265.35.35 0 0 1 .263-.11q.155 0 .267.11a.36.36 0 0 1 .112.265.36.36 0 0 1-.112.264m4.101 0a.35.35 0 0 1-.262.11.37.37 0 0 1-.268-.11.36.36 0 0 1-.112-.264q0-.154.112-.265a.37.37 0 0 1 .268-.11q.155 0 .262.11a.37.37 0 0 1 .107.265q0 .153-.107.264M3.5 11.77q0 .441.311.75.311.306.76.307h.758l.01 2.182q0 .414.292.703a.96.96 0 0 0 .7.288.97.97 0 0 0 .71-.288.95.95 0 0 0 .292-.703v-2.182h1.343v2.182q0 .414.292.703a.97.97 0 0 0 .71.288.97.97 0 0 0 .71-.288.95.95 0 0 0 .292-.703v-2.182h.76q.436 0 .749-.308.31-.307.311-.75V5.365h-9zm10.495-6.587a.98.98 0 0 0-.702.278.9.9 0 0 0-.293.685v4.063q0 .406.293.69a.97.97 0 0 0 .702.284q.42 0 .712-.284a.92.92 0 0 0 .293-.69V6.146a.9.9 0 0 0-.293-.685 1 1 0 0 0-.712-.278m-12.702.283a1 1 0 0 1 .712-.283q.41 0 .702.283a.9.9 0 0 1 .293.68v4.063a.93.93 0 0 1-.288.69.97.97 0 0 1-.707.284 1 1 0 0 1-.712-.284.92.92 0 0 1-.293-.69V6.146q0-.396.293-.68"
-                  />
-                </svg>
-              </div>
-            </div>
-          </div>
-
-          <div class="carousel-item">
-            <div class="row row-cols-3 row-cols-md-5 g-3 px-2 px-lg-5">
-              <div class="col">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  fill="currentColor"
-                  class="brand-icon d-block mx-auto"
-                  viewBox="0 0 16 16"
-                >
-                  <path
-                    fill-rule="evenodd"
-                    d="M9.218 2h2.402L16 12.987h-2.402zM4.379 2h2.512l4.38 10.987H8.82l-.895-2.308h-4.58l-.896 2.307H0L4.38 2.001zm2.755 6.64L5.635 4.777 4.137 8.64z"
-                  />
-                </svg>
-              </div>
-              <div class="col">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  fill="currentColor"
-                  class="brand-icon d-block mx-auto"
-                  viewBox="0 0 16 16"
-                >
-                  <path
-                    d="M11.182.008C11.148-.03 9.923.023 8.857 1.18c-1.066 1.156-.902 2.482-.878 2.516s1.52.087 2.475-1.258.762-2.391.728-2.43m3.314 11.733c-.048-.096-2.325-1.234-2.113-3.422s1.675-2.789 1.698-2.854-.597-.79-1.254-1.157a3.7 3.7 0 0 0-1.563-.434c-.108-.003-.483-.095-1.254.116-.508.139-1.653.589-1.968.607-.316.018-1.256-.522-2.267-.665-.647-.125-1.333.131-1.824.328-.49.196-1.422.754-2.074 2.237-.652 1.482-.311 3.83-.067 4.56s.625 1.924 1.273 2.796c.576.984 1.34 1.667 1.659 1.899s1.219.386 1.843.067c.502-.308 1.408-.485 1.766-.472.357.013 1.061.154 1.782.539.571.197 1.111.115 1.652-.105.541-.221 1.324-1.059 2.238-2.758q.52-1.185.473-1.282"
-                  />
-                  <path
-                    d="M11.182.008C11.148-.03 9.923.023 8.857 1.18c-1.066 1.156-.902 2.482-.878 2.516s1.52.087 2.475-1.258.762-2.391.728-2.43m3.314 11.733c-.048-.096-2.325-1.234-2.113-3.422s1.675-2.789 1.698-2.854-.597-.79-1.254-1.157a3.7 3.7 0 0 0-1.563-.434c-.108-.003-.483-.095-1.254.116-.508.139-1.653.589-1.968.607-.316.018-1.256-.522-2.267-.665-.647-.125-1.333.131-1.824.328-.49.196-1.422.754-2.074 2.237-.652 1.482-.311 3.83-.067 4.56s.625 1.924 1.273 2.796c.576.984 1.34 1.667 1.659 1.899s1.219.386 1.843.067c.502-.308 1.408-.485 1.766-.472.357.013 1.061.154 1.782.539.571.197 1.111.115 1.652-.105.541-.221 1.324-1.059 2.238-2.758q.52-1.185.473-1.282"
-                  />
-                </svg>
-              </div>
-              <div class="col">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  fill="currentColor"
-                  class="brand-icon d-block mx-auto"
-                  viewBox="0 0 16 16"
-                >
-                  <path
-                    fill-rule="evenodd"
-                    d="m10.995 0 .573.001q.241 0 .483.007c.35.01.705.03 1.051.093.352.063.68.166.999.329a3.36 3.36 0 0 1 1.47 1.468c.162.32.265.648.328 1 .063.347.084.7.093 1.051q.007.241.007.483l.001.573v5.99l-.001.573q0 .241-.008.483c-.01.35-.03.704-.092 1.05a3.5 3.5 0 0 1-.33 1 3.36 3.36 0 0 1-1.468 1.468 3.5 3.5 0 0 1-1 .33 7 7 0 0 1-1.05.092q-.241.007-.483.008l-.573.001h-5.99l-.573-.001q-.241 0-.483-.008a7 7 0 0 1-1.052-.092 3.6 3.6 0 0 1-.998-.33 3.36 3.36 0 0 1-1.47-1.468 3.6 3.6 0 0 1-.328-1 7 7 0 0 1-.093-1.05Q.002 11.81 0 11.568V5.005l.001-.573q0-.241.007-.483c.01-.35.03-.704.093-1.05a3.6 3.6 0 0 1 .329-1A3.36 3.36 0 0 1 1.9.431 3.5 3.5 0 0 1 2.896.1 7 7 0 0 1 3.95.008Q4.19.002 4.432 0h.573zm-.107 2.518-4.756.959H6.13a.66.66 0 0 0-.296.133.5.5 0 0 0-.16.31c-.004.027-.01.08-.01.16v5.952c0 .14-.012.275-.106.39-.095.115-.21.15-.347.177l-.31.063c-.393.08-.65.133-.881.223a1.4 1.4 0 0 0-.519.333 1.25 1.25 0 0 0-.332.995c.031.297.166.582.395.792.156.142.35.25.578.296.236.047.49.031.858-.043.196-.04.38-.102.555-.205a1.4 1.4 0 0 0 .438-.405 1.5 1.5 0 0 0 .233-.55c.042-.202.052-.386.052-.588V6.347c0-.276.08-.35.302-.404.024-.005 3.954-.797 4.138-.833.257-.049.378.025.378.294v3.524c0 .14-.001.28-.096.396-.094.115-.211.15-.348.178l-.31.062c-.393.08-.649.133-.88.223a1.4 1.4 0 0 0-.52.334 1.26 1.26 0 0 0-.34.994c.03.297.174.582.404.792a1.2 1.2 0 0 0 .577.294c.237.048.49.03.858-.044.197-.04.381-.098.556-.202a1.4 1.4 0 0 0 .438-.405q.173-.252.233-.549a2.7 2.7 0 0 0 .044-.589V2.865c0-.273-.143-.443-.4-.42-.04.003-.383.064-.424.073"
-                  />
-                </svg>
-              </div>
-              <div class="col">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  fill="currentColor"
-                  class="brand-icon d-block mx-auto"
-                  viewBox="0 0 16 16"
-                >
-                  <path
-                    d="M4.654 3c.461 0 .887.035 1.278.14.39.07.711.216.996.391s.497.426.641.747c.14.32.216.711.216 1.137 0 .496-.106.922-.356 1.242-.215.32-.566.606-.997.817.606.176 1.067.496 1.348.922s.461.957.461 1.563c0 .496-.105.922-.285 1.278a2.3 2.3 0 0 1-.782.887c-.32.215-.711.39-1.137.496a5.3 5.3 0 0 1-1.278.176L0 12.803V3zm-.285 3.978c.39 0 .71-.105.957-.285.246-.18.355-.497.355-.887 0-.216-.035-.426-.105-.567a1 1 0 0 0-.32-.355 1.8 1.8 0 0 0-.461-.176c-.176-.035-.356-.035-.567-.035H2.17v2.31c0-.005 2.2-.005 2.2-.005zm.105 4.193c.215 0 .426-.035.606-.07.176-.035.356-.106.496-.216s.25-.215.356-.39c.07-.176.14-.391.14-.641 0-.496-.14-.852-.426-1.102-.285-.215-.676-.32-1.137-.32H2.17v2.734h2.305zm6.858-.035q.428.427 1.278.426c.39 0 .746-.106 1.032-.286q.426-.32.53-.64h1.74c-.286.851-.712 1.457-1.278 1.848-.566.355-1.243.566-2.06.566a4.1 4.1 0 0 1-1.527-.285 2.8 2.8 0 0 1-1.137-.782 2.85 2.85 0 0 1-.712-1.172c-.175-.461-.25-.957-.25-1.528 0-.531.07-1.032.25-1.493.18-.46.426-.852.747-1.207.32-.32.711-.606 1.137-.782a4 4 0 0 1 1.493-.285c.606 0 1.137.105 1.598.355.46.25.817.532 1.102.958.285.39.496.851.641 1.348.07.496.105.996.07 1.563h-5.15c0 .58.21 1.11.496 1.396m2.24-3.732c-.25-.25-.642-.391-1.103-.391-.32 0-.566.07-.781.176s-.356.25-.496.39a.96.96 0 0 0-.25.497c-.036.175-.07.32-.07.46h3.196c-.07-.526-.25-.882-.497-1.132zm-3.127-3.728h3.978v.957h-3.978z"
-                  />
-                </svg>
-              </div>
-              <div class="col">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  fill="currentColor"
-                  class="brand-icon d-block mx-auto"
-                  viewBox="0 0 16 16"
-                >
-                  <path
-                    d="M8.35 5.046a.615.615 0 0 0-.54.575c-.009.13-.006.14.289.899.67 1.727.833 2.142.86 2.2q.101.215.277.395c.089.092.148.141.247.208.176.117.262.15.944.351.664.197 1.026.327 1.338.482.405.201.688.43.866.7.128.195.242.544.291.896.02.137.02.44 0 .564-.041.27-.124.495-.252.684-.067.1-.044.084.055-.039.278-.346.562-.938.707-1.475a4.42 4.42 0 0 0-2.14-5.028 70 70 0 0 0-.888-.465l-.53-.277-.353-.184c-.16-.082-.266-.138-.345-.18-.368-.192-.523-.27-.568-.283a1 1 0 0 0-.194-.03z"
-                  />
-                  <path
-                    d="M9.152 11.493a3 3 0 0 0-.135.083 320 320 0 0 0-1.513.934l-.8.496c-.012.01-.587.367-.876.543a1.9 1.9 0 0 1-.732.257c-.12.017-.349.017-.47 0a1.9 1.9 0 0 1-.884-.358 2.5 2.5 0 0 1-.365-.364 1.9 1.9 0 0 1-.34-.76 1 1 0 0 0-.027-.121c-.005-.006.004.092.022.22.018.132.057.324.098.489a4.1 4.1 0 0 0 2.487 2.796c.359.142.72.23 1.114.275.147.016.566.023.72.011a4.1 4.1 0 0 0 1.956-.661l.235-.149.394-.248.258-.163 1.164-.736c.51-.32.663-.433.9-.665.099-.097.248-.262.255-.283.002-.005.028-.046.059-.091a1.64 1.64 0 0 0 .25-.682c.02-.124.02-.427 0-.565a3 3 0 0 0-.213-.758c-.15-.314-.47-.6-.928-.83a2 2 0 0 0-.273-.12c-.006 0-.433.26-.948.58l-1.113.687z"
-                  />
-                  <path
-                    d="m3.004 12.184.03.129c.089.402.245.693.515.963a1.82 1.82 0 0 0 1.312.543c.361 0 .673-.09.994-.287l.472-.29.373-.23V5.334c0-1.537-.003-2.45-.008-2.521a1.82 1.82 0 0 0-.535-1.177c-.097-.096-.18-.16-.427-.33L4.183.24c-.239-.163-.258-.175-.33-.2a.63.63 0 0 0-.842.464c-.009.042-.01.603-.01 3.646l.003 8.035Z"
-                  />
-                </svg>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <button
-          class="carousel-control-prev"
-          type="button"
-          data-bs-target="#logoCarousel"
-          data-bs-slide="prev"
-        >
-          <span class="carousel-control-prev-icon"></span>
-        </button>
-        <button
-          class="carousel-control-next"
-          type="button"
-          data-bs-target="#logoCarousel"
-          data-bs-slide="next"
-        >
-          <span class="carousel-control-next-icon"></span>
-        </button>
-
-        <div class="carousel-indicators">
-          <button
-            type="button"
-            data-bs-target="#logoCarousel"
-            data-bs-slide-to="0"
-            class="active"
-          ></button>
-          <button
-            type="button"
-            data-bs-target="#logoCarousel"
-            data-bs-slide-to="1"
-          ></button>
-        </div>
-      </div>
-    </main>
-
-    <footer class="mt-4">
-      <div class="container">
-        <hr />
-
-        <div
-          class="d-flex flex-wrap justify-content-between align-items-center gap-3 py-3"
-        >
-          <div
-            class="d-flex flex-wrap align-items-center justify-content-center gap-3"
-          >
-            <a href="whats-new/events/20170331-ehrss-won-hkict-award-2017.html">
-              <img
-                src="https://plus.unsplash.com/premium_photo-1711134826471-437ee57e8455?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                alt="電子健康紀錄互通系統獲2017香港資訊及通訊科技獎"
-                title="電子健康紀錄互通系統獲2017香港資訊及通訊科技獎"
-                class="footer-logo"
-            /></a>
-            <a
-              href="http://www.info.gov.hk/gia/general/201712/11/P2017121100684.htm"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <img
-                src="https://images.unsplash.com/photo-1655199798186-23a85b12c4e4?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                alt="電子健康紀錄互通系統獲亞太資訊及通訊科技大獎"
-                title="電子健康紀錄互通系統獲亞太資訊及通訊科技大獎"
-                class="footer-logo"
-            /></a>
-            <a
-              href="http://www.info.gov.hk/gia/general/201802/20/P2018022000285.htm"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <img
-                src="https://images.unsplash.com/photo-1683117927786-f146451082fb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                alt="互通系統獲國際資訊及通訊科技奬項"
-                title="互通系統獲國際資訊及通訊科技奬項"
-                class="footer-logo"
-            /></a>
-          </div>
-
-          <div
-            class="d-flex flex-wrap align-items-center justify-content-center gap-3"
-          >
-            <a
-              href="http://www.w3.org/WAI/WCAG2AA-Conformance"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <img
-                src="https://images.unsplash.com/photo-1612810806695-30f7a8258391?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                alt="符合萬維網聯盟有關無障礙網頁設計指引中2.1AA級別的要求"
-                title="符合萬維網聯盟有關無障礙網頁設計指引中2.1AA級別的要求"
-                class="footer-logo"
-            /></a>
-            <a href="https://www.ehealth.gov.hk/tc/chatbot/index.html">
-              <img
-                src="https://plus.unsplash.com/premium_photo-1666739387996-2a45b0a5dab7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                alt="醫健通助理 - 健仔"
-                title="醫健通助理 - 健仔"
-                class="footer-logo"
-            /></a>
-            <a
-              href="https://www.brandhk.gov.hk/zh-hk"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <img
-                src="https://images.unsplash.com/photo-1611606063065-ee7946f0787a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                alt="香港品牌 - 亞洲國際都會"
-                title="香港品牌 - 亞洲國際都會"
-                class="footer-logo"
-            /></a>
-          </div>
-        </div>
-
-        <hr class="my-3" />
-
-        <div
-          class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 pb-3 text-center text-md-start small"
-        >
-          <div>
-            2020 © 醫健通 |
-            <a
-              href="https://www.ehealth.gov.hk/tc/important-notices/index.html"
-              class="text-decoration-none"
-              >重要告示</a
-            >
-            |
-            <a
-              href="https://www.ehealth.gov.hk/tc/privacy-policy/index.html"
-              class="text-decoration-none"
-              >私隱政策</a
-            >
-            |
-            <a
-              href="https://www.ehealth.gov.hk/tc/sitemap/index.html"
-              class="text-decoration-none"
-              >網頁指南</a
-            >
-          </div>
-          <div id="lastmodify_box">修訂日期: 2026年11月5日</div>
-        </div>
-      </div>
-    </footer>
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
-      crossorigin="anonymous"
-    ></script>
-  </body>
 </html>
