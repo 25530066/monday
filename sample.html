@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ehell</title>
-  <link rel="icon" href="https://plus.unsplash.com/premium_photo-1673953509975-576678fa6710?w=700&auto=format&fit=crop&q=60">
+  <link rel="icon"
+    href="https://plus.unsplash.com/premium_photo-1673953509975-576678fa6710?w=700&auto=format&fit=crop&q=60">
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
-        rel="stylesheet"
-        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
-        crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 
   <style>
     .top-bt {
@@ -27,61 +27,134 @@
       cursor: pointer;
     }
 
-    .margin { margin-inline: 50px; }
+    .margin {
+      margin-inline: 50px;
+    }
 
     .i {
       display: flex;
       flex-wrap: nowrap;
       align-items: center;
       justify-content: space-between;
-      margin-inline: 50px;
+
+
     }
 
     .i a {
-      color: #021250;
-      white-space: nowrap;
-      padding: 0;
       text-decoration: none;
     }
 
-     
+    .j {
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      margin-inline: 50px;
+    }
+
+    #carouselExampleInterval .carousel-item img {
+      width: 100%;
+      height: 520px;
+      object-fit: cover;
+      object-position: center 20%;
+    }
+
+
+    #logoCarousel .carousel-indicators {
+      bottom: -25px;
+      z-index: 10;
+    }
+
+    .haha {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px 30px;
+    }
+
+    .haha a {
+      color: #021250;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+      
+@media (max-width: 768px) {
+  .grid-box {
+    grid-template-columns: 1fr 1fr !important;
+    margin: 0 !important;
+    gap: 10px !important;
+  }
+  .grid-box > div {
+    width: 100% !important;
+    padding: 10px 8px !important;
+    justify-self: start !important;
+  }
+}
 
 
 
-   
-    body { padding-top: 150px; }
+@media (max-width: 992px) {
+  .banner-wrap {
+    height: auto !important;
+  }
+  .banner-wrap > div {
+    position: static !important;
+    width: auto !important;
+    inset: auto !important;
+    transform: none !important;
+    margin: 0 !important;
+  }
+  .banner-wrap > img {
+    height: auto !important;
+  }
+}
+
+
+
+      
+
+
+
+
+
+    body {
+      padding-top: 100px;
+    }
   </style>
 </head>
+
 <body>
 
-  <header class="position-fixed top-0 end-0 start-0 bg-white text-blue sticky-top" >
-<hr style="border: 0; border-top: 3px solid #5BC0BE; margin: 0 0 5px; opacity: 1;">
-      <div style="display: flex; justify-content: space-between; align-items: center;">
-    <div style="display: flex; align-items: center; gap: 12px;">
-    <a href="#" style="margin-left:50px;"><img src="https://plus.unsplash.com/premium_photo-1675808577247-2281dc17147a?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="logo" style="height: 48px; display: block;"></a>
-    <a href="#" style="text-decoration: none;font-size: 1.75rem; color: inherit;">原子健康系統</a>
-  </div>
+  <header class="position-fixed top-0 end-0 start-0 bg-white text-blue sticky-top">
+    <hr style="border: 0; border-top: 3px solid #5BC0BE; margin: 0 0 5px; opacity: 1;">
+    <div class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 py-2">
+        <div class="d-flex align-items-center gap-3">
+          <a href="#"><img src="https://plus.unsplash.com/premium_photo-1675808577247-2281dc17147a?w=700&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="logo" class="d-block" style="height: 48px"></a>
+          <a href="#" class="brand-link fs-4"style="color:inherit; text-decoration:none;">原子健康系統</a>
+        </div>
 
-<div style="display: flex; align-items: center; gap: 8px;" class="margin">
-    <a href="#" class="top-bt">文字大小</a>
-    <a href="#" class="top-bt" style="width:3em">Eng</a>
-    <span>|</span>
-    <a href="#" class="top-bt" style="width:3em">简体</a>
-    <input type="text" placeholder="搜尋🔍" class="top-bt">
-  </div>
-   </div>
-<div class="i margin">
-      <a href="">什麽是醫健通</a>
-      <a href="">你和家人</a>
-      <a href="">醫護機構和專業人員</a>
-      <a href="">醫健通流動應用程式</a>
-      <a href="">最新消息</a>
-      <a href="">聯絡我們</a>
-      <a href="" style="padding-left:80px;"><button type="button" class="btn btn-primary">立刻登記</button></a>
-    </div>
+        <div class="d-flex flex-wrap align-items-center gap-2">
+          <a href="#" class="top-bt">文字大小</a>
+          <a href="#" class="top-bt">Eng</a>
+          <span>|</span>
+          <a href="#" class="top-bt">简体</a>
+          <input type="text" placeholder="搜尋🔍" class="top-bt border rounded px-2 w-auto">
+        </div>
+      </div>
+    <nav class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 pb-2">
+        <div class="d-flex flex-wrap gap-3">
+          <a href="#" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">什麽是醫健通</a>
+          <a href="#" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">你和家人</a>
+          <a href="#" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">醫護機構和專業人員</a>
+          <a href="#" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">醫健通流動應用程式</a>
+          <a href="#" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">最新消息</a>
+          <a href="#" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">聯絡我們</a>
+        </div>
+        <a href="#" class="btn btn-primary"style="color:inherit; text-decoration:none;">立刻登記</a>
+      </nav>
 
 
-</header>
+  </header>
 <body>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
           integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
