@@ -77,9 +77,41 @@
       text-decoration: none;
       white-space: nowrap;
     }
+      
+@media (max-width: 768px) {
+  .grid-box {
+    grid-template-columns: 1fr 1fr !important;
+    margin: 0 !important;
+    gap: 10px !important;
+  }
+  .grid-box > div {
+    width: 100% !important;
+    padding: 10px 8px !important;
+    justify-self: start !important;
+  }
+}
 
 
 
+@media (max-width: 992px) {
+  .banner-wrap {
+    height: auto !important;
+  }
+  .banner-wrap > div {
+    position: static !important;
+    width: auto !important;
+    inset: auto !important;
+    transform: none !important;
+    margin: 0 !important;
+  }
+  .banner-wrap > img {
+    height: auto !important;
+  }
+}
+
+
+
+      
 
 
 
@@ -98,7 +130,7 @@
     <div class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 py-2">
         <div class="d-flex align-items-center gap-3">
           <a href="#"><img src="https://plus.unsplash.com/premium_photo-1675808577247-2281dc17147a?w=700&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="logo" class="d-block" style="height: 48px"></a>
-          <a href="#" class="brand-link fs-4">原子健康系統</a>
+          <a href="#" class="brand-link fs-4"style="color:inherit; text-decoration:none;">原子健康系統</a>
         </div>
 
         <div class="d-flex flex-wrap align-items-center gap-2">
@@ -111,14 +143,14 @@
       </div>
     <nav class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 pb-2">
         <div class="d-flex flex-wrap gap-3">
-          <a href="#" class="white-space: nowrap;">什麽是醫健通</a>
-          <a href="#" class="white-space: nowrap;">你和家人</a>
-          <a href="#" class="white-space: nowrap;">醫護機構和專業人員</a>
-          <a href="#" class="white-space: nowrap;">醫健通流動應用程式</a>
-          <a href="#" class="white-space: nowrap;">最新消息</a>
-          <a href="#" class="white-space: nowrap;">聯絡我們</a>
+          <a href="#" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">什麽是醫健通</a>
+          <a href="#" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">你和家人</a>
+          <a href="#" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">醫護機構和專業人員</a>
+          <a href="#" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">醫健通流動應用程式</a>
+          <a href="#" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">最新消息</a>
+          <a href="#" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">聯絡我們</a>
         </div>
-        <a href="#" class="btn btn-primary">立刻登記</a>
+        <a href="#" class="btn btn-primary"style="color:inherit; text-decoration:none;">立刻登記</a>
       </nav>
 
 
@@ -416,7 +448,7 @@
     <h3 class="text-center">為你和家人提供終身的電子健康紀錄</h3>
     <br>
 
-    <div style="position: relative;">
+    <div class="banner-wrap" style="position: relative;">
 
       <img
         src="https://images.unsplash.com/photo-1542037104857-ffbb0b9155fb?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
@@ -481,7 +513,7 @@
 
 
 
-    <div style="position: relative;">
+    <div class="banner-wrap" style="position: relative;">
 
       <img
         src="https://images.unsplash.com/photo-1775947933085-30050ddad6b3?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
@@ -681,7 +713,9 @@
         </div>
       </div>
     </section>
+    <div class="d-flex align-items-center justify-content-center gap-0>
     <div style="margin-inline: 250px;">*截至2023年11月底，申請登記醫健通的人數已達6百萬。</div>
+</div>
     <br>
     <br>
     <a href="#" class="d-inline-flex flex-column align-items-center gap-2
@@ -700,11 +734,11 @@
     </a>
 
 
-
+    
     <div class="bg-primary py-1 m-0 text-white margin">
       <div class="mx-auto" style="padding: 0 20px;">
 
-        <div class="d-grid  column-gap-3 mx-5 justify-items-center align-items-start my-4"
+        <div class="grid-box d-grid  column-gap-3 mx-5 justify-items-center align-items-start my-4"
           style="grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;">
           <div class="p-2 d-flex flex-column gap-2">
             <h2>快速連結</h2>
@@ -712,6 +746,7 @@
 
           <div class="p-3">
             <a href="#" class="text-white text-decoration-none">
+	
               <h5 class="fw-bold mb-3">什麽是醫健通</h5>
             </a>
             <ul class="mb-0 ps-3">
