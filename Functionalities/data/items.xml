@@ -1,0 +1,413 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<items>
+    <item>
+        <id>1</id>
+        <title>你和家人</title>
+        <category>市民</category>
+        <image>img/you-and-family-graphic.png</image>
+        <description>任何持有有效身分證明文件的人士，均可加入醫健通。</description>
+        <description2 />
+        <featured>1</featured>
+        <detail>
+            <heading>如何登記 — 你和家人</heading>
+            <banner>img/who-can-join-desktop.jpg</banner>
+            <intro>醫健通接受自願登記，並不收取登記費用。你可按需要選擇以下登記方法。</intro>
+            <source>https://www.ehealth.gov.hk/tc/you-and-your-family/how-to-register/index.html</source>
+            <phone>(852) 3467 6300</phone>
+            <sections>
+                <section>
+                    <heading>使用流動應用程式</heading>
+                    <layout>text</layout>
+                    <blocks>
+                        <block>
+                            <paragraphs>
+                                <paragraph>醫健通流動應用程式提供登記途徑。符合條件的本人申請者可透過「智方便」或「HA Go」提供資料並核實身份；適用年齡及條件請查看官方說明。</paragraph>
+                            </paragraphs>
+                            <points />
+                            <buttons />
+                        </block>
+                    </blocks>
+                </section>
+                <section>
+                    <heading>網上遞交申請</heading>
+                    <layout>text</layout>
+                    <blocks>
+                        <block>
+                            <paragraphs>
+                                <paragraph>你可經網上提交登記申請。使用「智方便」可同時進行身份核實；以其他方式網上申請的人士，可能需要其後到登記地點核實身份。</paragraph>
+                            </paragraphs>
+                            <points />
+                            <buttons />
+                        </block>
+                    </blocks>
+                </section>
+                <section>
+                    <heading>其他登記方法</heading>
+                    <layout>text</layout>
+                    <blocks>
+                        <block>
+                            <paragraphs>
+                                <paragraph>你亦可選擇親身登記，或使用郵寄、傳真及投遞箱遞交申請。所需文件及詳細安排請參閱官方登記頁面。</paragraph>
+                            </paragraphs>
+                            <points />
+                            <buttons />
+                        </block>
+                    </blocks>
+                </section>
+            </sections>
+        </detail>
+        <home>
+            <title>你和家人</title>
+            <description>以電子方式儲存，讓獲授權的醫護機構，為你提供更有效率和優質的醫護服務。</description>
+            <background>img/home/content-banner-01-desktop.jpg</background>
+            <alignment>left</alignment>
+            <links>
+                <link>
+                    <label>如何登記</label>
+                    <icon>img/home/how-to-reg-quick-icon.png</icon>
+                    <url>item-detail.php?id=1</url>
+                </link>
+                <link>
+                    <label>核實身份</label>
+                    <icon>img/home/activate-quick-icon.png</icon>
+                    <url>https://www.ehealth.gov.hk/tc/you-and-your-family/identity-verification.html</url>
+                </link>
+                <link>
+                    <label>互通同意</label>
+                    <icon>img/home/consent-quick-icon.png</icon>
+                    <url>https://www.ehealth.gov.hk/tc/you-and-your-family/sharing-consent/</url>
+                </link>
+                <link>
+                    <label>更多內容</label>
+                    <icon>img/home/more-content-quick-icon.png</icon>
+                    <url>who-can-join.php?category=%E5%B8%82%E6%B0%91</url>
+                </link>
+            </links>
+        </home>
+    </item>
+    <item>
+        <id>2</id>
+        <title>醫護機構和醫護專業人員</title>
+        <category>醫護</category>
+        <image>img/organization-graphic.png</image>
+        <description>任何持有有效證明文件的合資格醫護機構，均可加入醫健通。</description>
+        <description2>持有有效專業登記的醫護專業人員，可向其服務的醫護機構申請開設醫健通帳戶。</description2>
+        <featured>1</featured>
+        <detail>
+            <heading>如何登記 — 醫護機構和醫護專業人員</heading>
+            <banner>img/hcp-how-to-join-desktop.jpg</banner>
+            <intro>透過簡單步驟，醫護機構即可完成醫健通登記，費用全免。</intro>
+            <source>https://www.ehealth.gov.hk/tc/healthcare-provider-and-professional/how-to-register/index.html</source>
+            <phone>(852) 3467 6230</phone>
+            <sections>
+                <section>
+                    <heading>填寫表格及準備文件</heading>
+                    <layout>documents</layout>
+                    <blocks>
+                        <block>
+                            <paragraphs>
+                                <paragraph>閱讀下列文件</paragraph>
+                            </paragraphs>
+                            <points>
+                                <point>登記醫健通的注意事項（只有英文版）</point>
+                                <point>醫健通醫護提供者指南</point>
+                                <point>電子健康紀錄通訊組件(ELSA)及香港臨床醫療術語表(HKCTT)特許協議（只有英文版） 更新</point>
+                                <point>使用醫健通安全連線的條款（只有英文版）</point>
+                                <point>醫護機構登記醫健通的條件 私家醫院（只有英文版）／非私家醫院（只有英文版）</point>
+                                <point>使用電子健康紀錄作醫護用途的實務守則</point>
+                                <point>收集個人資料聲明（PDF版本）（只有英文版）</point>
+                            </points>
+                            <buttons />
+                        </block>
+                        <block>
+                            <paragraphs>
+                                <paragraph>按醫護機構類別，準備有效的證明文件</paragraph>
+                            </paragraphs>
+                            <points />
+                            <image>img/hcp-register-2.png</image>
+                            <caption>遞交申請插圖</caption>
+                            <buttons>
+                                <button>網上遞交申請（只有英文版）</button>
+                            </buttons>
+                        </block>
+                        <block>
+                            <paragraphs>
+                                <paragraph>查詢申請狀況、遞交補充文件或下載醫健通安全連線</paragraph>
+                            </paragraphs>
+                            <points />
+                            <image>img/hcp-register-3.png</image>
+                            <caption>查詢申請插圖</caption>
+                            <buttons>
+                                <button>登入</button>
+                            </buttons>
+                        </block>
+                    </blocks>
+                </section>
+                <section>
+                    <heading>只需5個簡單步驟完成申請</heading>
+                    <layout>steps</layout>
+                    <blocks>
+                        <block>
+                            <paragraphs>
+                                <paragraph>步驟1提供醫護機構資料</paragraph>
+                            </paragraphs>
+                            <points />
+                            <image>img/hcp-register-step-1.png</image>
+                            <caption>步驟1插圖</caption>
+                            <buttons />
+                        </block>
+                        <block>
+                            <paragraphs>
+                                <paragraph>步驟2提供醫護機構用戶資料</paragraph>
+                            </paragraphs>
+                            <points />
+                            <image>img/hcp-register-step-2.png</image>
+                            <caption>步驟2插圖</caption>
+                            <buttons />
+                        </block>
+                        <block>
+                            <paragraphs>
+                                <paragraph>步驟3提供醫護服務地點資料</paragraph>
+                            </paragraphs>
+                            <points />
+                            <image>img/hcp-register-step-3.png</image>
+                            <caption>步驟3插圖</caption>
+                            <buttons />
+                        </block>
+                        <block>
+                            <paragraphs>
+                                <paragraph>步驟4上載證明文件</paragraph>
+                            </paragraphs>
+                            <points />
+                            <image>img/hcp-register-step-4.png</image>
+                            <caption>步驟4插圖</caption>
+                            <buttons />
+                        </block>
+                        <block>
+                            <paragraphs>
+                                <paragraph>步驟5查看並遞交申請</paragraph>
+                            </paragraphs>
+                            <points />
+                            <image>img/hcp-register-step-5.png</image>
+                            <caption>步驟5插圖</caption>
+                            <buttons />
+                        </block>
+                    </blocks>
+                </section>
+                <section>
+                    <heading>技術設置</heading>
+                    <layout>technical</layout>
+                    <blocks>
+                        <block>
+                            <paragraphs>
+                                <paragraph>1. 電子健康紀錄申請及諮詢中心收到文件並接受申請後，你將收到：</paragraph>
+                            </paragraphs>
+                            <points>
+                                <point>一封包含安裝醫健通安全連線說明的接受郵件；以及</point>
+                                <point>一封包含安裝所需密碼的郵件。</point>
+                            </points>
+                            <image>img/hcp-register-technical-step-1.png</image>
+                            <caption>技術設置步驟1</caption>
+                            <buttons />
+                        </block>
+                        <block>
+                            <paragraphs>
+                                <paragraph>2. 你必須安裝醫健通安全連線才能登入醫健通系統。</paragraph>
+                            </paragraphs>
+                            <points />
+                            <image>img/hcp-register-technical-step-2.png</image>
+                            <caption>技術設置步驟2</caption>
+                            <buttons />
+                        </block>
+                        <block>
+                            <paragraphs>
+                                <paragraph>3. 收到電子郵件14天後，你的「醫健通」登記將被視為有效。</paragraph>
+                            </paragraphs>
+                            <points />
+                            <image>img/hcp-register-technical-step-3.png</image>
+                            <caption>技術設置步驟3</caption>
+                            <buttons />
+                        </block>
+                        <block>
+                            <paragraphs>
+                                <paragraph>4. 如果需要技術支援，你可以在收到電子郵件後14天內登入「醫護機構登記」系統並提交請求。</paragraph>
+                            </paragraphs>
+                            <points />
+                            <image>img/hcp-register-technical-step-4.png</image>
+                            <caption>技術設置步驟4</caption>
+                            <buttons />
+                        </block>
+                        <block>
+                            <paragraphs>
+                                <paragraph>用戶管理員及其他使用者帳戶</paragraph>
+                                <paragraph>用戶管理員負責為員工開立使用者帳戶。 建立使用者帳戶申請表（只有英文版）</paragraph>
+                                <paragraph>要新增／調任用戶管理員，請遞交「更改醫護機構／醫護服務地點資料同意書」（只有英文版）至電子健康紀錄申請及諮詢中心。</paragraph>
+                                <paragraph>如何管理帳戶</paragraph>
+                            </paragraphs>
+                            <points />
+                            <image>img/hcp-register-ua.png</image>
+                            <caption>使用者帳戶插圖</caption>
+                            <buttons />
+                        </block>
+                    </blocks>
+                </section>
+                <section>
+                    <heading>完成登記後，你將收到：</heading>
+                    <layout>gifts</layout>
+                    <blocks>
+                        <block>
+                            <paragraphs>
+                                <paragraph>確認電郵</paragraph>
+                            </paragraphs>
+                            <points />
+                            <image>img/confirm-letter.png</image>
+                            <caption>確認電郵</caption>
+                            <buttons />
+                        </block>
+                        <block>
+                            <paragraphs>
+                                <paragraph>張貼於醫護服務地點的醫健通標籤</paragraph>
+                            </paragraphs>
+                            <points />
+                            <image>img/ehealth-label.png</image>
+                            <caption>張貼於醫護服務地點的醫健通標籤</caption>
+                            <buttons />
+                        </block>
+                        <block>
+                            <paragraphs>
+                                <paragraph>用於病人登記的香港身份證讀卡器</paragraph>
+                            </paragraphs>
+                            <points />
+                            <image>img/card-reader.png</image>
+                            <caption>用於病人登記的香港身份證讀卡器</caption>
+                            <buttons />
+                        </block>
+                        <block>
+                            <paragraphs>
+                                <paragraph>連接醫健通的技術諮詢</paragraph>
+                            </paragraphs>
+                            <points />
+                            <image>img/tech-consult.png</image>
+                            <caption>連接醫健通的技術諮詢</caption>
+                            <buttons />
+                        </block>
+                    </blocks>
+                </section>
+                <section>
+                    <heading>醫護機構登記冊</heading>
+                    <layout>text</layout>
+                    <blocks>
+                        <block>
+                            <paragraphs>
+                                <paragraph>於成功登記後，醫護機構名稱、登記服務地點的地址和聯絡電話將被刊載於醫健通網站上的醫護機構登記冊內供市民查閱。</paragraph>
+                                <paragraph>醫護機構將獲提供醫健通標籤，以展示於其處所及予以識別為醫健通參加者。</paragraph>
+                                <paragraph>搜尋已登記醫護機構</paragraph>
+                            </paragraphs>
+                            <points />
+                            <buttons />
+                        </block>
+                    </blocks>
+                </section>
+                <section>
+                    <heading>《電子健康系統條例》（第625章）指定的醫護專業人員</heading>
+                    <layout>text</layout>
+                    <blocks>
+                        <block>
+                            <paragraphs>
+                                <paragraph>登記醫健通是以醫護機構為單位。如您受僱的醫護機構已參與醫健通，您須獲得僱主授權登入。此外，您亦須在相關專業委員會及註冊組織持有有效的專業資格。</paragraph>
+                                <paragraph>醫護專業人員入門指南</paragraph>
+                            </paragraphs>
+                            <points>
+                                <point>醫生、牙醫、助產士、護士、藥劑師、醫務化驗師、職業治療師、第I部分視光師、放射技師、物理治療師、牙齒衞生員、脊醫及中醫</point>
+                                <point>持有效專業登記的醫護專業人員，可向其執業的醫護機構申請開設醫健通帳戶</point>
+                            </points>
+                            <buttons />
+                        </block>
+                    </blocks>
+                </section>
+                <section>
+                    <heading>相關資料</heading>
+                    <layout>text</layout>
+                    <blocks>
+                        <block>
+                            <paragraphs />
+                            <points>
+                                <point>私隱政策聲明（PDF版本）</point>
+                            </points>
+                            <buttons />
+                        </block>
+                    </blocks>
+                </section>
+                <section>
+                    <heading>常見問題</heading>
+                    <layout>questions</layout>
+                    <blocks>
+                        <block>
+                            <paragraphs>
+                                <paragraph>機構如欲登記參與醫健通，應怎麼辦？</paragraph>
+                            </paragraphs>
+                            <points />
+                            <buttons />
+                        </block>
+                        <block>
+                            <paragraphs>
+                                <paragraph>我們是一個醫療集團，在全港設有多間診所。我們可否只為部分診所登記參與醫健通？</paragraph>
+                            </paragraphs>
+                            <points />
+                            <buttons />
+                        </block>
+                        <block>
+                            <paragraphs>
+                                <paragraph>我在一間個人執業的小型診所工作。雖然我支持醫健通及電子健康紀錄互通的概念，但我沒有額外的能力和資源在診所內設置供病人登記的設施。那麼我還可以登記參與醫健通嗎？</paragraph>
+                            </paragraphs>
+                            <points />
+                            <buttons />
+                        </block>
+                        <block>
+                            <paragraphs>
+                                <paragraph>我有自己的診所，同時也是一些私家醫院的到診醫生。我應登記成為醫護機構，還是診所或有關私家醫院轄下的醫護專業人員？</paragraph>
+                            </paragraphs>
+                            <points />
+                            <buttons />
+                        </block>
+                        <block>
+                            <paragraphs>
+                                <paragraph>我的診所並未準備好將有關紀錄上載至醫健通，那我的診所仍可參與醫健通嗎？</paragraph>
+                            </paragraphs>
+                            <points />
+                            <buttons />
+                        </block>
+                    </blocks>
+                </section>
+            </sections>
+        </detail>
+        <home>
+            <title>醫護機構和專業人員</title>
+            <description>不同醫護機構如私家醫院、診所、安老院舍和社福機構，歡迎加入。</description>
+            <background>img/home/content-banner-02-desktop.jpg</background>
+            <alignment>right</alignment>
+            <links>
+                <link>
+                    <label>如何登記</label>
+                    <icon>img/home/how-to-join-quick-icon.png</icon>
+                    <url>item-detail.php?id=2</url>
+                </link>
+                <link>
+                    <label>支援病人</label>
+                    <icon>img/home/how-patient-activate-quick-icon.png</icon>
+                    <url>https://www.ehealth.gov.hk/tc/healthcare-provider-and-professional/support/patient-support/index.html</url>
+                </link>
+                <link>
+                    <label>技術支援</label>
+                    <icon>img/home/support-quick-icon.png</icon>
+                    <url>https://www.ehealth.gov.hk/tc/healthcare-provider-and-professional/support/technical-support/index.html</url>
+                </link>
+                <link>
+                    <label>更多內容</label>
+                    <icon>img/home/more-content-quick-icon.png</icon>
+                    <url>who-can-join.php?category=%E9%86%AB%E8%AD%B7</url>
+                </link>
+            </links>
+        </home>
+    </item>
+</items>
