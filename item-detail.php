@@ -35,7 +35,7 @@ if (!isset($_GET["id"]) || !is_string($_GET["id"])) {
 }
 
 $pageTitle = "登記資料";
-$banner = "img/ehealth/who-can-join-desktop.jpg";
+$banner = "img/who-can-join-desktop.jpg";
 if ($item !== null) {
     $pageTitle = (string) $item->detail->heading;
     $banner = (string) $item->detail->banner;
@@ -48,7 +48,7 @@ if ($item !== null) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title><?php echo escapeHtml($pageTitle); ?> - 醫健通</title>
-  <link rel="icon" href="img/ehealth/ehealth-logo.jpg">
+  <link rel="icon" href="img/ehealth-logo.jpg">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
         rel="stylesheet"
         integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
@@ -95,9 +95,6 @@ if ($item !== null) {
    
     body { padding-top: 150px; }
   
-    header { z-index: 1000; }
-    footer { clear: both; margin-top: 24px; }
-    footer .text a { color: #0750a0; text-decoration: none; }
 
     /* Registration detail styles. */
 
@@ -277,7 +274,7 @@ if ($item !== null) {
     }
 
     .eh-banner {
-      background-image: url("img/ehealth/hcp-how-to-join-desktop.jpg");
+      background-image: url("img/hcp-how-to-join-desktop.jpg");
     }
     .eh-intro {
       padding: 10px 0 20px;
@@ -444,56 +441,70 @@ if ($item !== null) {
     .eh-detail-banner { position: relative; overflow: hidden; }
     .eh-detail-banner > img { position: absolute; width: 100%; height: 180px; object-fit: cover; }
     .eh-detail-banner > .eh-container { position: relative; }
-    .eh-banner h1 { font-size: 26px; }
+    .eh-detail-context { color: #0750a0; }
     @media (max-width: 760px) {
       .eh-banner h1 { padding-top: 45px; font-size: 22px; }
     }
   </style>
+  <link rel="stylesheet" href="css/team-layout.css">
 </head>
 <body>
   <!-- Shared header. -->
-<header class="position-fixed top-0 end-0 start-0 bg-white text-blue" >
-<hr style="border: 0; border-top: 3px solid #5BC0BE; margin: 0 0 5px; opacity: 1;">
-      <div style="display: flex; justify-content: space-between; align-items: center;">
-    <div style="display: flex; align-items: center; gap: 12px;">
-    <a style="margin-left:50px;"><img src="https://plus.unsplash.com/premium_photo-1675808577247-2281dc17147a?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="logo" style="height: 48px; display: block;"></a>
-    <a style="text-decoration: none;font-size: 1.75rem; color: inherit;">原子健康系統</a>
-  </div>
+<header class="position-fixed top-0 end-0 start-0 bg-white text-blue sticky-top">
+    <hr style="border: 0; border-top: 3px solid #5BC0BE; margin: 0 0 5px; opacity: 1;">
+    <div class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 py-2">
+        <div class="d-flex align-items-center gap-3">
+          <a href="final-project-frontend.php"><img src="https://plus.unsplash.com/premium_photo-1675808577247-2281dc17147a?w=700&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="logo" class="d-block" style="height: 48px"></a>
+          <a href="final-project-frontend.php" class="brand-link fs-4"style="color:inherit; text-decoration:none;">原子健康系統</a>
+        </div>
 
-<div style="display: flex; align-items: center; gap: 8px;" class="margin">
-    <a class="top-bt">文字大小</a>
-    <a class="top-bt" style="width:3em">Eng</a>
-    <span>|</span>
-    <a class="top-bt" style="width:3em">简体</a>
-    <input type="text" placeholder="搜尋🔍" class="top-bt">
-  </div>
-   </div>
-<div class="i margin">
-      <a>什麽是醫健通</a>
-      <a>你和家人</a>
-      <a>醫護機構和專業人員</a>
-      <a>醫健通流動應用程式</a>
-      <a>最新消息</a>
-      <a>聯絡我們</a>
-      <span style="padding-left:80px;"><button type="button" class="btn btn-primary">立刻登記</button></span>
-    </div>
+        <div class="d-flex flex-wrap align-items-center gap-2">
+          <a href="#" class="top-bt">文字大小</a>
+          <a href="#" class="top-bt">Eng</a>
+          <span>|</span>
+          <a href="#" class="top-bt">简体</a>
+          <input type="text" placeholder="搜尋🔍" class="top-bt border rounded px-2 w-auto">
+        </div>
+      </div>
+    <nav class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 pb-2">
+        <div class="d-flex flex-wrap gap-3">
+          <a href="final-project-frontend.php#about-ehealth" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">什麽是醫健通</a>
+          <a href="item-detail.php?id=1" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">你和家人</a>
+          <a href="item-detail.php?id=2" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">醫護機構和專業人員</a>
+          <a href="#" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">醫健通流動應用程式</a>
+          <a href="#" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">最新消息</a>
+          <a href="contect.html" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">聯絡我們</a>
+        </div>
+        <a href="register.html" class="btn btn-primary"style="color:inherit; text-decoration:none;">立刻登記</a>
+      </nav>
 
 
-</header>
+  </header>
   <!-- Display the selected XML record or a useful error message. -->
   <main class="eh-page" id="page-top">
     <div class="eh-banner eh-detail-banner">
       <img src="<?php echo escapeHtml($banner); ?>" alt="">
-      <div class="eh-container"><h1><?php echo escapeHtml($pageTitle); ?></h1></div>
+      <div class="eh-container"><h1>如何登記</h1></div>
     </div>
+    <?php if ($item !== null && (string) $item->id === "2") { ?>
+    <div class="eh-tabs">
+        <span>概覽</span>
+        <span class="eh-current">如何登記</span>
+        <span>技術要求</span>
+        <span>eHealth Pro</span>
+        <span>資源</span>
+        <span>支援</span>
+      </div>
+    <?php } else { ?>
     <div class="eh-tabs"><span class="eh-current">如何登記</span></div>
+    <?php } ?>
     <div class="eh-container">
       <p class="eh-detail-summary"><a href="who-can-join.php">返回誰可參加</a></p>
 
       <?php if ($errorMessage !== "") { ?>
         <p role="alert"><?php echo escapeHtml($errorMessage); ?></p>
       <?php } else { ?>
-        <p class="eh-blue">分類：<?php echo escapeHtml($item->category); ?></p>
+        <p class="eh-detail-context"><?php echo escapeHtml($item->title); ?></p>
         <p class="eh-intro"><?php echo escapeHtml($item->detail->intro); ?></p>
 
         <!-- Each XML section contains a heading and a list of content blocks. -->
@@ -521,7 +532,7 @@ if ($item !== null) {
           }
           ?>
           <section class="<?php echo escapeHtml($sectionClass); ?>">
-            <h2><?php echo escapeHtml($section->heading); ?></h2>
+            <h2<?php if ($layout === "steps" || $layout === "gifts") { echo ' class="eh-center"'; } ?>><?php echo escapeHtml($section->heading); ?></h2>
             <?php foreach ($section->blocks->block as $block) { ?>
               <div class="<?php echo escapeHtml($blockClass); ?>">
                 <?php if ($layout !== "documents" && (string) $block->image !== "") { ?>
@@ -571,73 +582,70 @@ if ($item !== null) {
   <!-- Shared footer. -->
 <footer>
     <div class="margin">
-        <hr>
-        <div class="container-fluid">
-            <div class="row">
-                <div class="container details">
-                    <div style="float: left;">
-                        <div class="icons">
-                            <a>
-                                <img src="https://plus.unsplash.com/premium_photo-1711134826471-437ee57e8455?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                                    alt="電子健康紀錄互通系統獲2017香港資訊及通訊科技獎" title="電子健康紀錄互通系統獲2017香港資訊及通訊科技獎" style="height: 60px;
+      <hr>
+      <div class="container-fluid">
+        <div class="row">
+          <div class="container details">
+            <div style="float: left;">
+              <div class="icons">
+                <a href="https://www.ehealth.gov.hk/tc/whats-new/events/20170331-ehrss-won-hkict-award-2017.html">
+                  <img
+                    src="https://plus.unsplash.com/premium_photo-1711134826471-437ee57e8455?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    alt="電子健康紀錄互通系統獲2017香港資訊及通訊科技獎" title="電子健康紀錄互通系統獲2017香港資訊及通訊科技獎" style="height: 60px;
     width: auto;  object-fit: contain;"></a>
-                            <a target="_blank"
-                                rel="noopener noreferrer">
-                                <img src="https://images.unsplash.com/photo-1655199798186-23a85b12c4e4?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                                    alt="電子健康紀錄互通系統獲亞太資訊及通訊科技大獎" title="電子健康紀錄互通系統獲亞太資訊及通訊科技大獎" style="height: 60px;
+                <a href="http://www.info.gov.hk/gia/general/201712/11/P2017121100684.htm" target="_blank"
+                  rel="noopener noreferrer">
+                  <img
+                    src="https://images.unsplash.com/photo-1655199798186-23a85b12c4e4?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    alt="電子健康紀錄互通系統獲亞太資訊及通訊科技大獎" title="電子健康紀錄互通系統獲亞太資訊及通訊科技大獎" style="height: 60px;
     width: auto; object-fit: contain;"></a>
-                            <a target="_blank"
-                                rel="noopener noreferrer">
-                                <img src="https://images.unsplash.com/photo-1683117927786-f146451082fb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                                    alt="互通系統獲國際資訊及通訊科技奬項" title="互通系統獲國際資訊及通訊科技奬項"
-                                    style="height: 60px;  width: auto; object-fit: contain;"></a>
-                        </div>
-                    </div>
-                    <div style="float: right;">
-                        <div class="icons">
-                            <a target="_blank"
-                                rel="noopener noreferrer">
-                                <img src="https://images.unsplash.com/photo-1612810806695-30f7a8258391?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                                    alt="符合萬維網聯盟有關無障礙網頁設計指引中2.1AA級別的要求" title="符合萬維網聯盟有關無障礙網頁設計指引中2.1AA級別的要求"
-                                    style="height: 60px;  width: auto; object-fit: contain;"></a>
-                            <a>
-                                <img src="https://plus.unsplash.com/premium_photo-1666739387996-2a45b0a5dab7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                                    alt="醫健通助理 - 健仔" title="醫健通助理 - 健仔"
-                                    style="height: 60px;  width: auto; object-fit: contain;"></a>
-                            <a target="_blank" rel="noopener noreferrer">
-                                <img src="https://images.unsplash.com/photo-1611606063065-ee7946f0787a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                                    alt="香港品牌 - 亞洲國際都會" title="香港品牌 - 亞洲國際都會"
-                                    style="height: 60px;  width: auto; object-fit: contain;">
-                            </a>
-                        </div>
-                    </div>
-                
-<div style="clear: both;"></div>
-</div>
-                <div style="clear: both;"></div>
-                <br>
-                <hr class="my-3">
+                <a href="http://www.info.gov.hk/gia/general/201802/20/P2018022000285.htm" target="_blank"
+                  rel="noopener noreferrer">
+                  <img
+                    src="https://images.unsplash.com/photo-1683117927786-f146451082fb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    alt="互通系統獲國際資訊及通訊科技奬項" title="互通系統獲國際資訊及通訊科技奬項"
+                    style="height: 60px;  width: auto; object-fit: contain;"></a>
+              </div>
             </div>
-            <div class="row p-2">
-                <div class="container details footermenu">
-                    <div style="float:left">
-                        <div class="text">2020 © 醫健通 |
-                            <a>重要告示</a> |
-                            <a>私隱政策</a> |
-                            <a>網頁指南</a>
-                        </div>
-                    </div>
-                    <div style="float:right">
-                        <div class="text" id="lastmodify_box">修訂日期: 2026年11月5日
-                            
-                        </div>
-                    </div>
-                
-<div style="clear: both;"></div>
-</div>
+            <div style="float: right;">
+              <div class="icons">
+                <a href="http://www.w3.org/WAI/WCAG2AA-Conformance" target="_blank" rel="noopener noreferrer">
+                  <img
+                    src="https://images.unsplash.com/photo-1612810806695-30f7a8258391?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    alt="符合萬維網聯盟有關無障礙網頁設計指引中2.1AA級別的要求" title="符合萬維網聯盟有關無障礙網頁設計指引中2.1AA級別的要求"
+                    style="height: 60px;  width: auto; object-fit: contain;"></a>
+                <a href="https://www.ehealth.gov.hk/tc/chatbot/index.html">
+                  <img
+                    src="https://plus.unsplash.com/premium_photo-1666739387996-2a45b0a5dab7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    alt="醫健通助理 - 健仔" title="醫健通助理 - 健仔" style="height: 60px;  width: auto; object-fit: contain;"></a>
+                <a href="https://www.brandhk.gov.hk/zh-hk" target="_blank" rel="noopener noreferrer">
+                  <img
+                    src="https://images.unsplash.com/photo-1611606063065-ee7946f0787a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    alt="香港品牌 - 亞洲國際都會" title="香港品牌 - 亞洲國際都會" style="height: 60px;  width: auto; object-fit: contain;">
+                </a>
+              </div>
             </div>
+          </div>
+          <br>
+          <hr class="my-3">
         </div>
+        <div class="row p-2">
+          <div class="container details footermenu">
+            <div style="float:left">
+              <div class="text">2020 © 醫健通 |
+                <a href="https://www.ehealth.gov.hk/tc/important-notices/index.html">重要告示</a> |
+                <a href="https://www.ehealth.gov.hk/tc/privacy-policy/index.html">私隱政策</a> |
+                <a href="https://www.ehealth.gov.hk/tc/sitemap/index.html">網頁指南</a>
+              </div>
+            </div>
+            <div style="float:right">
+              <div class="text" id="lastmodify_box">修訂日期: 2026年11月5日
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
-</footer>
+  </footer>
 </body>
 </html>

@@ -26,477 +26,186 @@ foreach ($items->item as $item) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>首頁 - 醫健通</title>
-  <link rel="icon" href="img/ehealth/ehealth-logo.jpg">
+  <link rel="icon" href="img/ehealth-logo.jpg">
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 
   <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/home-reference.css">
+  <link rel="stylesheet" href="css/team-layout.css">
 </head>
 
 <body id="page-top">
 
   <!-- Shared navigation. --><header class="position-fixed top-0 end-0 start-0 bg-white text-blue sticky-top">
     <hr style="border: 0; border-top: 3px solid #5BC0BE; margin: 0 0 5px; opacity: 1;">
-    <div style="display: flex; justify-content: space-between; align-items: center;">
-      <div style="display: flex; align-items: center; gap: 12px;">
-        <a href="final-project-frontend.php" style="margin-left:50px;"><img src="https://plus.unsplash.com/premium_photo-1675808577247-2281dc17147a?w=700&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="logo" style="height: 48px; display: block;"></a>
-        <a href="final-project-frontend.php" style="text-decoration: none;font-size: 1.75rem; color: inherit;">原子健康系統</a>
-      </div>
+    <div class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 py-2">
+        <div class="d-flex align-items-center gap-3">
+          <a href="final-project-frontend.php"><img src="https://plus.unsplash.com/premium_photo-1675808577247-2281dc17147a?w=700&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="logo" class="d-block" style="height: 48px"></a>
+          <a href="final-project-frontend.php" class="brand-link fs-4"style="color:inherit; text-decoration:none;">原子健康系統</a>
+        </div>
 
-      <div style="display: flex; align-items: center; gap: 8px;" class="margin">
-        <a href="#" class="top-bt">文字大小</a>
-        <a href="#" class="top-bt" style="width:3em">Eng</a>
-        <span>|</span>
-        <a href="#" class="top-bt" style="width:3em">简体</a>
-        <input type="text" placeholder="搜尋🔍" class="top-bt" aria-label="搜尋">
+        <div class="d-flex flex-wrap align-items-center gap-2">
+          <a href="#" class="top-bt">文字大小</a>
+          <a href="#" class="top-bt">Eng</a>
+          <span>|</span>
+          <a href="#" class="top-bt">简体</a>
+          <input type="text" placeholder="搜尋🔍" class="top-bt border rounded px-2 w-auto">
+        </div>
       </div>
-    </div>
-    <div class="i margin">
-      <a href="#about-ehealth">什麽是醫健通</a>
-      <a href="item-detail.php?id=1">你和家人</a>
-      <a href="item-detail.php?id=2">醫護機構和專業人員</a>
-      <a href="">醫健通流動應用程式</a>
-      <a href="">最新消息</a>
-      <a href="contect.html">聯絡我們</a>
-      <a href="register.html" style="padding-left:80px;"><span class="btn btn-primary">立刻登記</span></a>
-    </div>
+    <nav class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 pb-2">
+        <div class="d-flex flex-wrap gap-3">
+          <a href="final-project-frontend.php#about-ehealth" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">什麽是醫健通</a>
+          <a href="item-detail.php?id=1" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">你和家人</a>
+          <a href="item-detail.php?id=2" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">醫護機構和專業人員</a>
+          <a href="#" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">醫健通流動應用程式</a>
+          <a href="#" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">最新消息</a>
+          <a href="contect.html" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">聯絡我們</a>
+        </div>
+        <a href="register.html" class="btn btn-primary"style="color:inherit; text-decoration:none;">立刻登記</a>
+      </nav>
+
 
   </header>
 
-  <main id="home-content"><!-- Home content, including XML featured participants. --><div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
-    <div class="carousel-inner">
-      <div class="carousel-item active" data-bs-interval="1500">
-        <img src="https://media.istockphoto.com/id/2217159727/photo/group-of-medical-students-walking-in-the-corridor-at-the-hospital.webp?a=1&amp;b=1&amp;s=612x612&amp;w=0&amp;k=20&amp;c=5yvk9tvdtTuE4AeEZmvoJPcxqqtvXUKilx5PcXjYlHU=" class="d-block w-100" alt="醫健通首頁醫護圖片 1">
-      </div>
-      <div class="carousel-item" data-bs-interval="1500">
-        <img src="https://media.istockphoto.com/id/1413603540/photo/doctor-researcher-or-scientist-browsing-the-internet-on-a-tablet-for-information-while.webp?a=1&amp;b=1&amp;s=612x612&amp;w=0&amp;k=20&amp;c=3gR1O1ouJJr5dleMv2nnisjvpjcyjlMvrEesiltJjtk=" class="d-block w-100" alt="醫健通首頁醫護圖片 2">
-      </div>
-      <div class="carousel-item" data-bs-interval="1500">
-        <img src="https://media.istockphoto.com/id/2262800119/photo/middle-aged-woman-being-examined-by-a-doctor.webp?a=1&amp;b=1&amp;s=612x612&amp;w=0&amp;k=20&amp;c=1mLbsEhNb9G9qY6zEAmdrQZ9rzOKzZ7UXL63xgv9aqU=" class="d-block w-100" alt="醫健通首頁醫護圖片 3">
-      </div>
-    </div>
-    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
-      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-      <span class="visually-hidden">Previous</span>
-    </button>
-    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
-      <span class="carousel-control-next-icon" aria-hidden="true"></span>
-      <span class="visually-hidden">Next</span>
-    </button>
-  </div>
-
+  <main id="home-content"><div class="hc-page-body">
+  <!-- Reference-site promotional banners; images are stored locally. -->
+<div id="carouselExampleInterval" class="carousel slide hc-carousel" data-bs-ride="carousel" data-bs-interval="6000"><div class="carousel-inner"><div class="carousel-item active"><a href="https://www.ehealth.gov.hk/filemanager/content/pdf/common/ehealth-app-booklet.pdf" target="_blank" rel="noopener noreferrer"><picture><source media="(max-width:600px)" srcset="img/home/ehealth-app-booklet-tc-mobile.jpg"><img src="img/home/ehealth-app-booklet-tc-desktop.jpg" alt="瀏覽全新醫健通流動應用程式小冊子"></picture><span class="hc-banner-more">了解更多</span></a></div><div class="carousel-item"><a href="https://app.ehealth.gov.hk/clinical-vaccine?lang=tc" target="_blank" rel="noopener noreferrer"><picture><source media="(max-width:600px)" srcset="img/home/e-consent-tc-mobile.jpg"><img src="img/home/e-consent-tc-desktop.jpg" alt="電子同意書"></picture><span class="hc-banner-more">了解更多</span></a></div><div class="carousel-item"><a href="https://www.info.gov.hk/gia/general/202606/09/P2026060900689.htm" target="_blank" rel="noopener noreferrer"><picture><source media="(max-width:600px)" srcset="img/home/beware-sms-hashtag-tc-mobile.jpg"><img src="img/home/beware-sms-hashtag-tc-desktop.jpg" alt="提防偽冒短訊 有「#」先係真 安心又放心 認住#eHealth #HA Go"></picture><span class="hc-banner-more">了解更多</span></a></div><div class="carousel-item"><a href="https://app.ehealth.gov.hk?lang=tc" target="_blank" rel="noopener noreferrer"><picture><source media="(max-width:600px)" srcset="img/home/ehealth-facelift-banner-tc-mobile.jpg"><img src="img/home/ehealth-facelift-banner-tc-desktop.jpg" alt="升級醫健通流動應用程式 助您踏上健康旅程"></picture><span class="hc-banner-more">了解更多</span></a></div><div class="carousel-item"><a href="https://app.ehealth.gov.hk/medical-certificate?lang=tc" target="_blank" rel="noopener noreferrer"><picture><source media="(max-width:600px)" srcset="img/home/medical-certificate-verification-platform-tc-mobile.jpg"><img src="img/home/medical-certificate-verification-platform-tc-desktop.jpg" alt="e+證書"></picture><span class="hc-banner-more">了解更多</span></a></div><div class="carousel-item"><a href="https://app.ehealth.gov.hk/promulgation?lang=tc" target="_blank" rel="noopener noreferrer"><picture><source media="(max-width:600px)" srcset="img/home/all-in-one-health-link-mobile.jpg"><img src="img/home/all-in-one-health-link-desktop.jpg" alt="唯獨醫健通 健康全接通"></picture><span class="hc-banner-more">了解更多</span></a></div><div class="carousel-item"><a href="https://app.ehealth.gov.hk/cross-boundary-health-record?lang=tc" target="_blank" rel="noopener noreferrer"><picture><source media="(max-width:600px)" srcset="img/home/cbhr-tc-mobile.jpg"><img src="img/home/cbhr-tc-desktop.jpg" alt="申請跨境醫健康紀錄"></picture><span class="hc-banner-more">了解更多</span></a></div><div class="carousel-item"><a href="https://app.ehealth.gov.hk/personal-folder?lang=zh-HK" target="_blank" rel="noopener noreferrer"><picture><source media="(max-width:600px)" srcset="img/home/ehealth-app-personal-folder-tc-mobile.jpg"><img src="img/home/ehealth-app-personal-folder-tc-desktop.jpg" alt="個人資料夾"></picture><span class="hc-banner-more">了解更多</span></a></div><div class="carousel-item"><a href="https://app.ehealth.gov.hk/getting-started?lang=tc" target="_blank" rel="noopener noreferrer"><picture><source media="(max-width:600px)" srcset="img/home/getting-started-hago-iamsmart-banner-tc-mobile.jpg"><img src="img/home/getting-started-hago-iamsmart-banner-tc-desktop.jpg" alt="你現在可以使用HA GO及智方便同時核實身份及完成醫健通登記"></picture><span class="hc-banner-more">了解更多</span></a></div><div class="carousel-item"><a href="https://app.ehealth.gov.hk/accreditation-scheme?lang=tc" target="_blank" rel="noopener noreferrer"><picture><source media="(max-width:600px)" srcset="img/home/epcas-banner-tc-mobile.jpg"><img src="img/home/epcas-banner-tc-desktop.jpg" alt="醫健通+連通認證計劃 讓市民個人健康紀錄盡在掌握！"></picture><span class="hc-banner-more">了解更多</span></a></div><div class="carousel-item"><a href="https://app.ehealth.gov.hk/caregiver?lang=tc" target="_blank" rel="noopener noreferrer"><picture><source media="(max-width:600px)" srcset="img/home/minor-reg-under-16-tc-mobile.jpg"><img src="img/home/minor-reg-under-16-tc-desktop.jpg" alt="為16歲以下子女一站式登記醫健通"></picture><span class="hc-banner-more">了解更多</span></a></div></div><div class="hc-carousel-controls"><button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev" aria-label="上一張">‹</button><button type="button" id="hc-pause" aria-label="暫停輪播">Ⅱ</button><button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next" aria-label="下一張">›</button></div></div>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
-
-  <section style="background-color: lightblue; padding: 20px 0;">
+<section class="hc-search" aria-label="搜尋醫護機構">
     <div class="home-wide-container">
 
-      <button type="button" style="background: transparent; border: 0; width: 150px; height: 50px;
-                   padding: 0; font: inherit; cursor: pointer;">
-        搜尋醫護機構
-      </button>
-
-      <div style="display: flex;">
-        <div style="height: 2px; flex: 0 0 150px; background: #ff4e33;"></div>
-        <div style="height: 1px; flex: 1; background: gray;"></div>
-      </div>
-
-      <br>
+      <div class="hc-search-tabs" role="tablist"><button type="button" class="active" role="tab" aria-selected="true" aria-controls="hc-doctors" id="hc-doctor-tab">搜尋醫生</button><button type="button" role="tab" aria-selected="false" aria-controls="hc-providers" id="hc-provider-tab">搜尋醫護機構</button></div>
+<div id="hc-doctors" role="tabpanel" aria-labelledby="hc-doctor-tab">
+<h2>搜尋醫生</h2><form action="https://hcpr.ehealth.gov.hk/drs/tc/" method="get" target="_blank">
+<p class="hc-search-note">* 最多可選擇5個關鍵字搜尋。</p>
+<div class="hc-doctor-fields"><select name="type" aria-label="搜尋類別"><option value="PROF">醫護專業人員</option><option value="HCP">醫護機構</option></select><input name="tag" placeholder="請輸入關鍵字" aria-label="請輸入關鍵字" required><button class="hc-button" type="submit">搜尋 ⌕</button><button class="hc-button hc-reset" type="reset">重設 ↻</button></div>
+<div class="hc-hotkeys"><span>熱門關鍵字</span><button type="button">家庭醫學</button><button type="button">內科</button><button type="button">兒科</button><a href="https://hcpr.ehealth.gov.hk/drs/tc/adv-search.php" target="_blank" rel="noopener noreferrer">進階搜尋</a></div>
+</form></div>
+<div id="hc-providers" role="tabpanel" aria-labelledby="hc-provider-tab" hidden>
       <h3 class="text-center">搜尋已參加的醫護機構</h3>
       <div style="color:red;">電子健康紀錄登記站及個別醫護機構的服務時間可能有所調整，到訪前請先向該醫護機構查詢。</div>
       <br>
-      <form>
-        <div class="i" style="gap: 20px">
-          <input type="text" class="form-control" placeholder="尋找診所，醫院或其他醫護機構" style="flex: 1 1 0; min-width: 0;">
-          <div class="dropdown">
-            <button class="btn btn-light border dropdown-toggle w-100 d-flex justify-content-between align-items-center" type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
-              <span>醫護機構類別</span>
-            </button>
-
-            <ul class="dropdown-menu p-1">
-
-              <li>
-                <label class="dropdown-item d-flex align-items-center gap-2">
-                  <input class="form-check-input m-0" type="checkbox" value="衞生署" id="home-option-1">
-                  <span>衞生署</span>
-                </label>
-              </li>
-
-              <li>
-                <label class="dropdown-item d-flex align-items-center gap-2">
-                  <input class="form-check-input m-0" type="checkbox" value="醫院管理局" id="home-option-2">
-                  <span>醫院管理局</span>
-                </label>
-              </li>
-
-              <li>
-                <label class="dropdown-item d-flex align-items-center gap-2">
-                  <input class="form-check-input m-0" type="checkbox" value="基層醫療署" id="home-option-3">
-                  <span>基層醫療署</span>
-                </label>
-              </li>
-
-              <li>
-                <label class="dropdown-item d-flex align-items-center gap-2">
-                  <input class="form-check-input m-0" type="checkbox" value="香港中醫醫院" id="home-option-4">
-                  <span>香港中醫醫院</span>
-                </label>
-              </li>
-
-              <li>
-                <label class="dropdown-item d-flex align-items-center gap-2">
-                  <input class="form-check-input m-0" type="checkbox" value="中醫診所暨教研中心" id="home-option-5">
-                  <span>中醫診所暨教研中心</span>
-                </label>
-              </li>
-
-              <li>
-                <label class="dropdown-item d-flex align-items-center gap-2">
-                  <input class="form-check-input m-0" type="checkbox" value="私家醫院" id="home-option-6">
-                  <span>私家醫院</span>
-                </label>
-              </li>
-
-              <li>
-                <label class="dropdown-item d-flex align-items-center gap-2">
-                  <input class="form-check-input m-0" type="checkbox" value="私家診所及其他" id="home-option-7">
-                  <span>私家診所及其他</span>
-                </label>
-              </li>
-
-            </ul>
-          </div>
-
-          <div class="dropdown" style="flex: 1 1 0; min-width: 0;">
-            <button class="btn btn-light border dropdown-toggle w-100 d-flex align-items-center" type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
-              <span class="flex-grow-1 text-center">地區</span>
-            </button>
-
-            <div class="dropdown-menu p-0" style="min-width: 520px; max-height: 440px; overflow-y: auto;">
-
-<div>
-      <span class=" dropdown-item text-center">地區</span>
-              </div>
-
-              <div class="px-3 py-2 bg-light">
-                <div class="form-check mb-0">
-                  <input class="form-check-input" type="checkbox" id="home-option-8">
-                  <label class="form-check-label" for="home-option-8">香港</label>
-                </div>
-              </div>
-
-              <div class="px-3 py-2">
-                <div class="row row-cols-3 g-2">
-                  <div class="col">
-                    <div class="form-check mb-0">
-                      <input class="form-check-input" type="checkbox" value="中西區" id="home-option-9">
-                      <label class="form-check-label" for="home-option-9">中西區</label>
-                    </div>
-                  </div>
-                  <div class="col">
-                    <div class="form-check mb-0">
-                      <input class="form-check-input" type="checkbox" value="東區" id="home-option-10">
-                      <label class="form-check-label" for="home-option-10">東區</label>
-                    </div>
-                  </div>
-                  <div class="col">
-                    <div class="form-check mb-0">
-                      <input class="form-check-input" type="checkbox" value="南區" id="home-option-11">
-                      <label class="form-check-label" for="home-option-11">南區</label>
-                    </div>
-                  </div>
-                  <div class="col">
-                    <div class="form-check mb-0">
-                      <input class="form-check-input" type="checkbox" value="灣仔" id="home-option-12">
-                      <label class="form-check-label" for="home-option-12">灣仔</label>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="px-3 py-2 bg-light">
-                <div class="form-check mb-0">
-                  <input class="form-check-input" type="checkbox" id="home-option-13">
-                  <label class="form-check-label" for="home-option-13">九龍</label>
-                </div>
-              </div>
-
-              <div class="px-3 py-2">
-                <div class="row row-cols-3 g-2">
-                  <div class="col">
-                    <div class="form-check mb-0">
-                      <input class="form-check-input" type="checkbox" id="home-option-14" value="九龍城">
-                      <label class="form-check-label" for="home-option-14">九龍城</label>
-                    </div>
-                  </div>
-                  <div class="col">
-                    <div class="form-check mb-0">
-                      <input class="form-check-input" type="checkbox" id="home-option-15" value="觀塘">
-                      <label class="form-check-label" for="home-option-15">觀塘</label>
-                    </div>
-                  </div>
-                  <div class="col">
-                    <div class="form-check mb-0">
-                      <input class="form-check-input" type="checkbox" id="home-option-16" value="深水埗">
-                      <label class="form-check-label" for="home-option-16">深水埗</label>
-                    </div>
-                  </div>
-                  <div class="col">
-                    <div class="form-check mb-0">
-                      <input class="form-check-input" type="checkbox" id="home-option-17" value="黃大仙">
-                      <label class="form-check-label" for="home-option-17">黃大仙</label>
-                    </div>
-                  </div>
-                  <div class="col">
-                    <div class="form-check mb-0">
-                      <input class="form-check-input" type="checkbox" id="home-option-18" value="油尖旺">
-                      <label class="form-check-label" for="home-option-18">油尖旺</label>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="px-3 py-2 bg-light">
-                <div class="form-check mb-0">
-                  <input class="form-check-input" type="checkbox" id="home-option-19">
-                  <label class="form-check-label" for="home-option-19">新界</label>
-                </div>
-              </div>
-
-              <div class="px-3 py-2">
-                <div class="row row-cols-3 g-2">
-                  <div class="col">
-                    <div class="form-check mb-0">
-                      <input class="form-check-input" type="checkbox" id="home-option-20" value="離島">
-                      <label class="form-check-label" for="home-option-20">離島</label>
-                    </div>
-                  </div>
-                  <div class="col">
-                    <div class="form-check mb-0">
-                      <input class="form-check-input" type="checkbox" id="home-option-21" value="葵青">
-                      <label class="form-check-label" for="home-option-21">葵青</label>
-                    </div>
-                  </div>
-                  <div class="col">
-                    <div class="form-check mb-0">
-                      <input class="form-check-input" type="checkbox" id="home-option-22" value="北區">
-                      <label class="form-check-label" for="home-option-22">北區</label>
-                    </div>
-                  </div>
-                  <div class="col">
-                    <div class="form-check mb-0">
-                      <input class="form-check-input" type="checkbox" id="home-option-23" value="西貢">
-                      <label class="form-check-label" for="home-option-23">西貢</label>
-                    </div>
-                  </div>
-                  <div class="col">
-                    <div class="form-check mb-0">
-                      <input class="form-check-input" type="checkbox" id="home-option-24" value="沙田">
-                      <label class="form-check-label" for="home-option-24">沙田</label>
-                    </div>
-                  </div>
-                  <div class="col">
-                    <div class="form-check mb-0">
-                      <input class="form-check-input" type="checkbox" id="home-option-25" value="大補">
-                      <label class="form-check-label" for="home-option-25">大補</label>
-                    </div>
-                  </div>
-                  <div class="col">
-                    <div class="form-check mb-0">
-                      <input class="form-check-input" type="checkbox" id="home-option-26" value="荃灣">
-                      <label class="form-check-label" for="home-option-26">荃灣</label>
-                    </div>
-                  </div>
-                  <div class="col">
-                    <div class="form-check mb-0">
-                      <input class="form-check-input" type="checkbox" id="home-option-27" value="屯門">
-                      <label class="form-check-label" for="home-option-27">屯門</label>
-                    </div>
-                  </div>
-                  <div class="col">
-                    <div class="form-check mb-0">
-                      <input class="form-check-input" type="checkbox" id="home-option-28" value="元朗">
-                      <label class="form-check-label" for="home-option-28">元朗</label>
-                    </div>
-                  </div>
-
-                </div>
-              </div>
-
-            </div>
-          </div>
-          <button type="submit" class="btn text-white" style="background-color: #0033a0; border-color: #0033a0;">搜索🔍</button>
-
-        </div>
-      </form>
+      <form action="https://hcpr.ehealth.gov.hk/hcp/tc/" method="post" target="_blank">
+<input type="hidden" name="page_type" value="index">
+<div class="hc-provider-fields"><input name="hcp_search_words" placeholder="尋找診所、醫院或其他醫護機構" aria-label="尋找醫護機構">
+<select name="hcp_type" aria-label="醫護機構類別"><option value="all">醫護機構類別</option><option value="DH">衞生署</option><option value="HA">醫院管理局</option><option value="DHC">基層醫療署</option><option value="CMH">香港中醫醫院</option><option value="CMCTR">中醫診所暨教研中心</option><option value="PH">私家醫院</option><option value="others">私家診所及其他</option></select>
+<select name="hcp_district" aria-label="地區"><option value="all">地區</option><option value="CENTRAL &amp; WESTERN DISTRICT">中西區</option><option value="EASTERN DISTRICT">東區</option><option value="SOUTHERN DISTRICT">南區</option><option value="WAN CHAI DISTRICT">灣仔</option><option value="KOWLOON CITY DISTRICT">九龍城</option><option value="KWUN TONG DISTRICT">觀塘</option><option value="SHAM SHUI PO DISTRICT">深水埗</option><option value="WONG TAI SIN DISTRICT">黃大仙</option><option value="YAU TSIM MONG DISTRICT">油尖旺</option><option value="ISLANDS DISTRICT">離島</option><option value="KWAI TSING DISTRICT">葵青</option><option value="NORTH DISTRICT">北區</option><option value="SAI KUNG DISTRICT">西貢</option><option value="SHA TIN DISTRICT">沙田</option><option value="TAI PO DISTRICT">大埔</option><option value="TSUEN WAN DISTRICT">荃灣</option><option value="TUEN MUN DISTRICT">屯門</option><option value="YUEN LONG DISTRICT">元朗</option></select><button type="submit" class="hc-button">搜尋 ⌕</button></div></form>
       <br>
       <div class="link-row">
-        <a href="#">尋找電子健康紀錄登記站</a>
-        <a href="#">已獲認證可存放電子健康紀錄的醫護機構</a>
-        <a href="#">特區政府或醫管局管理或控制的醫療機構</a>
-        <button class="btn text-white ms-auto" style="background-color: #0033a0; border-color: #0033a0;">以醫護機構可存放的電子健康紀錄類別搜尋</button>
+        <a href="https://www.ehealth.gov.hk/tc/you-and-your-family/how-to-register/register-in-person/ehr-registration-centres.html" target="_blank" rel="noopener noreferrer">尋找電子健康紀錄登記站</a>
+        <a href="https://www.ehealth.gov.hk/tc/you-and-your-family/how-to-register/register-in-person/ehr-hcp-data-deposit.html" target="_blank" rel="noopener noreferrer">已獲認證可存放電子健康紀錄的醫護機構</a>
+        <a href="https://www.ehealth.gov.hk/tc/you-and-your-family/search-hcp/gcf.html" target="_blank" rel="noopener noreferrer">特區政府或醫管局管理或控制的醫療機構</a>
+        <a class="hc-button" href="https://www.ehealth.gov.hk/tc/you-and-your-family/how-to-register/register-in-person/search-sharable-data.html" target="_blank" rel="noopener noreferrer">以醫護機構可存放的電子健康紀錄類別搜尋</a>
 
       </div>
-    </div>
+    </div></div>
   </section>
-  <hr style="border: 0; border-top: 2px solid #5BC0BE; margin: 0; opacity: 1;">
-  <br>
-  <br>
-  <section id="featured-participants">
-    <h3 class="text-center">參加電子健康系統（醫健通）</h3>
-    <h3 class="text-center">為你和家人提供終身的電子健康紀錄</h3>
-    <br>
-
-    <!-- Read each featured participant from the shared XML file. -->
+  <section id="featured-participants" class="hc-featured" aria-labelledby="hc-join-title">
+    <h1 id="hc-join-title" class="hc-section-title">參加電子健康系統（醫健通）<br>為你和家人提供終身的電子健康紀錄</h1>
     <?php if (count($featuredItems) === 0) { ?>
-      <p class="text-center">暫時沒有精選參加者資料。</p>
+      <p class="hc-empty">暫時沒有精選參加者資料。</p>
     <?php } ?>
-
     <?php foreach ($featuredItems as $item) { ?>
-      <div class="home-feature">
-        <img
-          src="<?php echo escapeHtml($item->image); ?>"
-          alt="<?php echo escapeHtml($item->title); ?>"
-          class="home-feature-image"
-        >
-        <div class="home-feature-panel">
-          <p class="home-feature-category"><?php echo escapeHtml($item->category); ?></p>
-          <h2><?php echo escapeHtml($item->title); ?></h2>
-          <p><?php echo escapeHtml($item->description); ?></p>
-          <?php if ((string) $item->description2 !== "") { ?>
-            <p><?php echo escapeHtml($item->description2); ?></p>
-          <?php } ?>
-          <div class="home-feature-links">
-            <a class="btn btn-primary" href="item-detail.php?id=<?php echo escapeHtml($item->id); ?>">如何登記</a>
-            <a class="btn btn-outline-primary" href="who-can-join.php?category=<?php echo escapeHtml(urlencode((string) $item->category)); ?>">查看同類參加者</a>
-            <a href="who-can-join.php">誰可參加</a>
+      <?php
+      // Use a known layout class instead of accepting arbitrary CSS from XML.
+      $positionClass = "hc-panel-left";
+      if ((string) $item->home->alignment === "right") {
+          $positionClass = "hc-panel-right";
+      }
+      ?>
+      <div class="hc-feature <?php echo escapeHtml($positionClass); ?>">
+        <img class="hc-feature-background" src="<?php echo escapeHtml($item->home->background); ?>" alt="">
+        <div class="hc-feature-container">
+          <div class="hc-feature-panel">
+            <h2><?php echo escapeHtml($item->home->title); ?></h2>
+            <p><?php echo escapeHtml($item->home->description); ?></p>
+            <div class="hc-quick-links">
+              <?php foreach ($item->home->links->link as $link) { ?>
+                <?php
+                // Reference pages open separately; local project links stay in this tab.
+                $externalLink = strpos((string) $link->url, "https://") === 0;
+                ?>
+                <a href="<?php echo escapeHtml($link->url); ?>"<?php if ($externalLink) { echo ' target="_blank" rel="noopener noreferrer"'; } ?>>
+                  <img src="<?php echo escapeHtml($link->icon); ?>" alt="">
+                  <span><?php echo escapeHtml($link->label); ?></span>
+                </a>
+              <?php } ?>
+            </div>
           </div>
         </div>
       </div>
     <?php } ?>
-    <p class="text-center my-4"><a href="who-can-join.php">查看所有參加者</a></p>
-</section>
-  <section id="about-ehealth">
-    <br>
-    <br>
 
-    <h3 class="text-center">什麽是醫健通</h3>
-    <h5 class="text-center">一個全港性，以病人爲本的免費電子互通平台。</h5>
-    <br>
-    <div class="d-flex flex-wrap justify-content-center gap-4">
-      <div class="card" style="width: 18rem;">
-        <img src="https://plus.unsplash.com/premium_photo-1675808577247-2281dc17147a?w=700&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" class="card-img-top" alt="「醫健通+」發展">
-        <div class="card-body text-center">
-          <h5 class="card-title text-center" style="width: fit-content; margin: 0 auto; padding-bottom: 8px;
-           border-bottom: 2px solid #ff4e33;">「醫健通+」發展</h5>
-
-          <p class="card-text text-center">將醫健通轉型為一個集合醫療數據互通、服務提供，以及流程管理功能的綜合醫療資訊基建</p>
-          <a href="#" class="btn btn-primary">了解更多</a>
-        </div>
-      </div>
-      <div class="card" style="width: 18rem;">
-        <img src="https://plus.unsplash.com/premium_photo-1673953509975-576678fa6710?w=700&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" class="card-img-top" alt="按職能取覽">
-        <div class="card-body text-center">
-          <h5 class="card-title text-center" style="width: fit-content; margin: 0 auto; padding-bottom: 8px;
-           border-bottom: 2px solid #ff4e33;">按職能取覽</h5>
-          <p class="card-text text-center">只有獲授權的<br>醫護專業人員才可按職能和臨床需要查閲你的紀錄</p>
-          <a href="#" class="btn btn-primary">了解更多</a>
-        </div>
-      </div>
-      <div class="card" style="width: 18rem;">
-        <img src="https://plus.unsplash.com/premium_photo-1661371394983-42485fed3a58?w=700&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" class="card-img-top" alt="互通同意">
-        <div class="card-body text-center">
-          <h5 class="card-title text-center" style="width: fit-content; margin: 0 auto; padding-bottom: 8px;
-           border-bottom: 2px solid #ff4e33;">互通同意</h5>
-          <p class="card-text">視乎你的需要<br>透過給予「互通同意」容許個別私營醫護機構取覽你的醫健通紀錄</p>
-          <a href="#" class="btn btn-primary">了解更多</a>
-        </div>
-      </div>
-      <div class="card" style="width: 18rem;">
-        <img src="https://images.unsplash.com/photo-1794940755592-1b49ae3ce354?w=700&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" class="card-img-top" alt="流動登記站">
-        <div class="card-body d-flex flex-column text-center">
-          <h5 class="card-title text-center" style="width: fit-content; margin: 0 auto; padding-bottom: 8px;
-           border-bottom: 2px solid #ff4e33;">流動登記站</h5>
-          <p class="card-text text-center">我們的同事即場為你講解和登記</p>
-          <a href="#" class="btn btn-primary mt-auto align-self-center">更多登記地點</a>
-        </div>
-      </div>
+  </section>
+  <!-- Reference-site explanatory cards. -->
+  <section id="about-ehealth" class="hc-about" aria-labelledby="hc-about-title">
+    <h2 id="hc-about-title" class="hc-section-title">甚麼是醫健通?</h2>
+    <p class="hc-subtitle">一個全港性、以病人為本的免費電子互通平台。</p>
+    <div class="hc-card-grid hc-container">
+      <article class="hc-info-card">
+        <img src="img/home/ehealth-plus-development-img.png" alt="「醫健通+」發展">
+        <div class="hc-info-copy"><h3>「醫健通+」發展</h3><p>將醫健通轉型為一個集合醫療數據互通、服務提供，以及流程管理功能的綜合醫療資訊基建</p><a class="hc-button" href="https://www.ehealth.gov.hk/tc/whats-ehealth/ehealth-plus-development/index.html" target="_blank" rel="noopener noreferrer">了解更多</a></div>
+      </article>
+      <article class="hc-info-card">
+        <img src="img/home/role-based-control-img.png" alt="按職能取覽">
+        <div class="hc-info-copy"><h3>按職能取覽</h3><p>只有獲授權的醫護專業人員才可按職能和臨床需要查閱你的紀錄</p><a class="hc-button" href="https://www.ehealth.gov.hk/tc/whats-ehealth/access-control.html" target="_blank" rel="noopener noreferrer">了解更多</a></div>
+      </article>
+      <article class="hc-info-card">
+        <img src="img/home/consent-img.png" alt="互通同意">
+        <div class="hc-info-copy"><h3>互通同意</h3><p>視乎你的需要，透過給予「互通同意」容許個別私營醫護機構取覽你的醫健通紀錄</p><a class="hc-button" href="https://www.ehealth.gov.hk/tc/you-and-your-family/sharing-consent/index.html" target="_blank" rel="noopener noreferrer">如何選擇</a></div>
+      </article>
+      <article class="hc-info-card">
+        <img src="img/home/more-providers-img.png" alt="流動登記站">
+        <div class="hc-info-copy"><h3>流動登記站</h3><p>我們的同事即場為你講解和登記</p><a class="hc-button" href="https://www.ehealth.gov.hk/tc/you-and-your-family/how-to-register/register-in-person/mobile-registration-teams.html" target="_blank" rel="noopener noreferrer">更多登記地點</a></div>
+      </article>
     </div>
   </section>
-  <br>
-  <br>
-  <section>
-    <div style="background-color: lightgray;">
-      <section class="py-4">
-        <div class="container" style="max-width: 960px;">
-
-          <div class="d-flex align-items-center gap-4">
-
-            <div class="flex-shrink-0">
-              <img src="https://plus.unsplash.com/premium_photo-1676618539992-21c7d3b6df0f?w=700&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="" style="width: 200px;">
-            </div>
-
-            <div class="flex-grow-1">
-              <h3 class="mb-2"><b>如何保障你的私隱</b></h3>
-              <p class="mb-0">
-                只有得你授權的機構才能查閱，資料只會在「病人正接受其護理」和「有需要知道」的基礎上被取覽。
-              </p>
-            </div>
-
-            <div class="flex-shrink-0">
-              <a href="#" class="btn btn-primary px-4">保安及私隱</a>
-            </div>
-
-          </div>
-        </div>
-      </section>
-
+  <section class="hc-security" aria-labelledby="hc-security-title">
+    <div class="hc-container hc-security-content">
+      <img src="img/home/security-banner-img.png" alt="資料私隱保護插圖">
+      <div><h2 id="hc-security-title">如何保障你的私隱</h2><p>只有得你授權的機構才能查閱，資料只會在「病人正接受其護理」和「有需要知道」的基礎上被取覽。</p></div>
+      <a class="hc-button" href="https://www.ehealth.gov.hk/tc/whats-ehealth/security-and-privacy.html" target="_blank" rel="noopener noreferrer">保安及私隱</a>
     </div>
-    <br>
-    <br>
-    <section class="py-5">
-      <div class="container">
-        <h3 class="text-center"><b>醫健通參加者*</b></h3>
-        <h5 class="text-center">截至2026年10月底</h5>
-        <br>
-
-        <div class="row g-4 align-items-center">
-
-          <div class="col-12 col-md-4">
-            <div class="d-flex align-items-center justify-content-center gap-3">
-              <img src="https://images.unsplash.com/photo-1625630529864-51328a9a25a7?w=500&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="" class="flex-shrink-0" style="height: 80px;">
-              <div class="text-start">
-                <div class="fs-1 fw-normal text-nowrap">6,610,000+</div>
-                <div class="text-secondary">市民</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-12 col-md-4">
-            <div class="d-flex align-items-center justify-content-center gap-3">
-              <img src="https://images.unsplash.com/photo-1749087869560-1f00fe44b58e?w=500&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="" class="flex-shrink-0" style="height: 80px;">
-              <div class="text-start">
-                <div class="fs-1 fw-normal text-nowrap">4,800+</div>
-                <div class="text-secondary">醫護機構</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-12 col-md-4">
-            <div class="d-flex align-items-center justify-content-center gap-3">
-              <img src="https://images.unsplash.com/photo-1740953448394-86122e98c1be?w=500&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="" class="flex-shrink-0" style="height: 80px;">
-              <div class="text-start">
-                <div class="fs-1 fw-normal text-nowrap">65,700+</div>
-                <div class="text-secondary">醫護專業人員</div>
-              </div>
-            </div>
-          </div>
-
-        </div>
+  </section>
+  <section class="hc-statistics" aria-labelledby="hc-stat-title">
+    <div class="hc-container">
+      <h2 id="hc-stat-title">醫健通參加者*</h2>
+      <p class="hc-subtitle">截至2026年10月底</p>
+      <div class="hc-stat-grid">
+        <div><img src="img/home/reg-data-people-icon.png" alt=""><p><span>6,610,000+</span>市民</p></div>
+        <div><img src="img/home/reg-data-providers-icon.png" alt=""><p><span>4,800+</span>醫護機構</p></div>
+        <div><img src="img/home/reg-data-doctors-icon.png" alt=""><p><span>65,700+</span>醫護專業人員</p></div>
       </div>
-    </section>
-    <div class="home-wide-container">*截至2023年11月底，申請登記醫健通的人數已達6百萬。</div>
-    <br>
-    <br>
+      <p class="hc-stat-note">*截至2023年11月底，申請登記醫健通的人數已達6百萬。</p>
+    </div>
+  </section>
+<script>
+// Switch the home search tabs without changing shared navigation.
+const doctorTab = document.getElementById('hc-doctor-tab');
+const providerTab = document.getElementById('hc-provider-tab');
+function showSearch(doctors) {
+ document.getElementById('hc-doctors').hidden = !doctors;
+ document.getElementById('hc-providers').hidden = doctors;
+ doctorTab.classList.toggle('active', doctors);
+ providerTab.classList.toggle('active', !doctors);
+ doctorTab.setAttribute('aria-selected', doctors);
+ providerTab.setAttribute('aria-selected', !doctors);
+}
+doctorTab.addEventListener('click', function () { showSearch(true); });
+providerTab.addEventListener('click', function () { showSearch(false); });
+document.querySelectorAll('.hc-hotkeys button').forEach(function (button) {
+ button.addEventListener('click', function () { document.querySelector('#hc-doctors input[name="tag"]').value = button.textContent; });
+});
+document.getElementById('hc-pause').addEventListener('click', function () {
+ const slider = bootstrap.Carousel.getOrCreateInstance(document.getElementById('carouselExampleInterval'));
+ const paused = this.getAttribute('aria-label') === '繼續輪播';
+ if (paused) { slider.cycle(); } else { slider.pause(); }
+ this.setAttribute('aria-label', paused ? '暫停輪播' : '繼續輪播');
+ this.textContent = paused ? 'Ⅱ' : '▶';
+});
+</script>
+</div><section>
     <a href="#page-top" class="d-inline-flex flex-column align-items-center gap-2
                    text-decoration-none position-fixed bottom-0 end-0 m-4">
 
@@ -714,24 +423,40 @@ foreach ($items->item as $item) {
           <div class="container details">
             <div style="float: left;">
               <div class="icons">
-                <a href="whats-new/events/20170331-ehrss-won-hkict-award-2017.html">
-                  <img src="https://plus.unsplash.com/premium_photo-1711134826471-437ee57e8455?w=500&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="電子健康紀錄互通系統獲2017香港資訊及通訊科技獎" title="電子健康紀錄互通系統獲2017香港資訊及通訊科技獎" style="height: 60px;
+                <a href="https://www.ehealth.gov.hk/tc/whats-new/events/20170331-ehrss-won-hkict-award-2017.html">
+                  <img
+                    src="https://plus.unsplash.com/premium_photo-1711134826471-437ee57e8455?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    alt="電子健康紀錄互通系統獲2017香港資訊及通訊科技獎" title="電子健康紀錄互通系統獲2017香港資訊及通訊科技獎" style="height: 60px;
     width: auto;  object-fit: contain;"></a>
-                <a href="http://www.info.gov.hk/gia/general/201712/11/P2017121100684.htm" target="_blank" rel="noopener noreferrer">
-                  <img src="https://images.unsplash.com/photo-1655199798186-23a85b12c4e4?w=500&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="電子健康紀錄互通系統獲亞太資訊及通訊科技大獎" title="電子健康紀錄互通系統獲亞太資訊及通訊科技大獎" style="height: 60px;
+                <a href="http://www.info.gov.hk/gia/general/201712/11/P2017121100684.htm" target="_blank"
+                  rel="noopener noreferrer">
+                  <img
+                    src="https://images.unsplash.com/photo-1655199798186-23a85b12c4e4?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    alt="電子健康紀錄互通系統獲亞太資訊及通訊科技大獎" title="電子健康紀錄互通系統獲亞太資訊及通訊科技大獎" style="height: 60px;
     width: auto; object-fit: contain;"></a>
-                <a href="http://www.info.gov.hk/gia/general/201802/20/P2018022000285.htm" target="_blank" rel="noopener noreferrer">
-                  <img src="https://images.unsplash.com/photo-1683117927786-f146451082fb?w=500&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="互通系統獲國際資訊及通訊科技奬項" title="互通系統獲國際資訊及通訊科技奬項" style="height: 60px;  width: auto; object-fit: contain;"></a>
+                <a href="http://www.info.gov.hk/gia/general/201802/20/P2018022000285.htm" target="_blank"
+                  rel="noopener noreferrer">
+                  <img
+                    src="https://images.unsplash.com/photo-1683117927786-f146451082fb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    alt="互通系統獲國際資訊及通訊科技奬項" title="互通系統獲國際資訊及通訊科技奬項"
+                    style="height: 60px;  width: auto; object-fit: contain;"></a>
               </div>
             </div>
             <div style="float: right;">
               <div class="icons">
                 <a href="http://www.w3.org/WAI/WCAG2AA-Conformance" target="_blank" rel="noopener noreferrer">
-                  <img src="https://images.unsplash.com/photo-1612810806695-30f7a8258391?w=500&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="符合萬維網聯盟有關無障礙網頁設計指引中2.1AA級別的要求" title="符合萬維網聯盟有關無障礙網頁設計指引中2.1AA級別的要求" style="height: 60px;  width: auto; object-fit: contain;"></a>
+                  <img
+                    src="https://images.unsplash.com/photo-1612810806695-30f7a8258391?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    alt="符合萬維網聯盟有關無障礙網頁設計指引中2.1AA級別的要求" title="符合萬維網聯盟有關無障礙網頁設計指引中2.1AA級別的要求"
+                    style="height: 60px;  width: auto; object-fit: contain;"></a>
                 <a href="https://www.ehealth.gov.hk/tc/chatbot/index.html">
-                  <img src="https://plus.unsplash.com/premium_photo-1666739387996-2a45b0a5dab7?w=500&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="醫健通助理 - 健仔" title="醫健通助理 - 健仔" style="height: 60px;  width: auto; object-fit: contain;"></a>
+                  <img
+                    src="https://plus.unsplash.com/premium_photo-1666739387996-2a45b0a5dab7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    alt="醫健通助理 - 健仔" title="醫健通助理 - 健仔" style="height: 60px;  width: auto; object-fit: contain;"></a>
                 <a href="https://www.brandhk.gov.hk/zh-hk" target="_blank" rel="noopener noreferrer">
-                  <img src="https://images.unsplash.com/photo-1611606063065-ee7946f0787a?w=500&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="香港品牌 - 亞洲國際都會" title="香港品牌 - 亞洲國際都會" style="height: 60px;  width: auto; object-fit: contain;">
+                  <img
+                    src="https://images.unsplash.com/photo-1611606063065-ee7946f0787a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    alt="香港品牌 - 亞洲國際都會" title="香港品牌 - 亞洲國際都會" style="height: 60px;  width: auto; object-fit: contain;">
                 </a>
               </div>
             </div>
@@ -750,7 +475,6 @@ foreach ($items->item as $item) {
             </div>
             <div style="float:right">
               <div class="text" id="lastmodify_box">修訂日期: 2026年11月5日
-                
               </div>
             </div>
           </div>

@@ -1,24 +1,16 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!--
-Assignment: Final Project Part II
-Group: 3
-Author: Zihan Liu
-Student ID: 25529580
-Date: 2026-12-01
-Purpose: Store participant summaries and registration details.
--->
+<?xml version='1.0' encoding='UTF-8'?>
 <items>
     <item>
         <id>1</id>
         <title>你和家人</title>
         <category>市民</category>
-        <image>img/ehealth/you-and-family-graphic.png</image>
+        <image>img/you-and-family-graphic.png</image>
         <description>任何持有有效身分證明文件的人士，均可加入醫健通。</description>
         <description2 />
         <featured>1</featured>
         <detail>
             <heading>如何登記 — 你和家人</heading>
-            <banner>img/ehealth/who-can-join-desktop.jpg</banner>
+            <banner>img/who-can-join-desktop.jpg</banner>
             <intro>醫健通接受自願登記，並不收取登記費用。你可按需要選擇以下登記方法。</intro>
             <source>https://www.ehealth.gov.hk/tc/you-and-your-family/how-to-register/index.html</source>
             <phone>(852) 3467 6300</phone>
@@ -64,18 +56,46 @@ Purpose: Store participant summaries and registration details.
                 </section>
             </sections>
         </detail>
+        <home>
+            <title>你和家人</title>
+            <description>以電子方式儲存，讓獲授權的醫護機構，為你提供更有效率和優質的醫護服務。</description>
+            <background>img/home/content-banner-01-desktop.jpg</background>
+            <alignment>left</alignment>
+            <links>
+                <link>
+                    <label>如何登記</label>
+                    <icon>img/home/how-to-reg-quick-icon.png</icon>
+                    <url>item-detail.php?id=1</url>
+                </link>
+                <link>
+                    <label>核實身份</label>
+                    <icon>img/home/activate-quick-icon.png</icon>
+                    <url>https://www.ehealth.gov.hk/tc/you-and-your-family/identity-verification.html</url>
+                </link>
+                <link>
+                    <label>互通同意</label>
+                    <icon>img/home/consent-quick-icon.png</icon>
+                    <url>https://www.ehealth.gov.hk/tc/you-and-your-family/sharing-consent/</url>
+                </link>
+                <link>
+                    <label>更多內容</label>
+                    <icon>img/home/more-content-quick-icon.png</icon>
+                    <url>who-can-join.php?category=%E5%B8%82%E6%B0%91</url>
+                </link>
+            </links>
+        </home>
     </item>
     <item>
         <id>2</id>
         <title>醫護機構和醫護專業人員</title>
         <category>醫護</category>
-        <image>img/ehealth/organization-graphic.png</image>
+        <image>img/organization-graphic.png</image>
         <description>任何持有有效證明文件的合資格醫護機構，均可加入醫健通。</description>
         <description2>持有有效專業登記的醫護專業人員，可向其服務的醫護機構申請開設醫健通帳戶。</description2>
         <featured>1</featured>
         <detail>
             <heading>如何登記 — 醫護機構和醫護專業人員</heading>
-            <banner>img/ehealth/hcp-how-to-join-desktop.jpg</banner>
+            <banner>img/hcp-how-to-join-desktop.jpg</banner>
             <intro>透過簡單步驟，醫護機構即可完成醫健通登記，費用全免。</intro>
             <source>https://www.ehealth.gov.hk/tc/healthcare-provider-and-professional/how-to-register/index.html</source>
             <phone>(852) 3467 6230</phone>
@@ -104,7 +124,7 @@ Purpose: Store participant summaries and registration details.
                                 <paragraph>按醫護機構類別，準備有效的證明文件</paragraph>
                             </paragraphs>
                             <points />
-                            <image>img/ehealth/hcp-register-2.png</image>
+                            <image>img/hcp-register-2.png</image>
                             <caption>遞交申請插圖</caption>
                             <buttons>
                                 <button>網上遞交申請（只有英文版）</button>
@@ -115,7 +135,7 @@ Purpose: Store participant summaries and registration details.
                                 <paragraph>查詢申請狀況、遞交補充文件或下載醫健通安全連線</paragraph>
                             </paragraphs>
                             <points />
-                            <image>img/ehealth/hcp-register-3.png</image>
+                            <image>img/hcp-register-3.png</image>
                             <caption>查詢申請插圖</caption>
                             <buttons>
                                 <button>登入</button>
@@ -132,7 +152,7 @@ Purpose: Store participant summaries and registration details.
                                 <paragraph>步驟1提供醫護機構資料</paragraph>
                             </paragraphs>
                             <points />
-                            <image>img/ehealth/hcp-register-step-1.png</image>
+                            <image>img/hcp-register-step-1.png</image>
                             <caption>步驟1插圖</caption>
                             <buttons />
                         </block>
@@ -141,7 +161,7 @@ Purpose: Store participant summaries and registration details.
                                 <paragraph>步驟2提供醫護機構用戶資料</paragraph>
                             </paragraphs>
                             <points />
-                            <image>img/ehealth/hcp-register-step-2.png</image>
+                            <image>img/hcp-register-step-2.png</image>
                             <caption>步驟2插圖</caption>
                             <buttons />
                         </block>
@@ -150,7 +170,7 @@ Purpose: Store participant summaries and registration details.
                                 <paragraph>步驟3提供醫護服務地點資料</paragraph>
                             </paragraphs>
                             <points />
-                            <image>img/ehealth/hcp-register-step-3.png</image>
+                            <image>img/hcp-register-step-3.png</image>
                             <caption>步驟3插圖</caption>
                             <buttons />
                         </block>
@@ -159,7 +179,7 @@ Purpose: Store participant summaries and registration details.
                                 <paragraph>步驟4上載證明文件</paragraph>
                             </paragraphs>
                             <points />
-                            <image>img/ehealth/hcp-register-step-4.png</image>
+                            <image>img/hcp-register-step-4.png</image>
                             <caption>步驟4插圖</caption>
                             <buttons />
                         </block>
@@ -168,7 +188,7 @@ Purpose: Store participant summaries and registration details.
                                 <paragraph>步驟5查看並遞交申請</paragraph>
                             </paragraphs>
                             <points />
-                            <image>img/ehealth/hcp-register-step-5.png</image>
+                            <image>img/hcp-register-step-5.png</image>
                             <caption>步驟5插圖</caption>
                             <buttons />
                         </block>
@@ -186,7 +206,7 @@ Purpose: Store participant summaries and registration details.
                                 <point>一封包含安裝醫健通安全連線說明的接受郵件；以及</point>
                                 <point>一封包含安裝所需密碼的郵件。</point>
                             </points>
-                            <image>img/ehealth/hcp-register-technical-step-1.png</image>
+                            <image>img/hcp-register-technical-step-1.png</image>
                             <caption>技術設置步驟1</caption>
                             <buttons />
                         </block>
@@ -195,7 +215,7 @@ Purpose: Store participant summaries and registration details.
                                 <paragraph>2. 你必須安裝醫健通安全連線才能登入醫健通系統。</paragraph>
                             </paragraphs>
                             <points />
-                            <image>img/ehealth/hcp-register-technical-step-2.png</image>
+                            <image>img/hcp-register-technical-step-2.png</image>
                             <caption>技術設置步驟2</caption>
                             <buttons />
                         </block>
@@ -204,7 +224,7 @@ Purpose: Store participant summaries and registration details.
                                 <paragraph>3. 收到電子郵件14天後，你的「醫健通」登記將被視為有效。</paragraph>
                             </paragraphs>
                             <points />
-                            <image>img/ehealth/hcp-register-technical-step-3.png</image>
+                            <image>img/hcp-register-technical-step-3.png</image>
                             <caption>技術設置步驟3</caption>
                             <buttons />
                         </block>
@@ -213,7 +233,7 @@ Purpose: Store participant summaries and registration details.
                                 <paragraph>4. 如果需要技術支援，你可以在收到電子郵件後14天內登入「醫護機構登記」系統並提交請求。</paragraph>
                             </paragraphs>
                             <points />
-                            <image>img/ehealth/hcp-register-technical-step-4.png</image>
+                            <image>img/hcp-register-technical-step-4.png</image>
                             <caption>技術設置步驟4</caption>
                             <buttons />
                         </block>
@@ -225,7 +245,7 @@ Purpose: Store participant summaries and registration details.
                                 <paragraph>如何管理帳戶</paragraph>
                             </paragraphs>
                             <points />
-                            <image>img/ehealth/hcp-register-ua.png</image>
+                            <image>img/hcp-register-ua.png</image>
                             <caption>使用者帳戶插圖</caption>
                             <buttons />
                         </block>
@@ -240,7 +260,7 @@ Purpose: Store participant summaries and registration details.
                                 <paragraph>確認電郵</paragraph>
                             </paragraphs>
                             <points />
-                            <image>img/ehealth/confirm-letter.png</image>
+                            <image>img/confirm-letter.png</image>
                             <caption>確認電郵</caption>
                             <buttons />
                         </block>
@@ -249,7 +269,7 @@ Purpose: Store participant summaries and registration details.
                                 <paragraph>張貼於醫護服務地點的醫健通標籤</paragraph>
                             </paragraphs>
                             <points />
-                            <image>img/ehealth/ehealth-label.png</image>
+                            <image>img/ehealth-label.png</image>
                             <caption>張貼於醫護服務地點的醫健通標籤</caption>
                             <buttons />
                         </block>
@@ -258,7 +278,7 @@ Purpose: Store participant summaries and registration details.
                                 <paragraph>用於病人登記的香港身份證讀卡器</paragraph>
                             </paragraphs>
                             <points />
-                            <image>img/ehealth/card-reader.png</image>
+                            <image>img/card-reader.png</image>
                             <caption>用於病人登記的香港身份證讀卡器</caption>
                             <buttons />
                         </block>
@@ -267,7 +287,7 @@ Purpose: Store participant summaries and registration details.
                                 <paragraph>連接醫健通的技術諮詢</paragraph>
                             </paragraphs>
                             <points />
-                            <image>img/ehealth/tech-consult.png</image>
+                            <image>img/tech-consult.png</image>
                             <caption>連接醫健通的技術諮詢</caption>
                             <buttons />
                         </block>
@@ -361,5 +381,33 @@ Purpose: Store participant summaries and registration details.
                 </section>
             </sections>
         </detail>
+        <home>
+            <title>醫護機構和專業人員</title>
+            <description>不同醫護機構如私家醫院、診所、安老院舍和社福機構，歡迎加入。</description>
+            <background>img/home/content-banner-02-desktop.jpg</background>
+            <alignment>right</alignment>
+            <links>
+                <link>
+                    <label>如何登記</label>
+                    <icon>img/home/how-to-join-quick-icon.png</icon>
+                    <url>item-detail.php?id=2</url>
+                </link>
+                <link>
+                    <label>支援病人</label>
+                    <icon>img/home/how-patient-activate-quick-icon.png</icon>
+                    <url>https://www.ehealth.gov.hk/tc/healthcare-provider-and-professional/support/patient-support/index.html</url>
+                </link>
+                <link>
+                    <label>技術支援</label>
+                    <icon>img/home/support-quick-icon.png</icon>
+                    <url>https://www.ehealth.gov.hk/tc/healthcare-provider-and-professional/support/technical-support/index.html</url>
+                </link>
+                <link>
+                    <label>更多內容</label>
+                    <icon>img/home/more-content-quick-icon.png</icon>
+                    <url>who-can-join.php?category=%E9%86%AB%E8%AD%B7</url>
+                </link>
+            </links>
+        </home>
     </item>
 </items>

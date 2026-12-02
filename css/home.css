@@ -76,37 +76,22 @@
       padding-top: 100px;
     }
   
-/* Featured participant panels retain the original large image and white card design. */
-.home-feature {
-  position: relative;
-  display: flex;
-  align-items: center;
-  min-height: 520px;
-  padding: 40px max(5%, calc((100% - 1140px) / 2));
-  overflow: hidden;
-  background-color: #edf7fa;
+/* Restore the original photo, white card and four shortcut icons. */
+#featured-participants .home-original-panel { position: relative; height: 520px; }
+#featured-participants .home-original-image { display: block; width: 100%; height: 520px; object-fit: cover; }
+#featured-participants .home-original-card { position: absolute; top: 150px; width: 620px; background: white; padding: 30px; }
+#featured-participants .home-original-panel-left .home-original-card { left: max(5%, calc((100% - 1420px) / 2)); }
+#featured-participants .home-original-panel-right .home-original-card { right: max(5%, calc((100% - 1420px) / 2)); }
+@media (max-width: 1100px) {
+  #featured-participants .home-original-card { width: 58%; top: 100px; }
 }
-.home-feature:nth-of-type(even) { justify-content: flex-end; }
-.home-feature-image {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  object-position: right center;
+@media (max-width: 760px) {
+  #featured-participants .home-original-panel { height: auto; }
+  #featured-participants .home-original-image { height: 250px; }
+  #featured-participants .home-original-card { position: relative; top: auto; left: auto; right: auto; width: 90%; margin: -30px auto 24px; padding: 20px; }
+  #featured-participants .home-original-panel-left .home-original-card { left: auto; }
+  #featured-participants .home-original-panel-right .home-original-card { right: auto; }
 }
-.home-feature:nth-of-type(even) .home-feature-image { object-position: left center; }
-.home-feature-panel {
-  position: relative;
-  width: min(620px, 100%);
-  padding: 30px;
-  background-color: white;
-  border: 1px solid #dbe5e9;
-}
-.home-feature-panel h2 { margin: 0 0 12px; }
-.home-feature-panel p { margin-bottom: 20px; line-height: 1.7; }
-.home-feature-category { color: #0750a0; }
-.home-feature-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .home-wide-container { width: 90%; max-width: 1140px; margin-inline: auto; }
 #about-ehealth, #featured-participants { scroll-margin-top: 160px; }
 header { z-index: 1030; }
@@ -114,8 +99,6 @@ header { z-index: 1030; }
 @media (max-width: 1100px) {
   header .i { flex-wrap: wrap; gap: 10px 20px; }
   header .i > a:last-child { padding-left: 0 !important; }
-  .home-feature { padding-inline: 5%; }
-  .home-feature-panel { width: 58%; }
   .home-wide-container .i { flex-wrap: wrap; }
 }
 /* Small-screen layout. */
@@ -127,9 +110,6 @@ header { z-index: 1030; }
   header a[style] { margin-left: 0 !important; }
   header .i { padding-block: 12px; }
   #carouselExampleInterval .carousel-item img { height: 280px; }
-  .home-feature { display: block; min-height: 0; padding: 20px 5%; }
-  .home-feature-image { position: static; height: 220px; object-position: center; }
-  .home-feature-panel { width: 100%; padding: 20px; }
   .home-wide-container .dropdown-menu { min-width: min(520px, 90vw) !important; }
   main .d-flex.align-items-center.gap-4 { flex-wrap: wrap; }
   main .d-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; margin-inline: 0 !important; }
