@@ -1,9 +1,11 @@
-/* gp:3 
-    ID:25530066 25531634 25529853 25529580
-    nm:Fung Kin Long, Mak Hau Ying, Tin Kam Fai, Zihan Liu
-    dt:2026-12-1
-    tl:Functionalities */
+
+    
 <?php
+    //gp:3 
+    //ID:25530066 25531634 25529853 25529580
+    //nm:Fung Kin Long, Mak Hau Ying, Tin Kam Fai, Zihan Liu
+    //dt:2026-12-1
+    //tl:Functionalities
 $xml = simplexml_load_file(__DIR__ . '/../data/faq.xml');
 if ($xml === false) {
     die('無法載入 data/faq.xml，請確認檔案路徑。');
