@@ -87,7 +87,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     }
 
     .banner {
-      background-image: url('img/contact_bg1.jpg');
+      background-image: url('../img/contact_bg1.jpg');
       background-size: cover;
       background-position: center;
       height: 300px;
