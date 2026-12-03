@@ -8,7 +8,7 @@ session_start();
 $message = "";
 $notice = "";
 
-// 由 123/reset.php 成功改密碼後跳回來，顯示一次性提示
+
 if (($_GET["reset"] ?? "") === "1") {
     $notice = "密碼已重設成功，請使用新密碼登入。";
 }
