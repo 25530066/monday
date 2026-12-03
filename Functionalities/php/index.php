@@ -4,6 +4,9 @@
     //nm:Fung Kin Long, Mak Hau Ying, Tin Kam Fai, Zihan Liu
     //dt:2026-12-1
     //tl:Functionalities
+    /* redirect to login */
 header("Location: login.php");
+    /* stop script */
 exit;
+    /* php end */
 ?>
