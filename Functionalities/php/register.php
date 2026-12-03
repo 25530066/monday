@@ -4,50 +4,68 @@
     //nm:Fung Kin Long, Mak Hau Ying, Tin Kam Fai, Zihan Liu
     //dt:2026-12-1
     //tl:Functionalities
+    /* register message */
 $message = "";
 
+    /* post handler */
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
+    /* read input */
     $email    = trim($_POST["email"]);
     $password = $_POST["password"];
     $password2 = $_POST["password2"];
     $username = trim($_POST["username"]);
 
+    /* check empty fields */
     if ($email == "" || $password == "" || $password2 == "" || $username == "") {
         $message = "所有欄位都要填寫";
+    /* check passwords match */
     } else if ($password != $password2) {
         $message = "兩次輸入的密碼不一樣";
     } else {
-        // 打開 XML 檔
+        
+        /* load users */
         $xml = simplexml_load_file(__DIR__ . "/../data/users.xml");
 
-        // 檢查用戶名稱或電郵有沒有人用過
+        
+        /* repeat flag */
         $already = false;
+        /* loop users */
         foreach ($xml->user as $user) {
+            /* match username */
             if ((string)$user->username == $username) {
                 $already = true;
             }
+            /* match email */
             if ((string)$user->email == $email) {
                 $already = true;
             }
         }
 
+        /* already used */
         if ($already) {
             $message = "這個用戶名稱或電郵已經有人用了";
         } else {
-            // 新增一個 <user>
+            
+            /* new user node */
             $newUser = $xml->addChild("user");
+            /* add username */
             $newUser->addChild("username", $username);
+            /* add email */
             $newUser->addChild("email", $email);
+            /* hash password */
             $newUser->addChild("password", password_hash($password, PASSWORD_DEFAULT));
 
-            // 存回 users.xml
+            
+            /* save xml */
             $xml->asXML(__DIR__ . "/../data/users.xml");
 
+            /* success message */
             $message = "註冊成功，可以去登入";
         }
     }
 }
+    /* php end */
 ?>
 <!DOCTYPE html>
 <html lang="zh-Hant">
@@ -63,6 +81,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 
   <style>
+    /* top buttons */
     .top-bt {
       width: 5em;
       height: 2.2em;
@@ -78,10 +97,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
       cursor: pointer;
     }
 
+    /* page margin */
     .margin {
       margin-inline: 50px;
     }
 
+    /* nav row */
     .i {
       display: flex;
       flex-wrap: nowrap;
@@ -91,10 +112,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
     }
 
+    /* nav links */
     .i a {
       text-decoration: none;
     }
 
+    /* footer row */
     .j {
       display: flex;
       flex-wrap: nowrap;
@@ -102,6 +125,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
       margin-inline: 50px;
     }
 
+    /* carousel images */
     #carouselExampleInterval .carousel-item img {
       width: 100%;
       height: 520px;
@@ -110,11 +134,13 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     }
 
 
+    /* carousel dots */
     #logoCarousel .carousel-indicators {
       bottom: -25px;
       z-index: 10;
     }
 
+    /* footer links */
     .haha {
       display: flex;
       flex-wrap: wrap;
@@ -123,17 +149,19 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
       gap: 16px 30px;
     }
 
+    /* footer link colour */
     .haha a {
       color: #021250;
       text-decoration: none;
       white-space: nowrap;
     }
       
+/* mobile 768px */
 @media (max-width: 768px) {
   .grid-box {
     grid-template-columns: 1fr 1fr ;
-    margin: 0 !important;
-    gap: 10px !important;
+    margin: 0 ;
+    gap: 10px ;
   }
   .grid-box > div {
     width: 100% ;
@@ -144,6 +172,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
 
 
+/* tablet 992px */
 @media (max-width: 992px) {
   .banner-wrap {
     height: auto ;
@@ -163,25 +192,31 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
 
       
-
-
+  
 
 
 
     //body { padding-top: 100px; }
+    /* page styles end */
   </style>
 </head>
 
 <body>
+  <!-- body start -->
 
+  <!-- header -->
   <header class="sticky-top">
+    <!-- top border -->
     <hr style="border: 0; border-top: 3px solid #5BC0BE; margin: 0 0 5px; opacity: 1;">
+    <!-- logo row -->
     <div class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 py-2">
         <div class="d-flex align-items-center gap-3">
+          <!-- brand -->
           <a href="final-project-frontend.php"><img src="../img/logo.avif" alt="logo" class="d-block" style="height: 48px"></a>
           <a href="final-project-frontend.php" class="brand-link fs-4"style="color:inherit; text-decoration:none;">原子健康系統</a>
         </div>
 
+        <!-- top tools -->
         <div class="d-flex flex-wrap align-items-center gap-2">
           <a href="#" class="top-bt">文字大小</a>
           <a href="#" class="top-bt">Eng</a>
@@ -190,6 +225,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
           <input type="text" placeholder="搜尋🔍" class="top-bt border rounded px-2 w-auto">
         </div>
       </div>
+    <!-- nav menu -->
     <nav class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 pb-2">
         <div class="d-flex flex-wrap gap-3">
           <a href="who-can-join.php" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">什麽是醫健通</a>
@@ -204,31 +240,47 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
 
   </header>
+  <!-- header end -->
 
 
 
+  <!-- body start -->
 <body>
+  <!-- container -->
     <div class="container">
+  <!-- page title -->
 <h1>註冊</h1>
 
+  <!-- message -->
 <p><?php echo htmlspecialchars($message); ?></p>
 
+  <!-- form -->
 <form method="post" action="register.php" >
+    <!-- user field -->
     <p>用戶名稱：<input type="text" name="username"></p>
+    <!-- email field -->
     <p>電郵地址：<input type="email" name="email"></p>
+    <!-- password field -->
     <p>密碼：<input type="password" name="password"></p>
+    <!-- confirm password -->
     <p>密碼二次驗證：<input type="password" name="password2"></p>
+    <!-- submit button -->
     <p><input type="submit" value="註冊"  class="btn btn-primary"></p>
 </form>
 
+  <!-- login link -->
 <p>如果已有賬號<a href="login.php">去登入</a></p>
 </div>
+  <!-- container end -->
+  <!-- footer -->
 <footer>
+    <!-- footer rule -->
     <div class="margin">
       <hr>
       <div class="container-fluid">
         <div class="row">
           <div class="container details">
+            <!-- footer logos left -->
             <div style="float: left;">
               <div class="icons">
                 <a href="whats-new/events/20170331-ehrss-won-hkict-award-2017.html">
@@ -250,6 +302,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                     style="height: 60px;  width: auto; object-fit: contain;"></a>
               </div>
             </div>
+            <!-- footer logos right -->
             <div style="float: right;">
               <div class="icons">
                 <a href="http://www.w3.org/WAI/WCAG2AA-Conformance" target="_blank" rel="noopener noreferrer">
@@ -274,6 +327,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         </div>
         <div class="row p-2">
           <div class="container details footermenu">
+            <!-- copyright -->
             <div style="float:left">
               <div class="text">2020 © 醫健通 |
                 <a href="https://www.ehealth.gov.hk/tc/important-notices/index.html">重要告示</a> |
@@ -281,6 +335,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 <a href="https://www.ehealth.gov.hk/tc/sitemap/index.html">網頁指南</a>
               </div>
             </div>
+            <!-- last modify -->
             <div style="float:right">
               <div class="text" id="lastmodify_box">修訂日期: 2026年11月5日
                 <script nonce="3saQK8MBAEORJop6">lastmodify();</script>
@@ -291,6 +346,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
       </div>
     </div>
   </footer>
+  <!-- footer end -->
 
 </body>
+  <!-- body end -->
 </html>
