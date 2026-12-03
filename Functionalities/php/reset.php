@@ -4,40 +4,58 @@
     //nm:Fung Kin Long, Mak Hau Ying, Tin Kam Fai, Zihan Liu
     //dt:2026-12-1
     //tl:Functionalities
+    /* load common */
 require __DIR__ . '/reset-common.php';
+    /* check verified */
 if (empty($_SESSION['reset_verified'])) {
+    /* clear session */
     reset_clear_code();
+    /* error notice */
     $_SESSION['reset_error'] = '請先完成驗證碼驗證。';
+    /* back to forget */
     header('Location: forgetpassword.php');
+    /* exit */
     exit;
 }
 
+    /* error message */
 $error = '';
 
+    /* post handler */
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    /* read input */
     $password  = (string) ($_POST['password'] ?? '');
     $password2 = (string) ($_POST['password2'] ?? '');
 
+    /* length check */
     if (strlen($password) < PASSWORD_MIN_LEN) {
         $error = '新密碼至少要 ' . PASSWORD_MIN_LEN . ' 個字元。';
+    /* match check */
     } elseif ($password !== $password2) {
         $error = '兩次輸入的新密碼不一樣。';
     } else {
+        /* read session user */
         $username = (string) ($_SESSION['reset_username'] ?? '');
         $email    = (string) ($_SESSION['reset_email'] ?? '');
 
+        /* save password */
         if ($username !== '' && $email !== '' && update_password($username, $email, $password)) {
+            /* clear session */
             reset_clear_code();
 
+            /* success redirect */
             header('Location: login.php?reset=1');
             exit;
         }
+        /* fail redirect */
         header('Location: login.php');
         exit;
     }
 }
 
+    /* page username */
 $username = (string) ($_SESSION['reset_username'] ?? '');
+    /* php end */
 ?>
 <!DOCTYPE html>
 <html lang="zh-Hant">
@@ -53,6 +71,7 @@ $username = (string) ($_SESSION['reset_username'] ?? '');
     integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 
   <style>
+    /* top buttons */
     .top-bt {
       width: 5em;
       height: 2.2em;
@@ -68,10 +87,12 @@ $username = (string) ($_SESSION['reset_username'] ?? '');
       cursor: pointer;
     }
 
+    /* page margin */
     .margin {
       margin-inline: 50px;
     }
 
+    /* nav row */
     .i {
       display: flex;
       flex-wrap: nowrap;
@@ -81,10 +102,12 @@ $username = (string) ($_SESSION['reset_username'] ?? '');
 
     }
 
+    /* nav links */
     .i a {
       text-decoration: none;
     }
 
+    /* footer row */
     .j {
       display: flex;
       flex-wrap: nowrap;
@@ -92,6 +115,7 @@ $username = (string) ($_SESSION['reset_username'] ?? '');
       margin-inline: 50px;
     }
 
+    /* footer links */
     .haha {
       display: flex;
       flex-wrap: wrap;
@@ -100,12 +124,14 @@ $username = (string) ($_SESSION['reset_username'] ?? '');
       gap: 16px 30px;
     }
 
+    /* footer link colour */
     .haha a {
       color: #021250;
       text-decoration: none;
       white-space: nowrap;
     }
 
+/* mobile 768px */
 @media (max-width: 768px) {
   .grid-box {
     grid-template-columns: 1fr 1fr ;
@@ -119,6 +145,7 @@ $username = (string) ($_SESSION['reset_username'] ?? '');
   }
 }
 
+/* tablet 992px */
 @media (max-width: 992px) {
   .banner-wrap {
     height: auto ;
@@ -135,6 +162,7 @@ $username = (string) ($_SESSION['reset_username'] ?? '');
   }
 }
 
+    /* mobile 576px */
     @media (max-width: 576px) {
       .margin {
         margin-inline: 12px;
@@ -160,21 +188,29 @@ $username = (string) ($_SESSION['reset_username'] ?? '');
     }
 
     //body { padding-top: 100px; }
+    /* page styles end */
   </style>
 </head>
 
 <body>
+  <!-- body start -->
+  <!-- bootstrap js -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
           integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
           crossorigin="anonymous"></script>
+  <!-- header -->
   <header class="sticky-top">
+    <!-- top border -->
     <hr style="border: 0; border-top: 3px solid #5BC0BE; margin: 0 0 5px; opacity: 1;">
+    <!-- logo row -->
     <div class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 py-2">
         <div class="d-flex align-items-center gap-3">
+          <!-- brand -->
           <a href="final-project-frontend.php"><img src="../img/logo.avif" alt="logo" class="d-block" style="height: 48px"></a>
           <a href="final-project-frontend.php" class="brand-link fs-4"style="color:inherit; text-decoration:none;">原子健康系統</a>
         </div>
 
+        <!-- top tools -->
         <div class="d-flex flex-wrap align-items-center gap-2">
           <a href="#" class="top-bt">文字大小</a>
           <a href="#" class="top-bt">Eng</a>
@@ -183,6 +219,7 @@ $username = (string) ($_SESSION['reset_username'] ?? '');
           <input type="text" placeholder="搜尋🔍" class="top-bt border rounded px-2 w-auto">
         </div>
       </div>
+    <!-- nav menu -->
     <nav class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 pb-2">
         <div class="d-flex flex-wrap gap-3">
           <a href="who-can-join.php" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">什麽是醫健通</a>
@@ -197,43 +234,58 @@ $username = (string) ($_SESSION['reset_username'] ?? '');
 
 
   </header>
+  <!-- header end -->
 
+  <!-- page wrapper -->
 <div class="margin">
 
+  <!-- main -->
 <main class="container">
+  <!-- page title -->
       <h1 class="mb-4">設定新密碼</h1>
+  <!-- account text -->
       <p class="lead">
         帳戶 <?php echo htmlspecialchars($username); ?>
       </p>
 
+  <!-- error alert -->
 <?php if ($error !== ''): ?>
       <div class="alert alert-danger" role="alert"><?php echo htmlspecialchars($error); ?></div>
 <?php endif; ?>
 
+  <!-- form -->
       <form method="post" action="reset.php" style="max-width: 32rem;">
+        <!-- password field -->
         <div class="mb-3">
           <label for="password" class="form-label">新密碼（至少 <?php echo PASSWORD_MIN_LEN; ?> 個字元）</label>
           <input type="password" class="form-control" id="password" name="password" minlength="<?php echo PASSWORD_MIN_LEN; ?>"
             autocomplete="new-password" required autofocus>
         </div>
+        <!-- confirm field -->
         <div class="mb-3">
           <label for="password2" class="form-label">確認新密碼</label>
           <input type="password" class="form-control" id="password2" name="password2" minlength="<?php echo PASSWORD_MIN_LEN; ?>"
             autocomplete="new-password" required>
         </div>
+        <!-- submit button -->
         <p>
           <button type="submit" class="btn btn-primary">確認重設密碼</button>
         </p>
       </form>
 </main>
+  <!-- main end -->
 </div>
+  <!-- wrapper end -->
 
+  <!-- footer -->
 <footer class="margin">
     <!--<div class="margin">-->
+    <!-- footer rule -->
       <hr>
       <div class="container-fluid">
         <div class="row">
           <div class="container details">
+            <!-- footer logos left -->
             <div style="float: left;">
               <div class="icons">
                 <a href="whats-new/events/20170331-ehrss-won-hkict-award-2017.html">
@@ -255,6 +307,7 @@ $username = (string) ($_SESSION['reset_username'] ?? '');
                     style="height: 60px;  width: auto; object-fit: contain;"></a>
               </div>
             </div>
+            <!-- footer logos right -->
             <div style="float: right;">
               <div class="icons">
                 <a href="http://www.w3.org/WAI/WCAG2AA-Conformance" target="_blank" rel="noopener noreferrer">
@@ -279,6 +332,7 @@ $username = (string) ($_SESSION['reset_username'] ?? '');
         </div>
         <div class="row p-2">
           <div class="container details footermenu">
+            <!-- copyright -->
             <div style="float:left">
               <div class="text">2020 © 醫健通 |
                 <a href="https://www.ehealth.gov.hk/tc/important-notices/index.html">重要告示</a> |
@@ -286,6 +340,7 @@ $username = (string) ($_SESSION['reset_username'] ?? '');
                 <a href="https://www.ehealth.gov.hk/tc/sitemap/index.html">網頁指南</a>
               </div>
             </div>
+            <!-- last modify -->
             <div style="float:right">
               <div class="text" id="lastmodify_box">修訂日期: 2026年11月5日
                 <script nonce="3saQK8MBAEORJop6">lastmodify();</script>
@@ -296,6 +351,8 @@ $username = (string) ($_SESSION['reset_username'] ?? '');
       </div>
     <!--</div>-->
   </footer>
+  <!-- footer end -->
 </body>
+  <!-- body end -->
 
 </html>
