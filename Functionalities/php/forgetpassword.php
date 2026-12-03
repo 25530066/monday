@@ -4,14 +4,21 @@
     //nm:Fung Kin Long, Mak Hau Ying, Tin Kam Fai, Zihan Liu
     //dt:2026-12-1
     //tl:Functionalities
+    /* shared reset config */
 require __DIR__ . '/reset-common.php';
 
+    /* error msg */
 $error  = $_SESSION['reset_error'] ?? '';
+    /* notice msg */
 $notice = $_SESSION['reset_notice'] ?? '';
+    /* clear messages */
 unset($_SESSION['reset_error'], $_SESSION['reset_notice']);
 
+    /* prefill user */
 $prefillUser  = (string) ($_SESSION['reset_username'] ?? '');
+    /* prefill email */
 $prefillEmail = (string) ($_SESSION['reset_email'] ?? '');
+    /* php end */
 ?>
 <!DOCTYPE html>
 <html lang="zh-Hant">
@@ -27,6 +34,7 @@ $prefillEmail = (string) ($_SESSION['reset_email'] ?? '');
     integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 
   <style>
+    /* top buttons */
     .top-bt {
       width: 5em;
       height: 2.2em;
@@ -42,10 +50,12 @@ $prefillEmail = (string) ($_SESSION['reset_email'] ?? '');
       cursor: pointer;
     }
 
+    /* page margin */
     .margin {
       margin-inline: 50px;
     }
 
+    /* nav row */
     .i {
       display: flex;
       flex-wrap: nowrap;
@@ -55,10 +65,12 @@ $prefillEmail = (string) ($_SESSION['reset_email'] ?? '');
 
     }
 
+    /* nav links */
     .i a {
       text-decoration: none;
     }
 
+    /* footer row */
     .j {
       display: flex;
       flex-wrap: nowrap;
@@ -66,6 +78,7 @@ $prefillEmail = (string) ($_SESSION['reset_email'] ?? '');
       margin-inline: 50px;
     }
 
+    /* carousel images */
     #carouselExampleInterval .carousel-item img {
       width: 100%;
       height: 520px;
@@ -74,11 +87,13 @@ $prefillEmail = (string) ($_SESSION['reset_email'] ?? '');
     }
 
 
+    /* carousel dots */
     #logoCarousel .carousel-indicators {
       bottom: -25px;
       z-index: 10;
     }
 
+    /* footer links */
     .haha {
       display: flex;
       flex-wrap: wrap;
@@ -87,12 +102,14 @@ $prefillEmail = (string) ($_SESSION['reset_email'] ?? '');
       gap: 16px 30px;
     }
 
+    /* footer link colour */
     .haha a {
       color: #021250;
       text-decoration: none;
       white-space: nowrap;
     }
       
+/* mobile 768px */
 @media (max-width: 768px) {
   .grid-box {
     grid-template-columns: 1fr 1fr !important;
@@ -108,6 +125,7 @@ $prefillEmail = (string) ($_SESSION['reset_email'] ?? '');
 
 
 
+/* tablet 992px */
 @media (max-width: 992px) {
   .banner-wrap {
     height: auto !important;
@@ -127,8 +145,8 @@ $prefillEmail = (string) ($_SESSION['reset_email'] ?? '');
 
 
 
-
       
+/* mobile 576px */
     @media (max-width: 576px) {
       .margin {
         margin-inline: 12px;
@@ -152,21 +170,29 @@ $prefillEmail = (string) ($_SESSION['reset_email'] ?? '');
         gap: 8px;
       }
     }
+    /* page styles end */
   </style>
 </head>
 
 <body>
+  <!-- body start -->
+  <!-- bootstrap js -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
           integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
           crossorigin="anonymous"></script>
+  <!-- header -->
   <header class="bg-white text-blue sticky-top">
+    <!-- top border -->
     <hr style="border: 0; border-top: 3px solid #5BC0BE; margin: 0 0 5px; opacity: 1;">
+    <!-- logo row -->
     <div class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 py-2">
         <div class="d-flex align-items-center gap-3">
+          <!-- brand -->
           <a href="final-project-frontend.php"><img src="../img/logo.avif" alt="logo" class="d-block" style="height: 48px"></a>
           <a href="final-project-frontend.php" class="brand-link fs-4"style="color:inherit; text-decoration:none;">原子健康系統</a>
         </div>
 
+        <!-- top tools -->
         <div class="d-flex flex-wrap align-items-center gap-2">
           <a href="#" class="top-bt">文字大小</a>
           <a href="#" class="top-bt">Eng</a>
@@ -175,6 +201,7 @@ $prefillEmail = (string) ($_SESSION['reset_email'] ?? '');
           <input type="text" placeholder="搜尋🔍" class="top-bt border rounded px-2" style="width: 9em; max-width: 100%;">
         </div>
       </div>
+    <!-- nav menu -->
     <nav class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 pb-2">
         <div class="d-flex flex-wrap gap-3">
           <a href="who-can-join.php"  style="white-space: nowrap; color: inherit; text-decoration: none;">什麽是醫健通</a>
@@ -189,46 +216,60 @@ $prefillEmail = (string) ($_SESSION['reset_email'] ?? '');
 
 
   </header>
+  <!-- header end -->
 
+  <!-- main -->
 <main class="container">
 <div class="margin">
+  <!-- page title -->
 <h2>密碼重設</h2>
 
+  <!-- intro text -->
 <p class="text-muted">
   輸入用戶名稱和註冊時登記的電郵，系統會生成6 位數驗證碼寄到該電郵。
 </p>
 
+  <!-- error alert -->
 <?php if ($error !== ''): ?>
   <div class="alert alert-danger" role="alert"><?php echo htmlspecialchars($error); ?></div>
 <?php endif; ?>
 
+  <!-- notice alert -->
 <?php if ($notice !== ''): ?>
   <div class="alert alert-success" role="alert"><?php echo htmlspecialchars($notice); ?></div>
 <?php endif; ?>
 
+  <!-- form -->
 <form action="send.php" method="post" style="max-width: 32rem;">
+  <!-- user field -->
   <div class="mb-3">
     <label for="username" class="form-label">用戶名稱</label>
     <input type="text" class="form-control" id="username" name="username"
       value="<?php echo htmlspecialchars($prefillUser); ?>" placeholder="你的用戶名稱" required>
   </div>
+  <!-- email field -->
   <div class="mb-3">
     <label for="email" class="form-label">註冊電郵</label>
     <input type="email" class="form-control" id="email" name="email"
       value="<?php echo htmlspecialchars($prefillEmail); ?>" placeholder="reset_password@ehell.com" required>
   </div>
+  <!-- submit button -->
   <button type="submit" class="btn btn-primary">發送驗證碼</button>
   <a href="login.php" class="btn btn-link">返回登入</a>
 </form>
 
 </div>
 </main>
+  <!-- main end -->
+  <!-- footer -->
 <footer>
+    <!-- footer rule -->
     <div class="margin">
       <hr>
       <div class="container-fluid">
         <div class="row">
           <div class="container details">
+            <!-- footer logos left -->
             <div style="float: left;">
               <div class="icons">
                 <a href="whats-new/events/20170331-ehrss-won-hkict-award-2017.html">
@@ -250,6 +291,7 @@ $prefillEmail = (string) ($_SESSION['reset_email'] ?? '');
                     style="height: 60px;  width: auto; object-fit: contain;"></a>
               </div>
             </div>
+            <!-- footer logos right -->
             <div style="float: right;">
               <div class="icons">
                 <a href="http://www.w3.org/WAI/WCAG2AA-Conformance" target="_blank" rel="noopener noreferrer">
@@ -272,8 +314,10 @@ $prefillEmail = (string) ($_SESSION['reset_email'] ?? '');
           <br>
           <hr class="my-3">
         </div>
+        <!-- footer links -->
         <div class="row p-2">
           <div class="container details footermenu">
+            <!-- copyright -->
             <div style="float:left">
               <div class="text">2020 © 醫健通 |
                 <a href="https://www.ehealth.gov.hk/tc/important-notices/index.html">重要告示</a> |
@@ -281,6 +325,7 @@ $prefillEmail = (string) ($_SESSION['reset_email'] ?? '');
                 <a href="https://www.ehealth.gov.hk/tc/sitemap/index.html">網頁指南</a>
               </div>
             </div>
+            <!-- last modify -->
             <div style="float:right">
               <div class="text" id="lastmodify_box">修訂日期: 2026年11月5日
                 <script nonce="3saQK8MBAEORJop6">lastmodify();</script>
@@ -291,7 +336,9 @@ $prefillEmail = (string) ($_SESSION['reset_email'] ?? '');
       </div>
     </div>
   </footer>
+  <!-- footer end -->
 
 </body>
+  <!-- body end -->
 
 </html>
