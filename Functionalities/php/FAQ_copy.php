@@ -6,10 +6,13 @@
     //nm:Fung Kin Long, Mak Hau Ying, Tin Kam Fai, Zihan Liu
     //dt:2026-12-1
     //tl:Functionalities
+    /* load xml */
 $xml = simplexml_load_file(__DIR__ . '/../data/faq.xml');
+    /* load check */
 if ($xml === false) {
     die('無法載入 data/faq.xml，請確認檔案路徑。');
 }
+    /* php end */
 ?>
 <!DOCTYPE html>
 <html lang="zh-Hant">
@@ -25,6 +28,7 @@ if ($xml === false) {
     integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 
   <style>
+    /* top buttons */
     .top-bt {
       width: 5em;
       height: 2.2em;
@@ -40,10 +44,12 @@ if ($xml === false) {
       cursor: pointer;
     }
 
+    /* page margin */
     .margin {
       margin-inline: 50px;
     }
 
+    /* nav row */
     .i {
       display: flex;
       flex-wrap: nowrap;
@@ -52,6 +58,7 @@ if ($xml === false) {
       margin-inline: 50px;
     }
 
+    /* nav links */
     .i a {
       color: #021250;
       white-space: nowrap;
@@ -59,6 +66,7 @@ if ($xml === false) {
       text-decoration: none;
     }
 
+    /* banner */
     .banner {
       background-color: #b4e1eb;
       background-size: cover;
@@ -70,6 +78,7 @@ if ($xml === false) {
       padding-left: 5%;
     }
 
+    /* banner word */
     .banner_word {
       color: #000000;
       font-size: 2rem;
@@ -77,6 +86,7 @@ if ($xml === false) {
       margin: 0;
     }
 
+    /* back top */
     .back_top {
       position: fixed;
       bottom: 50px;
@@ -90,12 +100,14 @@ if ($xml === false) {
       justify-items: center;
     }
 
+    /* back top image */
     .back_top img {
       width: 100%;
       height: 100%;
       object-fit: cover;
     }
 
+    /* item title */
     .item_title {
       font-weight: bold;
       color: #2f39a9;
@@ -104,6 +116,7 @@ if ($xml === false) {
       margin-bottom: 1rem;
     }
 
+    /* item subtitle */
     .item_subtitle {
       font-size: 1.25rem;
       font-weight: bold;
@@ -111,6 +124,7 @@ if ($xml === false) {
       margin-bottom: 1.5rem;
     }
 
+    /* accordion button */
     .accordion-button.button {
       font-weight: 500;
       background-color: #ffffff;
@@ -121,12 +135,14 @@ if ($xml === false) {
       border-radius: 0;
     }
 
+    /* accordion open */
     .accordion-button.button:not(.collapsed) {
       background-color: #ffffff;
       color: #2f39a9;
       box-shadow: none;
     }
 
+    /* accordion icon */
     .accordion-button.button::before {
       content: "";
       display: inline-block;
@@ -139,6 +155,7 @@ if ($xml === false) {
       flex-shrink: 0;
     }
 
+    /* accordion plus */
     .accordion-button.button::after {
       display: block;
       content: "+";
@@ -149,31 +166,37 @@ if ($xml === false) {
       color: #2f39a9;
     }
 
+    /* accordion minus */
     .accordion-button.button[aria-expanded="true"]::after {
       content: "-";
     }
 
+    /* accordion body */
     .accordion-body.body {
       line-height: 1.8;
       color: #000000;
       padding: 0 15px 1.5rem 58px;
     }
 
+    /* accordion item */
     .accordion-item {
       border: none;
       border-bottom: 2px solid #a0b5d1;
       background-color: transparent;
     }
 
+    /* first accordion item */
     .accordion-item:first-of-type {
       border-top: none;
     }
 
+    /* footnote */
     .footnote {
       font-size: 0.85rem;
       color: #555555;
     }
 
+    /* side menu */
     .right_menu {
       border: 1px solid #e2e9f0;
       border-radius: 8px;
@@ -181,6 +204,7 @@ if ($xml === false) {
       top: 200px;
     }
 
+    /* side title */
     .right_title {
       font-size: 1.2rem;
       font-weight: bold;
@@ -190,34 +214,44 @@ if ($xml === false) {
       margin-bottom: 1rem;
     }
 
+    /* side list */
     .right_menu ul {
       list-style: none;
       padding: 0;
     }
 
+    /* side links */
     .right_menu li a {
       padding: 0.75rem 1.5rem;
       color: #2f39a9;
       text-decoration: none;
     }
 
+    /* body padding */
     body {
       padding-top: 150px;
     }
+    /* page styles end */
   </style>
 </head>
 
 <body>
+  <!-- top anchor -->
   <div id="top" style="position: absolute; top: 0;"></div>
+  <!-- header -->
   <header class="position-fixed top-0 end-0 start-0 bg-white text-blue sticky-top">
+    <!-- top border -->
     <hr style="border: 0; border-top: 3px solid #5BC0BE; margin: 0 0 5px; opacity: 1;">
+    <!-- logo row -->
     <div style="display: flex; justify-content: space-between; align-items: center;">
       <div style="display: flex; align-items: center; gap: 12px;">
+        <!-- brand -->
         <a href="final-project-frontend.php" style="margin-left:50px;"><img
             src="../img/logo.avif"
             alt="logo" style="height: 48px; display: block;"></a>
         <a href="final-project-frontend.php" style="text-decoration: none;font-size: 1.75rem; color: inherit;">原子健康系統</a>
       </div>
+      <!-- top tools -->
       <div style="display: flex; align-items: center; gap: 8px;" class="margin">
         <a href="#" class="top-bt">文字大小</a>
         <a href="#" class="top-bt" style="width:3em">Eng</a>
@@ -226,6 +260,7 @@ if ($xml === false) {
         <input type="text" placeholder="搜尋🔍" class="top-bt">
       </div>
     </div>
+    <!-- nav menu -->
     <div class="i margin">
       <a href="who-can-join.php">什麽是醫健通</a>
       <a href="item-detail.php?id=1">你和家人</a>
@@ -236,20 +271,28 @@ if ($xml === false) {
       <a href="login.php" style="padding-left:80px;"><button type="button" class="btn btn-primary">立刻登記</button></a>
     </div>
   </header>
+  <!-- header end -->
+  <!-- bootstrap js -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
     crossorigin="anonymous"></script>
+  <!-- main -->
   <main class="container py-4">
+    <!-- banner row -->
     <div class="row mb-4">
       <div class="col-12">
+        <!-- banner -->
         <div class="banner">
           <h2 class="banner_word">常見問題</h2>
         </div>
       </div>
     </div>
 
+    <!-- content row -->
     <div class="row g-5">
+      <!-- main column -->
       <div class="col-12 col-lg-8 mx-auto">
+        <!-- php: group start -->
         <?php
         $groups = [];
         foreach ($xml->faq as $item) {
@@ -265,6 +308,7 @@ if ($xml === false) {
         $lastT = null; $lastSub = null; $lastGrp = null;
         $gi = 0; $faqNo = 0; $qno = 0; $accOpen = false;
         ?>
+        <!-- php: faq loop -->
 <?php foreach ($xml->faq as $item): ?>
 <?php
             $t   = trim((string)$item->t);
@@ -294,14 +338,17 @@ if ($xml === false) {
 
             $qno++;
 ?>
+          <!-- accordion item -->
           <div class="accordion-item">
             <h2 class="accordion-header">
+              <!-- accordion button -->
               <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
                 data-bs-target="#q<?php echo $qno; ?>">
                 <?php echo htmlspecialchars((string)$item->qus); ?>
               </button>
             </h2>
             <div id="q<?php echo $qno; ?>" class="accordion-collapse collapse" data-bs-parent="#faq<?php echo $faqNo; ?>">
+              <!-- accordion body -->
               <div class="accordion-body body">
                 <?php
                 $ans = preg_replace_callback('/<([^>]+)>/', function ($m) {
@@ -312,12 +359,18 @@ if ($xml === false) {
               </div>
             </div>
           </div>
+          <!-- php: loop end -->
 <?php endforeach; ?>
+        <!-- php: group end -->
 <?php if ($accOpen) { echo "        </div>\n"; } ?>
       </div>
+      <!-- main column end -->
 
+      <!-- side column -->
       <div class="col-12 col-lg-4">
+        <!-- side menu -->
         <div class="right_menu">
+          <!-- side title -->
           <div class="right_title">常見問題</div>
           <ul>
             <?php $gi = 0; foreach ($groups as $t => $items): $gi++; $anchor = isset($catIds[$t]) ? $catIds[$t] : 'cat' . $gi; ?>
@@ -325,22 +378,28 @@ if ($xml === false) {
             <?php endforeach; ?>
           </ul>
         </div>
+        <!-- side image -->
         <img src="../img/faq_icon7.jpg" style="height: 300px; width: 300px; object-fit: cover;">
       </div>
     </div>
   </main>
+  <!-- main end -->
 
 
 
+  <!-- back to top -->
 <a href="#top" class="back_top" title="返回頁頂">
   <img src="../img/contact_icon4.jpg" alt="arrow_icon">
 </a>
+  <!-- footer -->
 <footer>
+  <!-- footer rule -->
   <div class="margin">
     <hr>
     <div class="container-fluid">
       <div class="row">
         <div class="container details">
+          <!-- footer logos left -->
           <div style="float: left;">
             <div class="icons">
               <a href="whats-new/events/20170331-ehrss-won-hkict-award-2017.html">
@@ -365,6 +424,7 @@ if ($xml === false) {
               </a>
             </div>
           </div>
+          <!-- footer logos right -->
           <div style="float: right;">
             <div class="icons">
               <a href="http://www.w3.org/WAI/WCAG2AA-Conformance" target="_blank" rel="noopener noreferrer">
@@ -391,8 +451,10 @@ if ($xml === false) {
         <br>
         <hr class="my-3">
       </div>
+      <!-- footer links -->
       <div class="row p-2">
         <div class="container details footermenu">
+          <!-- copyright -->
           <div style="float:left">
             <div class="text">2020 © 醫健通 |
               <a href="https://www.ehealth.gov.hk/tc/important-notices/index.html">重要告示</a> |
@@ -400,6 +462,7 @@ if ($xml === false) {
               <a href="https://www.ehealth.gov.hk/tc/sitemap/index.html">網頁指南</a>
             </div>
           </div>
+          <!-- last modify -->
           <div style="float:right">
             <div class="text" id="lastmodify_box">修訂日期: 2026年11月5日
               <script nonce="3saQK8MBAEORJop6">lastmodify();</script>
@@ -410,6 +473,8 @@ if ($xml === false) {
     </div>
   </div>
 </footer>
+  <!-- footer end -->
+  <!-- body end -->
 </body>
 
 </html>
