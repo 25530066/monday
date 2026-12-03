@@ -17,6 +17,7 @@
     integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 
   <style>
+/* top buttons */
     .top-bt {
       width: 5em;
       height: 2.2em;
@@ -32,10 +33,12 @@
       cursor: pointer;
     }
 
+/* page margin */
     .margin {
       margin-inline: 50px;
     }
 
+/* nav row */
     .i {
       display: flex;
       flex-wrap: nowrap;
@@ -45,10 +48,12 @@
 
     }
 
+/* nav links */
     .i a {
       text-decoration: none;
     }
 
+/* footer row */
     .j {
       display: flex;
       flex-wrap: nowrap;
@@ -56,6 +61,7 @@
       margin-inline: 50px;
     }
 
+/* carousel images */
     #carouselExampleInterval .carousel-item img {
       width: 100%;
       height: 520px;
@@ -64,11 +70,13 @@
     }
 
 
+/* carousel dots */
     #logoCarousel .carousel-indicators {
       bottom: -25px;
       z-index: 10;
     }
 
+/* footer links */
     .haha {
       display: flex;
       flex-wrap: wrap;
@@ -83,6 +91,7 @@
       white-space: nowrap;
     }
       
+/* mobile 768px */
 @media (max-width: 768px) {
   .grid-box {
     grid-template-columns: 1fr 1fr !important;
@@ -98,6 +107,7 @@
 
 
 
+/* tablet 992px */
 @media (max-width: 992px) {
   .banner-wrap {
     height: auto !important;
@@ -122,22 +132,28 @@
 
 
 
+/* body padding */
     body {
       padding-top: 100px;
     }
+/* page styles end */
   </style>
 </head>
 
 <body>
 
+<!-- header -->
   <header class="position-fixed top-0 end-0 start-0 bg-white text-blue sticky-top">
+<!-- top border -->
     <hr style="border: 0; border-top: 3px solid #5BC0BE; margin: 0 0 5px; opacity: 1;">
     <div class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 py-2">
+<!-- brand -->
         <div class="d-flex align-items-center gap-3">
           <a href="#"><img src="../img/logo.avif" alt="logo" style="height: 48px; display: block;"></a>
           <a href="#" class="brand-link fs-4"style="color:inherit; text-decoration:none;">原子健康系統</a>
         </div>
 
+<!-- top tools -->
         <div class="d-flex flex-wrap align-items-center gap-2">
           <a href="#" class="top-bt">文字大小</a>
           <a href="#" class="top-bt">Eng</a>
@@ -146,6 +162,7 @@
           <input type="text" placeholder="搜尋🔍" class="top-bt border rounded px-2 w-auto">
         </div>
       </div>
+<!-- nav menu -->
     <nav class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 pb-2">
         <div class="d-flex flex-wrap gap-3">
           <a href="./who-can-join.html" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">什麽是醫健通</a>
@@ -159,6 +176,7 @@
       </nav>
 
 
+<!-- header end -->
   </header>
 
 
@@ -166,6 +184,7 @@
 
 
 
+<!-- banner carousel -->
   <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
     <div class="carousel-inner">
       <div class="carousel-item active" data-bs-interval="1500">
@@ -197,10 +216,12 @@
 
 
 
+<!-- bootstrap js -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
     crossorigin="anonymous"></script>
 
+<!-- section: search organisations -->
   <main style="background-color: lightblue; padding: 20px 0;">
     <div class="container py-4">
         <button type="button" class="border-0 bg-transparent fw-normal p-0" style="width: 150px; height: 40px; font: inherit; cursor: pointer">
@@ -217,12 +238,14 @@
           電子健康紀錄登記站及個別醫護機構的服務時間可能有所調整，到訪前請先向該醫護機構查詢。
         </div>
 
+<!-- search form -->
         <form class="row g-2 g-lg-3 align-items-center mt-3">
           <div class="col-12 col-lg-4">
             <input type="text" class="form-control" placeholder="尋找診所，醫院或其他醫護機構">
           </div>
 
           <div class="col-6 col-lg-3">
+<!-- filter: organisation type -->
             <div class="dropdown w-100">
               <button class="btn btn-light border dropdown-toggle w-100 d-flex justify-content-between align-items-center" type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
                 <span>醫護機構類別</span>
@@ -276,6 +299,7 @@
           </div>
 
           <div class="col-6 col-lg-3">
+<!-- filter: district -->
             <div class="dropdown w-100">
               <button class="btn btn-light border dropdown-toggle w-100 d-flex align-items-center" type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
                 <span class="flex-grow-1 text-center">地區</span>
@@ -428,6 +452,7 @@
             </div>
           </div>
 
+<!-- submit button -->
           <div class="col-12 col-lg-2 d-grid">
             <button type="submit" class="btn text-white" style="background-color: #0033a0; border-color: #0033a0">
               搜索🔍
@@ -435,6 +460,7 @@
           </div>
         </form>
 
+<!-- other search links -->
         <div class="link-row mt-4">
           <a href="#">尋找電子健康紀錄登記站</a>
           <a href="#">已獲認證可存放電子健康紀錄的醫護機構</a>
@@ -444,15 +470,18 @@
           </button>
         </div>
       </div>
+<!-- section end -->
   </main>
   <hr style="border: 0; border-top: 2px solid #5BC0BE; margin: 0; opacity: 1;">
   <br>
   <br>
+<!-- section: join ehealth -->
   <main>
     <h3 class="text-center">參加電子健康系統（醫健通）</h3>
     <h3 class="text-center">為你和家人提供終身的電子健康紀錄</h3>
     <br>
 
+<!-- banner: you and family -->
     <div class="banner-wrap" style="position: relative;">
 
       <img
@@ -465,6 +494,7 @@
         <h2 style="margin: 0 0 12px;">你和家人</h2>
         <p style="margin: 0 0 24px;">以電子方式儲存，讓獲授權的醫護機構，為你提供更有效率和優質的醫護服務。</p>
 
+<!-- quick links row -->
         <div style="display: flex; gap: 12px; text-align: center;">
 
           <a href="" style="flex: 1; text-decoration: none; color: #0033a0;">
@@ -518,6 +548,7 @@
 
 
 
+<!-- banner: professionals -->
     <div class="banner-wrap" style="position: relative;">
 
       <img
@@ -530,6 +561,7 @@
         <h2 style="margin: 0 0 12px;">醫護機構和專業人員</h2>
         <p style="margin: 0 0 24px;">不同醫護機構如私家醫院、診所、安老院舍和社福機構，歡迎加入。</p>
 
+<!-- quick links row -->
         <div style="display: flex; gap: 12px; text-align: center;">
 
           <a href="" style="flex: 1; text-decoration: none; color: #0033a0;">
@@ -579,7 +611,9 @@
         </div>
       </div>
     </div>
+<!-- section end -->
   </main>
+<!-- section: what is ehealth -->
   <main>
     <br>
     <br>
@@ -587,6 +621,7 @@
     <h3 class="text-center">什麽是醫健通</h3>
     <h5 class="text-center">一個全港性，以病人爲本的免費電子互通平台。</h5>
     <br>
+<!-- info cards -->
     <div class="d-flex flex-wrap justify-content-center gap-4">
       <div class="card" style="width: 18rem;">
         <img
@@ -634,11 +669,14 @@
         </div>
       </div>
     </div>
+<!-- section end -->
   </main>
   <br>
   <br>
+<!-- section: privacy -->
   <main>
     <div style="background-color: lightgray;">
+<!-- privacy banner -->
       <section class="py-4">
         <div class="container" style="max-width: 960px;">
 
@@ -668,6 +706,7 @@
     </div>
     <br>
     <br>
+<!-- statistics -->
     <section class="py-5">
       <div class="container">
         <h3 class="text-center"><b>醫健通參加者*</b></h3>
@@ -677,6 +716,7 @@
 
 
 
+<!-- stats row -->
         <div class="row g-4 align-items-center">
 
           <div class="col-12 col-md-4">
@@ -718,11 +758,13 @@
         </div>
       </div>
     </section>
+<!-- footnote -->
     <div class="d-flex align-items-center justify-content-center gap-0>
     <div style="margin-inline: 250px;">*截至2023年11月底，申請登記醫健通的人數已達6百萬。</div>
 </div>
     <br>
     <br>
+<!-- back to top -->
     <a href="#" class="d-inline-flex flex-column align-items-center gap-2
                    text-decoration-none position-fixed bottom-0 end-0 m-4">
 
@@ -740,9 +782,11 @@
 
 
     
+<!-- quick links -->
     <div class="bg-primary py-1 m-0 text-white margin">
       <div class="mx-auto" style="padding: 0 20px;">
 
+<!-- quick links grid -->
         <div class="grid-box d-grid  column-gap-3 mx-5 justify-items-center align-items-start my-4"
           style="grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;">
           <div class="p-2 d-flex flex-column gap-2">
@@ -820,8 +864,10 @@
 
 
 
+<!-- contact info -->
     <div class="py-3" style="background:#f0f8fc;">
       <div>
+<!-- contact columns -->
         <div class="row g-5 margin">
 
           <div class="col-md-4">
@@ -888,6 +934,7 @@
 
 
 
+<!-- partner logos carousel -->
     <div id="logoCarousel" class="carousel slide carousel-dark p-3" data-bs-ride="carousel">
 
 
@@ -984,10 +1031,12 @@
 
 
 
+<!-- main end -->
   </main>
 
 
 
+<!-- footer -->
   <footer>
     <div class="margin">
       <hr>
@@ -1055,7 +1104,9 @@
         </div>
       </div>
     </div>
+<!-- footer end -->
   </footer>
+<!-- body end -->
 </body>
 
 </html>
