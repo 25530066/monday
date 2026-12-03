@@ -1,4 +1,5 @@
-
+<!DOCTYPE html>
+<html lang="zh-Hant">
     
 <?php
     //gp:3 
@@ -14,8 +15,7 @@ if ($xml === false) {
 }
     /* php end */
 ?>
-<!DOCTYPE html>
-<html lang="zh-Hant">
+
 
 <head>
   <meta charset="utf-8">
