@@ -8,6 +8,7 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 
+<!-- head -->
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,6 +19,8 @@
     integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 
   <style>
+    /* page styles */
+    /* top buttons */
     .top-bt {
   width: 5em;
   height: 2.2em;
@@ -33,10 +36,12 @@
   cursor: pointer;
 }
 
+/* footer margin */
 .margin {
   margin-inline: 50px;
 }
 
+/* header row */
 .i {
   display: flex;
   flex-wrap: nowrap;
@@ -45,6 +50,7 @@
   margin-inline: 50px;
 }
 
+/* header links */
 .i a {
   color: #021250;
   white-space: nowrap;
@@ -52,6 +58,7 @@
   text-decoration: none;
 }
 
+/* header row 2 */
 .j {
   display: flex;
   flex-wrap: nowrap;
@@ -59,6 +66,7 @@
   margin-inline: 50px;
 }
 
+/* carousel image */
 #carouselExampleInterval .carousel-item img {
   width: 100%;
   height: 520px;
@@ -66,11 +74,13 @@
   object-position: center 20%;
 }
 
+/* carousel dots */
 #logoCarousel .carousel-indicators {
   bottom: -25px;
   z-index: 10;
 }
 
+/* link row */
 .haha {
   display: flex;
   flex-wrap: wrap;
@@ -79,12 +89,14 @@
   gap: 16px 30px;
 }
 
+/* link row items */
 .haha a {
   color: #021250;
   text-decoration: none;
   white-space: nowrap;
 }
 
+/* banner */
 .banner {
   background-color: #b4e1eb;
   background-size: cover;
@@ -96,6 +108,7 @@
   padding-left: 5%;
 }
 
+/* banner title */
 .banner_word {
   color: #000000;
   font-size: 2rem;
@@ -103,6 +116,7 @@
   margin: 0;
 }
 
+/* back to top */
 .back_top {
   position: fixed;
   bottom: 50px;
@@ -116,12 +130,14 @@
   justify-items: center;
 }
 
+/* back to top icon */
 .back_top img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
+/* section title */
 .item_title {
   font-weight: bold;
   color: #2f39a9;
@@ -130,6 +146,7 @@
   margin-bottom: 1rem;
 }
 
+/* sub title */
 .item_subtitle {
   font-size: 1.25rem;
   font-weight: bold;
@@ -137,6 +154,7 @@
   margin-bottom: 1.5rem;
 }
 
+/* accordion button */
 .accordion-button.button {
   font-weight: 500;
   background-color: #ffffff;
@@ -147,12 +165,14 @@
   border-radius: 0;
 }
 
+/* accordion open */
 .accordion-button.button:not(.collapsed) {
   background-color: #ffffff;
   color: #2f39a9;
   box-shadow: none;
 }
 
+/* accordion icon */
 .accordion-button.button::before {
   content: "";
   display: inline-block;
@@ -165,6 +185,7 @@
   flex-shrink: 0;
 }
 
+/* accordion plus */
 .accordion-button.button::after {
   display: block;
   content: "+";
@@ -175,31 +196,37 @@
   color: #2f39a9;
 }
 
+/* accordion minus */
 .accordion-button.button[aria-expanded="true"]::after {
   content: "-";
 }
 
+/* accordion body */
 .accordion-body.body {
   line-height: 1.8;
   color: #000000;
   padding: 0 15px 1.5rem 58px;
 }
 
+/* accordion item */
 .accordion-item {
   border: none;
   border-bottom: 2px solid #a0b5d1;
   background-color: transparent;
 }
 
+/* accordion first item */
 .accordion-item:first-of-type {
   border-top: none;
 }
 
+/* footnote */
 .footnote {
   font-size: 0.85rem;
   color: #555555;
 }
 
+/* side menu */
 .right_menu {
   border: 1px solid #e2e9f0;
   border-radius: 8px;
@@ -207,6 +234,7 @@
   top: 200px;
 }
 
+/* side menu title */
 .right_title {
   font-size: 1.2rem;
   font-weight: bold;
@@ -216,21 +244,25 @@
   margin-bottom: 1rem;
 }
 
+/* side menu list */
 .right_menu ul {
   list-style: none;
   padding: 0;
 }
 
+/* side menu links */
 .right_menu li a {
   padding: 0.75rem 1.5rem;
   color: #2f39a9;
   text-decoration: none;
 }
 
+/* body offset */
 body {
   padding-top: 150px;
 }
 
+/* mobile 768px */
 @media (max-width: 768px) {
   .grid-box {
     grid-template-columns: 1fr 1fr;
@@ -244,6 +276,7 @@ body {
   }
 }
 
+/* tablet 992px */
 @media (max-width: 992px) {
   .banner-wrap {
     height: auto;
@@ -260,11 +293,15 @@ body {
   }
 }
 
+    /* page styles end */
   </style>
+<!-- head end -->
 </head>
 
+<!-- body -->
 <body>
   <div id="top" style="position: absolute; top: 0;"></div>
+  <!-- header -->
   <header class="position-fixed top-0 end-0 start-0 bg-white text-blue sticky-top">
     <hr style="border: 0; border-top: 3px solid #5BC0BE; margin: 0 0 5px; opacity: 1;">
     <div class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 py-2">
@@ -281,6 +318,7 @@ body {
           <input type="text" placeholder="搜尋🔍" class="top-bt border rounded px-2 w-auto">
         </div>
       </div>
+    <!-- navbar -->
     <nav class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 pb-2">
         <div class="d-flex flex-wrap gap-3">
           <a href="./who-can-join.html" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">什麽是醫健通</a>
@@ -292,26 +330,36 @@ body {
         </div>
         <a href="./login.html" class="btn btn-primary text-white"style="color:inherit; text-decoration:none;">立刻登記</a>
       </nav>
+      <!-- navbar end -->
 
 
+  <!-- header end -->
   </header>
 
+  <!-- bootstrap js -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
     crossorigin="anonymous"></script>
+  <!-- main -->
   <main class="container py-4">
     <div class="row mb-4">
       <div class="col-12">
+        <!-- banner -->
         <div class="banner">
           <h2 class="banner_word">常見問題</h2>
         </div>
+        <!-- banner end -->
       </div>
     </div>
 
+    <!-- faq layout -->
     <div class="row g-5">
+      <!-- faq column -->
       <div class="col-12 col-lg-8 mx-auto">
+        <!-- section: what is ehealth -->
         <h4 class="item_title" id="simple" style="color: #000000;">甚麼是醫健通？</h4>
 
+<!-- faq: overview -->
         <div class="item_subtitle">概覽</div>
         <div class="accordion accordion-flush" id="faq1">
 
@@ -368,7 +416,9 @@ body {
           </div>
 
         </div>
+        <!-- faq end -->
 
+<!-- faq: benefits -->
         <div class="item_subtitle">好處</div>
         <div class="accordion accordion-flush" id="faq1">
 
@@ -394,7 +444,9 @@ body {
           </div>
 
         </div>
+        <!-- faq end -->
 
+<!-- faq: shareable data -->
         <div class="item_subtitle">可互通資料</div>
         <div class="accordion accordion-flush" id="faq1">
 
@@ -520,7 +572,9 @@ body {
                 </div>
 
               </div>
+              <!-- faq end -->
 
+<!-- faq: access limits -->
               <div class="item_subtitle">取覽限制</div>
               <div class="accordion accordion-flush" id="faq1">
 
@@ -656,7 +710,9 @@ body {
                   </div>
 
                 </div>
+                <!-- faq end -->
 
+<!-- faq: security -->
                 <div class="item_subtitle">保安及私隱</div>
                 <div class="accordion accordion-flush" id="faq1">
 
@@ -831,7 +887,9 @@ body {
                   </div>
 
                 </div>
+                <!-- faq end -->
 
+<!-- faq: ordinance -->
                 <div class="item_subtitle">條例</div>
                 <div class="accordion accordion-flush" id="faq1">
 
@@ -1177,11 +1235,14 @@ body {
                   </div>
 
                 </div>
+                <!-- faq end -->
 
                 <div class="row">
                   <div class="row">
+                    <!-- section: you and family -->
                     <h4 class="item_title" id="family" style="color: #000000;">你和家人</h4>
 
+<!-- faq: overview -->
                     <div class="item_subtitle">概覽</div>
                     <div class="accordion accordion-flush" id="faq1">
 
@@ -1205,7 +1266,9 @@ body {
                       </div>
 
                     </div>
+                    <!-- faq end -->
 
+<!-- faq: registration -->
                     <div class="item_subtitle">如何登記？</div>
                     <div class="accordion accordion-flush" id="faq1">
 
@@ -1413,7 +1476,9 @@ body {
                       </div>
 
                     </div>
+                    <!-- faq end -->
 
+<!-- faq: consent -->
                     <div class="item_subtitle">互通同意</div>
                     <div class="accordion accordion-flush" id="faq1">
 
@@ -1549,7 +1614,9 @@ body {
                       </div>
 
                     </div>
+                    <!-- faq end -->
 
+<!-- faq: support -->
                     <div class="item_subtitle">支援</div>
                     <div class="accordion accordion-flush" id="faq1">
 
@@ -1754,7 +1821,9 @@ body {
                       </div>
 
                     </div>
+                    <!-- faq end -->
 
+<!-- faq: health survey -->
                     <div class="item_subtitle">2025/26年度人口健康調查</div>
                     <div class="accordion accordion-flush" id="faq1">
 
@@ -1800,10 +1869,13 @@ body {
                       </div>
 
                     </div>
+                    <!-- faq end -->
 
                     <div class="row">
+                      <!-- section: mobile app -->
                       <h4 class="item_title" id="apps" style="color: #000000;">醫健通流動應用程式</h4>
 
+<!-- faq: questions -->
                       <div class="item_subtitle"></div>
                       <div class="accordion accordion-flush" id="faq1">
 
@@ -1883,10 +1955,13 @@ body {
                             </div>
                           </div>
                         </div>
+                        <!-- faq end -->
 
                         <div class="row">
+                          <!-- section: ehealth pro -->
                           <h4 class="item_title" id="pro" style="color: #000000;">eHealth Pro</h4>
 
+<!-- faq: questions -->
                           <div class="item_subtitle"></div>
                           <div class="accordion accordion-flush" id="faq1">
 
@@ -1942,10 +2017,13 @@ body {
                             </div>
 
                           </div>
+                          <!-- faq end -->
 
                           <div class="row">
+                            <!-- section: professionals -->
                             <h4 class="item_title" id="doctor" style="color: #000000;">醫護機構和專業人員</h4>
 
+<!-- faq: registration -->
                             <div class="item_subtitle">如何登記？</div>
                             <div class="accordion accordion-flush" id="faq1">
 
@@ -2115,7 +2193,9 @@ body {
                               </div>
 
                             </div>
+                            <!-- faq end -->
 
+<!-- faq: requirements -->
                             <div class="item_subtitle">技術要求</div>
                             <div class="accordion accordion-flush" id="faq1">
 
@@ -2282,7 +2362,9 @@ body {
                               </div>
 
                             </div>
+                            <!-- faq end -->
 
+<!-- faq: code of practice -->
                             <div class="item_subtitle">資源 - 實務守則</div>
                             <div class="accordion accordion-flush" id="faq1">
 
@@ -2509,7 +2591,9 @@ body {
                               </div>
 
                             </div>
+                            <!-- faq end -->
 
+<!-- faq: patient consent -->
                             <div class="item_subtitle">為病人提供支援 - 取得病人的互通同意</div>
                             <div class="accordion accordion-flush" id="faq1">
 
@@ -2558,7 +2642,9 @@ body {
                               </div>
 
                             </div>
+                            <!-- faq end -->
 
+<!-- faq: patient records -->
                             <div class="item_subtitle">為病人提供支援 - 互通及取覽電子健康紀錄</div>
                             <div class="accordion accordion-flush" id="faq1">
 
@@ -3006,7 +3092,9 @@ body {
                               </div>
 
                             </div>
+                            <!-- faq end -->
 
+<!-- faq: view eHealth -->
                             <div class="item_subtitle">技術支援 - 取覽醫健通</div>
                             <div class="accordion accordion-flush" id="faq1">
 
@@ -3205,7 +3293,9 @@ body {
                               </div>
 
                             </div>
+                            <!-- faq end -->
 
+<!-- faq: view eHealth -->
                             <div class="item_subtitle">技術支援 - 取覽醫健通</div>
                             <div class="accordion accordion-flush" id="faq1">
 
@@ -3244,7 +3334,9 @@ body {
                               </div>
 
                             </div>
+                            <!-- faq end -->
 
+<!-- faq: card reader -->
                             <div class="item_subtitle">技術支援 - 香港身份證讀卡器</div>
                             <div class="accordion accordion-flush" id="faq1">
 
@@ -3309,7 +3401,9 @@ body {
                               </div>
 
                             </div>
+                            <!-- faq end -->
 
+<!-- faq: printing -->
                             <div class="item_subtitle">技術支援 - 關於列印</div>
                             <div class="accordion accordion-flush" id="faq1">
 
@@ -3405,7 +3499,9 @@ body {
                               </div>
 
                             </div>
+                            <!-- faq end -->
 
+<!-- faq: accounts -->
                             <div class="item_subtitle">支援 - 帳戶管理</div>
                             <div class="accordion accordion-flush" id="faq1">
 
@@ -3445,6 +3541,7 @@ body {
                               </div>
 
                             </div>
+                            <!-- faq end -->
 
                           </div>
 
@@ -3462,6 +3559,7 @@ body {
         </div>
       </div>
 
+      <!-- side menu -->
       <div class="col-12 col-lg-4">
         <div class="right_menu">
           <div class="right_title">常見問題</div>
@@ -3475,11 +3573,14 @@ body {
         </div>
         <img src="../img/faq_icon7.jpg" style="height: 300px; width: 300px; object-fit: cover;">
       </div>
+      <!-- side menu end -->
     </div>
+  <!-- main end -->
   </main>
 
 
 
+<!-- back to top -->
  <a href="#" class="d-inline-flex flex-column align-items-center gap-2
                    text-decoration-none position-fixed bottom-0 end-0 m-4">
 
@@ -3494,7 +3595,9 @@ body {
 
       <span class="small">返回頁頂</span>
     </a>
+<!-- back to top end -->
 
+<!-- footer -->
 <footer>
     <div class="margin">
       <hr>
@@ -3562,6 +3665,7 @@ body {
         </div>
       </div>
     </div>
-  </footer></body>
+  <!-- footer end -->
+  </footer><!-- body end --></body>
 
 </html>
