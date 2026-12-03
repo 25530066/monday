@@ -1,7 +1,9 @@
 <?php
-// 註冊頁面：電郵地址、密碼、密碼二次驗證、用戶名稱
-// 用戶資料全部寫入同一個 users.xml
-
+//gp:3 
+    //ID:25530066 25531634 25529853 25529580
+    //nm:Fung Kin Long, Mak Hau Ying, Tin Kam Fai, Zihan Liu
+    //dt:2026-12-1
+    //tl:Functionalities
 $message = "";
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
