@@ -1,4 +1,9 @@
 <?php
+//gp:3 
+    //ID:25530066 25531634 25529853 25529580
+    //nm:Fung Kin Long, Mak Hau Ying, Tin Kam Fai, Zihan Liu
+    //dt:2026-12-1
+    //tl:Functionalities
 require __DIR__ . '/reset-common.php';
 if (empty($_SESSION['reset_verified'])) {
     reset_clear_code();
@@ -103,30 +108,30 @@ $username = (string) ($_SESSION['reset_username'] ?? '');
 
 @media (max-width: 768px) {
   .grid-box {
-    grid-template-columns: 1fr 1fr !important;
-    margin: 0 !important;
-    gap: 10px !important;
+    grid-template-columns: 1fr 1fr ;
+    margin: 0 ;
+    gap: 10px ;
   }
   .grid-box > div {
-    width: 100% !important;
-    padding: 10px 8px !important;
-    justify-self: start !important;
+    width: 100% ;
+    padding: 10px 8px ;
+    justify-self: start ;
   }
 }
 
 @media (max-width: 992px) {
   .banner-wrap {
-    height: auto !important;
+    height: auto ;
   }
   .banner-wrap > div {
-    position: static !important;
-    width: auto !important;
-    inset: auto !important;
-    transform: none !important;
-    margin: 0 !important;
+    position: static ;
+    width: auto ;
+    inset: auto ;
+    transform: none ;
+    margin: 0 ;
   }
   .banner-wrap > img {
-    height: auto !important;
+    height: auto ;
   }
 }
 
@@ -139,11 +144,11 @@ $username = (string) ($_SESSION['reset_username'] ?? '');
       }
       header input.top-bt {
         flex: 1 1 100%;
-        width: 100% !important;
+        width: 100% ;
       }
       .details > div,
       .footermenu > div {
-        float: none !important;
+        float: none ;
         text-align: center;
       }
       .details .icons {
