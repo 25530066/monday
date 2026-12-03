@@ -5,6 +5,8 @@
     tl:Functionalities*/
 
 /* Shared styles copied from the team FAQ template. */
+
+/* top buttons */
 .top-bt {
   width: 5em;
   height: 2.2em;
@@ -20,11 +22,12 @@
   cursor: pointer;
 }
 
+/* page margin */
 .margin {
   margin-inline: 50px;
 }
 
+/* body padding */
 body {
   padding-top: 150px;
 }
-
