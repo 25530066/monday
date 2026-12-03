@@ -4,39 +4,55 @@
     //nm:Fung Kin Long, Mak Hau Ying, Tin Kam Fai, Zihan Liu
     //dt:2026-12-1
     //tl:Functionalities
+    /* session start */
 session_start();
+    /* login message */
 $message = "";
+    /* notice */
 $notice = "";
 
 
+    /* reset notice */
 if (($_GET["reset"] ?? "") === "1") {
     $notice = "密碼已重設成功，請使用新密碼登入。";
 }
 
+    /* post handler */
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
+    /* read input */
     $username = trim($_POST["username"]);
     $password = $_POST["password"];
 
+    /* load users */
     $xml = simplexml_load_file(__DIR__ . "/../data/users.xml");
 
+    /* login flag */
     $loginOK = false;
+    /* loop users */
     foreach ($xml->user as $user) {
+        /* match user */
         if ((string)$user->username == $username) {
+            /* verify password */
             if (password_verify($password, (string)$user->password)) {
                 $loginOK = true;
             }
         }
     }
 
+    /* login success */
     if ($loginOK) {
+        /* save session */
         $_SESSION["username"] = $username;
+        /* redirect home */
         header("Location: final-project-frontend.php");
         exit;
     } else {
+        /* login fail */
         $message = "用戶名稱或密碼錯誤";
     }
 }
+    /* php end */
 ?>
 <!DOCTYPE html>
 <html lang="zh-Hant">
@@ -52,6 +68,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 
   <style>
+    /* top buttons */
     .top-bt {
       width: 5em;
       height: 2.2em;
@@ -67,10 +84,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
       cursor: pointer;
     }
 
+    /* page margin */
     .margin {
       margin-inline: 50px;
     }
 
+    /* nav row */
     .i {
       display: flex;
       flex-wrap: nowrap;
@@ -80,10 +99,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
     }
 
+    /* nav links */
     .i a {
       text-decoration: none;
     }
 
+    /* footer row */
     .j {
       display: flex;
       flex-wrap: nowrap;
@@ -91,6 +112,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
       margin-inline: 50px;
     }
 
+    /* carousel images */
     #carouselExampleInterval .carousel-item img {
       width: 100%;
       height: 520px;
@@ -99,11 +121,13 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     }
 
 
+    /* carousel dots */
     #logoCarousel .carousel-indicators {
       bottom: -25px;
       z-index: 10;
     }
 
+    /* footer links */
     .haha {
       display: flex;
       flex-wrap: wrap;
@@ -112,12 +136,14 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
       gap: 16px 30px;
     }
 
+    /* footer link colour */
     .haha a {
       color: #021250;
       text-decoration: none;
       white-space: nowrap;
     }
       
+/* mobile 768px */
 @media (max-width: 768px) {
   .grid-box {
     grid-template-columns: 1fr 1fr ;
@@ -133,6 +159,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
 
 
+/* tablet 992px */
 @media (max-width: 992px) {
   .banner-wrap {
     height: auto ;
@@ -152,27 +179,34 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
 
       
-
-
+  
 
 
 
     //body { padding-top: 100px; }
+    /* page styles end */
   </style>
 </head>
 
 <body>
+  <!-- body start -->
+  <!-- bootstrap js -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
           integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
           crossorigin="anonymous"></script>
+  <!-- header -->
   <header class="sticky-top">
+    <!-- top border -->
     <hr style="border: 0; border-top: 3px solid #5BC0BE; margin: 0 0 5px; opacity: 1;">
+    <!-- logo row -->
     <div class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 py-2">
         <div class="d-flex align-items-center gap-3">
+          <!-- brand -->
           <a href="final-project-frontend.php"><img src="../img/logo.avif" alt="logo" class="d-block" style="height: 48px"></a>
           <a href="final-project-frontend.php" class="brand-link fs-4"style="color:inherit; text-decoration:none;">原子健康系統</a>
         </div>
 
+        <!-- top tools -->
         <div class="d-flex flex-wrap align-items-center gap-2">
           <a href="#" class="top-bt">文字大小</a>
           <a href="#" class="top-bt">Eng</a>
@@ -181,6 +215,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
           <input type="text" placeholder="搜尋🔍" class="top-bt border rounded px-2 w-auto">
         </div>
       </div>
+    <!-- nav menu -->
     <nav class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 pb-2">
         <div class="d-flex flex-wrap gap-3">
           <a href="who-can-join.php" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">什麽是醫健通</a>
@@ -195,37 +230,52 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
 
   </header>
+  <!-- header end -->
 
+  <!-- page wrapper -->
 <div class="margin">
 
+  <!-- main -->
 <main class="container">
+  <!-- page title -->
       <h1 class="mb-4">賬戶登入</h1>
+  <!-- intro text -->
       <p class="lead">
         如未登記可以進入<a href="register.php">此處</a>進行註冊
       </p>
 
+  <!-- notice alert -->
 <?php if ($notice !== ""): ?>
 <div class="alert alert-success" role="alert"><?php echo htmlspecialchars($notice); ?></div>
 <?php endif; ?>
 
+  <!-- error message -->
 <p><?php echo htmlspecialchars($message); ?></p>
 
+  <!-- form -->
 <form method="post" action="login.php">
+    <!-- user field -->
     <p>用戶名稱 : <input type="text" name="username" class="form-label"></p>
+    <!-- password field -->
     <p>密碼 : <input type="password" name="password" class="form-label"></p>
+    <!-- buttons -->
     <p>
         <input type="submit" value="登入" style="display:inline-block;"  class="btn btn-primary">
         <a href="forgetpassword.php" style="display:inline-block; margin-left:15px;">忘記密碼</a>
     </p>
 </form>
 </div>
+  <!-- wrapper end -->
 
+  <!-- footer -->
 <footer class="margin">
     <!--<div class="margin">-->
+    <!-- footer rule -->
       <hr>
       <div class="container-fluid">
         <div class="row">
           <div class="container details">
+            <!-- footer logos left -->
             <div style="float: left;">
               <div class="icons">
                 <a href="whats-new/events/20170331-ehrss-won-hkict-award-2017.html">
@@ -247,6 +297,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                     style="height: 60px;  width: auto; object-fit: contain;"></a>
               </div>
             </div>
+            <!-- footer logos right -->
             <div style="float: right;">
               <div class="icons">
                 <a href="http://www.w3.org/WAI/WCAG2AA-Conformance" target="_blank" rel="noopener noreferrer">
@@ -261,16 +312,17 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 <a href="https://www.brandhk.gov.hk/zh-hk" target="_blank" rel="noopener noreferrer">
                   <img
                     src="https://images.unsplash.com/photo-1611606063065-ee7946f0787a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                    alt="香港品牌 - 亞洲國際都會" title="香港品牌 - 亞洲國際都會" style="height: 60px;  width: auto; object-fit: contain;">
-                </a>
+                    alt="香港品牌 - 亞洲國際都會" title="香港品牌 - 亞洲國際都會" style="height: 60px;  width: auto; object-fit: contain;"></a>
               </div>
             </div>
           </div>
           <br>
           <hr class="my-3">
         </div>
+        <!-- footer links -->
         <div class="row p-2">
           <div class="container details footermenu">
+            <!-- copyright -->
             <div style="float:left">
               <div class="text">2020 © 醫健通 |
                 <a href="https://www.ehealth.gov.hk/tc/important-notices/index.html">重要告示</a> |
@@ -278,6 +330,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 <a href="https://www.ehealth.gov.hk/tc/sitemap/index.html">網頁指南</a>
               </div>
             </div>
+            <!-- last modify -->
             <div style="float:right">
               <div class="text" id="lastmodify_box">修訂日期: 2026年11月5日
                 <script nonce="3saQK8MBAEORJop6">lastmodify();</script>
@@ -288,6 +341,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
       </div>
     <!--</div>-->
   </footer>
+  <!-- footer end -->
 </body>
+  <!-- body end -->
 
 </html>
