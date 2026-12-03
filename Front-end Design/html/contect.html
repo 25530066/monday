@@ -19,6 +19,7 @@
         crossorigin="anonymous">
 
   <style>
+/* top buttons */
     .top-bt {
   width: 5em;
   height: 2.2em;
@@ -34,10 +35,12 @@
   cursor: pointer;
 }
 
+/* page margin */
 .margin { 
   margin-inline: 50px; 
 }
 
+/* nav row */
 .i {
   display: flex;
   flex-wrap: nowrap;
@@ -53,18 +56,21 @@
   text-decoration: none;
 }
 
+/* page heading */
 .header {
   border-left: 6px solid #0d6efd;
   padding-left: 1.5rem;
   margin-bottom: 2rem;
 }
 
+/* checklist */
 .check_list li{
   margin-bottom: 0.75rem;
   display: flex;
   align-items: flex-start;
 }
 
+/* phone link */
 .phonum_link {
   font-size: 1.1rem;
   font-weight: 700;
@@ -72,11 +78,13 @@
   text-decoration: none;
 }
 
+/* contact card */
 .contact_card {
   border-radius: 12px;
   background-color: #f3f4f4;
 }
 
+/* banner */
 .banner {
   background-image: url('../img/contact_bg1.jpg');
   background-size: cover;
@@ -95,6 +103,7 @@
   margin: 0;
 }
 
+/* card buttons */
 .btn_card {
   display: flex;
   align-items: center;
@@ -148,6 +157,7 @@
   font-weight: 600;
 }
 
+/* back to top */
 .back_top {
   position: fixed;
   bottom: 50px;
@@ -167,6 +177,7 @@
   object-fit: cover;
 }
 
+/* footer row */
 .j {
   display: flex;
   flex-wrap: nowrap;
@@ -174,6 +185,7 @@
   margin-inline: 50px;
 }
 
+/* carousel images */
 #carouselExampleInterval .carousel-item img {
   width: 100%;
   height: 520px;
@@ -186,6 +198,7 @@
   z-index: 10;
 }
 
+/* footer links */
 .haha {
   display: flex;
   flex-wrap: wrap;
@@ -200,6 +213,7 @@
   white-space: nowrap;
 }
 
+/* mobile 768px */
 @media (max-width: 768px) {
   .grid-box {
     grid-template-columns: 1fr 1fr !important;
@@ -213,6 +227,7 @@
   }
 }
 
+/* tablet 992px */
 @media (max-width: 992px) {
   .banner-wrap {
     height: auto !important;
@@ -229,15 +244,20 @@
   }
 }
 
+/* body padding */
 body {
   padding-top: 100px;
 }
 
+/* page styles end */
   </style>
 </head>
 <body>
+  <!-- top anchor -->
   <div id="top" style="position: absolute; top: 0;"></div>
+  <!-- header -->
   <header class="position-fixed top-0 end-0 start-0 bg-white text-blue sticky-top" >
+<!-- top border -->
 <hr style="border: 0; border-top: 3px solid #5BC0BE; margin: 0 0 5px; opacity: 1;">
       <div style="display: flex; justify-content: space-between; align-items: center;">
     <div style="display: flex; align-items: center; gap: 12px;">
@@ -245,6 +265,7 @@ body {
     <a href="./frontpage.html" style="text-decoration: none;font-size: 1.75rem; color: inherit;">原子健康系統</a>
   </div>
 
+<!-- top tools -->
 <div style="display: flex; align-items: center; gap: 8px;" class="margin">
     <a href="#" class="top-bt">文字大小</a>
     <a href="#" class="top-bt" style="width:3em">Eng</a>
@@ -253,6 +274,7 @@ body {
     <input type="text" placeholder="搜尋🔍" class="top-bt">
   </div>
    </div>
+<!-- nav menu -->
 <div class="i margin">
       <a href="./who-can-join.html">什麽是醫健通</a>
       <a href="">你和家人</a>
@@ -263,10 +285,13 @@ body {
       <a href="./login.html" style="padding-left:80px;"><button type="button" class="btn btn-primary text-white">立刻登記</button></a>
     </div>
 </header>
+<!-- header end -->
 <body>
+<!-- bootstrap js -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
           integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
           crossorigin="anonymous"></script>
+<!-- banner -->
 <div class="row mb-4">
   <div class="col-12">
     <div class="banner">
@@ -275,7 +300,9 @@ body {
   </div>
 </div>   
     
+<!-- main -->
 <main class="container py-4 py-md-5">
+<!-- section: centre info -->
 <div class="row g-4 mb-4">
   <div class="col-12 col-lg-8">
     <div class="card border-0 contact_card h-100">
@@ -293,6 +320,7 @@ body {
   </div>
 
 
+  <!-- quick links -->
   <div class="col-12 col-lg-4">
     <a href="FAQ.html" class="btn_card">
       <div class="btn_icon1">
@@ -309,6 +337,7 @@ body {
   </div>
 </div>
 
+<!-- section: hotline -->
 <div class="row g-4 mb-4">
   <div class="col-12 col-lg-6">
     <div class="card border-0 h-100" style="background-color: #e3f2fd; border-radius: 12px;">
@@ -341,6 +370,7 @@ body {
     </div>
   </div>
 
+  <!-- other contact -->
   <div class="col-12 col-lg-6">
     <div class="card border-0 h-100" style="border-radius: 12px; background-color: #f3f4f4;">
       <div class="card-body p-4 p-md-5">
@@ -380,6 +410,7 @@ body {
   </div>
 </div>
 
+<!-- section: complaint -->
 <div class="row">
   <div class="row-12">
     <p>感謝你訪問我們的網站。如果你有對醫健通相關的意見或投訴，請將已填妥的表格及相關文件副本（如有）提交至電子健康紀錄申請及諮詢中心。</p>
@@ -390,6 +421,7 @@ body {
   </div>
 </div>
 
+<!-- section: privacy statement -->
 <div class="col-12 col-lg-8">
   <div class="card border-0 h-100" style="border-radius: 12px; background-color: #f3f4f4;">
     <div class="card-body p-4 p-md-5">
@@ -399,6 +431,9 @@ body {
     </div>
   </div>
 </div>
+<!-- main end -->
+
+<!-- back to top -->
  <a href="#" class="d-inline-flex flex-column align-items-center gap-2
                    text-decoration-none position-fixed bottom-0 end-0 m-4">
 
@@ -413,7 +448,9 @@ body {
 
       <span class="small">返回頁頂</span>
     </a>
+<!-- back to top end -->
 
+<!-- footer -->
   <footer>
     <div class="margin">
       <hr>
@@ -482,5 +519,7 @@ body {
       </div>
     </div>
   </footer>
+<!-- footer end -->
+<!-- body end -->
 </body>
 </html>
