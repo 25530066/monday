@@ -1,3 +1,10 @@
+<!--gp:3 
+    ID:25530066 25531634 25529853 25529580
+    nm:Fung Kin Long, Mak Hau Ying, Tin Kam Fai, Zihan Liu
+    dt:2026-12-1
+    tl:front-end design-->
+
+
 /* Homepage content corrections based on the reference website.
    All new selectors are scoped to home-content. Shared header/footer rules are unchanged. */
 #home-content .hc-page-body { color: #333; font-family: Arial, "Microsoft JhengHei", sans-serif; font-size: 16px; line-height: 1.6; }
@@ -14,9 +21,9 @@
 #home-content .hc-search { padding: 20px 0 28px; background: #f0f6f7; border-bottom: 4px solid #1f4d97; }
 #home-content .hc-search h3 { font-size: 24px; margin-bottom: 16px; font-weight: 400; }
 #home-content .hc-search .home-wide-container { width: 92%; max-width: 1140px; }
-#home-content .hc-search .i { flex-wrap: wrap; gap: 14px !important; }
-#home-content .hc-search .i > input { flex: 2 1 300px !important; }
-#home-content .hc-search .i > .dropdown { flex: 1 1 180px !important; }
+#home-content .hc-search .i { flex-wrap: wrap; gap: 14px ; }
+#home-content .hc-search .i > input { flex: 2 1 300px ; }
+#home-content .hc-search .i > .dropdown { flex: 1 1 180px ; }
 #home-content .hc-search .i > button { flex: 0 0 90px; }
 #home-content .hc-search .link-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; font-size: 14px; }
 #home-content .hc-search .link-row > .btn { white-space: normal; font-size: 14px; }
@@ -130,7 +137,7 @@
 #home-content .hc-hotkeys { display:flex; align-items:center; gap:10px; margin-top:18px; color:#2767d4; }
 #home-content .hc-hotkeys button { background:white; border:1px solid #2767d4; border-radius:18px; padding:4px 14px; color:#2767d4; }
 #home-content .hc-hotkeys a { margin-left:auto; color:#2767d4; }
-#home-content [hidden] { display:none !important; }
+#home-content [hidden] { display:none ; }
 @media (min-width:1200px) {
  #home-content .hc-feature-background { object-fit:cover; width:100%; height:410px; }
 }
