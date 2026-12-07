@@ -1,0 +1,3671 @@
+<!--gp:3 
+    ID:25530066 25531634 25529853 25529580
+    nm:Fung Kin Long, Mak Hau Ying, Tin Kam Fai, Zihan Liu
+    dt:2026-12-1
+    tl:front-end design-->
+
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<!-- head -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ehell</title>
+  <link rel="shortcut icon" href="../img/title.avif" type="image/x-icon">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+  <style>
+    /* page styles */
+    /* top buttons */
+    .top-bt {
+  width: 5em;
+  height: 2.2em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: black;
+  text-decoration: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* footer margin */
+.margin {
+  margin-inline: 50px;
+}
+
+/* header row */
+.i {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  margin-inline: 50px;
+}
+
+/* header links */
+.i a {
+  color: #021250;
+  white-space: nowrap;
+  padding: 0;
+  text-decoration: none;
+}
+
+/* header row 2 */
+.j {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  margin-inline: 50px;
+}
+
+/* carousel image */
+#carouselExampleInterval .carousel-item img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+/* carousel dots */
+#logoCarousel .carousel-indicators {
+  bottom: -25px;
+  z-index: 10;
+}
+
+/* link row */
+.haha {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 30px;
+}
+
+/* link row items */
+.haha a {
+  color: #021250;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* banner */
+.banner {
+  background-color: #b4e1eb;
+  background-size: cover;
+  background-position: center;
+  height: 125px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 5%;
+}
+
+/* banner title */
+.banner_word {
+  color: #000000;
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* back to top */
+.back_top {
+  position: fixed;
+  bottom: 50px;
+  right: 40px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-items: center;
+}
+
+/* back to top icon */
+.back_top img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* section title */
+.item_title {
+  font-weight: bold;
+  color: #2f39a9;
+  padding-left: 15px;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* sub title */
+.item_subtitle {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #2f39a9;
+  margin-bottom: 1.5rem;
+}
+
+/* accordion button */
+.accordion-button.button {
+  font-weight: 500;
+  background-color: #ffffff;
+  color: #2f39a9;
+  font-size: 1.15rem;
+  padding: 1.2rem 15px;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+/* accordion open */
+.accordion-button.button:not(.collapsed) {
+  background-color: #ffffff;
+  color: #2f39a9;
+  box-shadow: none;
+}
+
+/* accordion icon */
+.accordion-button.button::before {
+  content: "";
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  background-image: url(../img/faq_icon1.jpg);
+  background-size: contain;
+  background-position: center;
+  margin-right: 15px;
+  flex-shrink: 0;
+}
+
+/* accordion plus */
+.accordion-button.button::after {
+  display: block;
+  content: "+";
+  background-image: none;
+  margin-left: auto;
+  font-size: 1.8rem;
+  font-weight: 300;
+  color: #2f39a9;
+}
+
+/* accordion minus */
+.accordion-button.button[aria-expanded="true"]::after {
+  content: "-";
+}
+
+/* accordion body */
+.accordion-body.body {
+  line-height: 1.8;
+  color: #000000;
+  padding: 0 15px 1.5rem 58px;
+}
+
+/* accordion item */
+.accordion-item {
+  border: none;
+  border-bottom: 2px solid #a0b5d1;
+  background-color: transparent;
+}
+
+/* accordion first item */
+.accordion-item:first-of-type {
+  border-top: none;
+}
+
+/* footnote */
+.footnote {
+  font-size: 0.85rem;
+  color: #555555;
+}
+
+/* side menu */
+.right_menu {
+  border: 1px solid #e2e9f0;
+  border-radius: 8px;
+  padding: 1.5rem 0;
+  top: 200px;
+}
+
+/* side menu title */
+.right_title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: center;
+  border-bottom: 1px solid #e2e9f0;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* side menu list */
+.right_menu ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* side menu links */
+.right_menu li a {
+  padding: 0.75rem 1.5rem;
+  color: #2f39a9;
+  text-decoration: none;
+}
+
+/* body offset */
+body {
+  padding-top: 150px;
+}
+
+/* mobile 768px */
+@media (max-width: 768px) {
+  .grid-box {
+    grid-template-columns: 1fr 1fr;
+    margin: 0;
+    gap: 10px;
+  }
+  .grid-box > div {
+    width: 100%;
+    padding: 10px 8px;
+    justify-self: start;
+  }
+}
+
+/* tablet 992px */
+@media (max-width: 992px) {
+  .banner-wrap {
+    height: auto;
+  }
+  .banner-wrap > div {
+    position: static;
+    width: auto;
+    inset: auto;
+    transform: none;
+    margin: 0;
+  }
+  .banner-wrap > img {
+    height: auto;
+  }
+}
+
+    /* page styles end */
+  </style>
+<!-- head end -->
+</head>
+
+<!-- body -->
+<body>
+  <div id="top" style="position: absolute; top: 0;"></div>
+  <!-- header -->
+  <header class="position-fixed top-0 end-0 start-0 bg-white text-blue sticky-top">
+    <hr style="border: 0; border-top: 3px solid #5BC0BE; margin: 0 0 5px; opacity: 1;">
+    <div class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 py-2">
+        <div class="d-flex align-items-center gap-3">
+          <a href="./frontpage.html"><img src="../img/logo.avif" alt="logo" style="height: 48px; display: block;"></a>
+          <a href="./frontpage.html" class="brand-link fs-4"style="color:inherit; text-decoration:none;">原子健康系統</a>
+        </div>
+
+        <div class="d-flex flex-wrap align-items-center gap-2">
+          <a href="#" class="top-bt">文字大小</a>
+          <a href="#" class="top-bt">Eng</a>
+          <span>|</span>
+          <a href="#" class="top-bt">简体</a>
+          <input type="text" placeholder="搜尋🔍" class="top-bt border rounded px-2 w-auto">
+        </div>
+      </div>
+    <!-- navbar -->
+    <nav class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2 pb-2">
+        <div class="d-flex flex-wrap gap-3">
+          <a href="./who-can-join.html" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">什麽是醫健通</a>
+          <a href="#" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">你和家人</a>
+          <a href="#" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">醫護機構和專業人員</a>
+          <a href="#" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">醫健通流動應用程式</a>
+          <a href="#" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">最新消息</a>
+          <a href="./contect.html" class="white-space: nowrap;"style="color:inherit; text-decoration:none;">聯絡我們</a>
+        </div>
+        <a href="./login.html" class="btn btn-primary text-white"style="color:inherit; text-decoration:none;">立刻登記</a>
+      </nav>
+      <!-- navbar end -->
+
+
+  <!-- header end -->
+  </header>
+
+  <!-- bootstrap js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"></script>
+  <!-- main -->
+  <main class="container py-4">
+    <div class="row mb-4">
+      <div class="col-12">
+        <!-- banner -->
+        <div class="banner">
+          <h2 class="banner_word">常見問題</h2>
+        </div>
+        <!-- banner end -->
+      </div>
+    </div>
+
+    <!-- faq layout -->
+    <div class="row g-5">
+      <!-- faq column -->
+      <div class="col-12 col-lg-8 mx-auto">
+        <!-- section: what is ehealth -->
+        <h4 class="item_title" id="simple" style="color: #000000;">甚麼是醫健通？</h4>
+
+<!-- faq: overview -->
+        <div class="item_subtitle">概覽</div>
+        <div class="accordion accordion-flush" id="faq1">
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#q1">
+                01. 甚麼是醫健通？
+              </button>
+            </h2>
+            <div id="q1" class="accordion-collapse collapse" data-bs-parent="#faq">
+              <div class="accordion-body body">
+                政府在2016年推出醫健通，作為一個全港性、以病人為本的電子平台，讓公私營醫護提供者在獲得病人授權後，可以取覽和互通病人的電子健康紀錄。政府在2024年逐步推行「醫健通+」5年計劃，將醫健通由一個健康紀錄互通系統轉型為集醫療數據互通、服務提供及流程管理於一身的綜合醫療資訊基建。
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#q2">
+                02. 醫健通的核心理念和原則為何？
+              </button>
+            </h2>
+            <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faq">
+              <div class="accordion-body body">
+                醫健通系統的設計和運作的核心理念和原則如下：
+                <ul>
+                  <li>病人為本的醫療護理：醫健通旨在為每位參與的病人建立一個終身和全面的個人電子健康戶口，存放所有重要健康紀錄，隨時隨地讓有需要的病人及醫護機構取覽，以促進以病人為本的醫療服務。</li>
+                  <li>自願參與：病人可自由選擇在知情的情況下，表明同意通過醫健通，與他所選擇的私營醫護提供者分享自己的電子健康紀錄
+                    。病人亦可以隨時撤銷互通同意。同樣地，醫護提供者只有參加並遵從電子健康紀錄互通要求，才可以存入和取覽有關數據。</li>
+                  <li>預設互通範圍：只有預設電子健康紀錄範圍內的資料可以在醫健通平台互通；個別醫護提供者亦只可在病人授權下取覽他們的電子健康紀錄，為病人提供醫護服務。</li>
+                  <li>「病人正接受其護理」及「有需要知道」：醫護提供者只可在病人同意及知悉下，取覽他們在為病人提供醫護服務時，有需要閱覽的健康資料。</li>
+                  <li>
+                    資料私隱及系統保安：資料私隱和系統保安至為重要。為此，我們制定多項保障措施，例如按不同醫護專業人員的臨床需要或職能，預先設定不同級別的取用權限；以及向病人發出取覽通知。政府亦會進行恆常的私隱影響評估和安全風險評估及審核。
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#q3">
+                03. 開發醫健通至今已投資的金額為多少？
+              </button>
+            </h2>
+            <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faq">
+              <div class="accordion-body body">
+                立法會財務委員會於2009年7月，批准以7.02億港元非經常撥款，落實推行第一階段電子健康紀錄計劃。隨著醫健通在2016年3月推出，政府已於2017年3月獲立法會財務委員會批准，以4.22億港元非經常撥款，展開第二階段計劃。在醫健通的優良基礎上，政府在2023年施政報告公布推出「醫健通+」5年計劃。立法會於2024年7月批出為數13.96億港元的新承擔額，用以推行該計劃，將醫健通由一個健康紀錄互通系統轉型為集醫療數據互通、服務提供及流程管理於一身的綜合醫療資訊基建。
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <!-- faq end -->
+
+<!-- faq: benefits -->
+        <div class="item_subtitle">好處</div>
+        <div class="accordion accordion-flush" id="faq1">
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#q4">
+                01. 醫健通的好處？
+              </button>
+            </h2>
+            <div id="q4" class="accordion-collapse collapse" data-bs-parent="#faq">
+              <div class="accordion-body body">
+                「醫健通+」旨在加強醫健通系統的健康資料收集和應用，從而改善本港市民電子健康紀錄的透明度和有效使用，支援各種醫護服務「數碼轉型」，提升整體醫療系統效率。「醫健通+」預計可為主要使用者帶來眾多直接效益－
+                <ul>
+                  <li>醫護提供者／醫護專業人員可以透過「醫健通+」輔助工具獲取更多及更全面的病人健康資訊，改善其臨床工作效率和決定，並促進跨界別及跨專業的醫護合作，開拓更多元化的醫社合作及醫患共治服務模式。</li>
+                  <li>
+                    醫健通流動應用程式所提供的健康管理工具有助市民了解自己的健康狀況，便利他們與醫護提供者更緊密地合作，加強自我及家人的健康管理。市民亦可享有更優質的醫護服務、更佳效果及更低成本，包括及早發現和治療健康問題、減少醫療錯誤(如藥物及處方錯誤)和重複檢測等。
+                  </li>
+                  <li>政府可透過更妥善的資源規劃與分配，例如更準確評估健康計劃的公共開支，以及收集重要及精準的健康監測數據以強化人口健康監察，制訂更具效率和成效的醫療政策。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <!-- faq end -->
+
+<!-- faq: shareable data -->
+        <div class="item_subtitle">可互通資料</div>
+        <div class="accordion accordion-flush" id="faq1">
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#q5">
+                01. 電子健康紀錄載有甚麼資料？
+              </button>
+            </h2>
+            <div id="q5" class="accordion-collapse collapse" data-bs-parent="#faq">
+              <div class="accordion-body body">
+                只有屬於可互通範圍內的資料才可經醫健通作互通。當局會不時檢討和更新可互通資料的範圍。即使可互通範圍有所更改，已給予的參與同意和互通同意仍會繼續生效。現時可互通資料的範圍包括以下各項：
+                <ul>
+                  <li>個人資料（包括姓名、出生日期和身份證明文件號碼）</li>
+                  <li>敏感及藥物不良反應</li>
+                  <li>診斷、手術及其他醫療程序、藥物</li>
+                  <li>住院、到診及預約資料（即預約／診症摘要）</li>
+                  <li>臨床摘要（即出院紀錄）</li>
+                  <li>出生及防疫接種紀錄</li>
+                  <li>化驗及放射報告</li>
+                  <li>其他檢查報告</li>
+                  <li>醫療轉介資料</li>
+                  <li>觀察（如血壓及血糖紀錄）及生活方式（如吸煙及飲酒習慣）紀錄</li>
+                  <li>醫療證明書</li>
+                </ul>
+                最新互通資料範圍及詳情會在醫健通網站公布。而由於技術上的限制及視乎電子資料是否備妥，於系統初推出之時，個別醫護機構或只能夠互通部分而非所有類別的可互通資料。
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#q6">
+                02. 「可互通資料」 是如何界定的？
+              </button>
+            </h2>
+            <div id="q6" class="accordion-collapse collapse" data-bs-parent="#faq">
+              <div class="accordion-body body">
+                <ul>
+                  <li>可互通範圍是根據臨床需要，以及個別醫護機構的醫療電腦系統所載資料是否準備妥當而界定的。</li>
+                  <li>就屬於可互通範圍內的資料而言，這類資料的互通必須是向病人提供醫護服務所必需的。</li>
+                  <li>可互通資料由數碼健康督導委員會所設的專案小組界定。專案小組成員包括不同持份者和專業的代表，他們會不時檢討可互通資料的範圍。</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#q7">
+                  03. 醫健通所載的資料準確嗎？
+                </button>
+              </h2>
+              <div id="q7" class="accordion-collapse collapse" data-bs-parent="#faq">
+                <div class="accordion-body body">
+                  資料的臨床準確性取決於醫護機構和醫護專業人員，於提供醫護服務予病人時蒐集和記錄的有關資料。醫護機構和醫護專業人員有責任為病人保存準確和最新的紀錄。
+                  <br><br>
+                  雖然醫健通流動應用程式的用戶可以透過流動應用程式輸入和存放健康數據（例如疫苗紀錄、血壓及血糖紀錄、體重指數和腰圍紀錄）到醫健通，但有關用戶提供的健康數據紀錄，並不會取代個別醫護機構備存的相關個人健康數據紀錄。
+                  <br><br>
+                  醫護機構應當負責核實其存放到醫健通的所有健康資料的準確性。而電子健康紀錄專員已制訂一系列措施，包括《使用電子健康紀錄作醫護服務用途的實務守則》、可互通資料的認可標準，及系統保安政策和控制程序，以確保在醫健通內互通的資料的質素。
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#q8">
+                  04. 放射圖像將何時可互通至醫健通？
+                </button>
+              </h2>
+              <div id="q8" class="accordion-collapse collapse" data-bs-parent="#faq">
+                <div class="accordion-body body">
+                  醫院管理局已於2021年上半年在醫健通互通放射圖像。
+                  <br><br>
+                  部份私營醫護機構（私家醫院或放射檢查中心）亦已於2021年底互通放射圖像。醫護機構必須開發接口並與醫健通進行完整測試以互通放射圖像。
+                  <br><br>
+                  衞生署已開發互通放射圖像所需的基礎設施，並於2024年年中開始分階段向醫健通互通放射圖像。
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#q9">
+                  05. 內窺鏡檢查紀錄可互通至醫健通嗎？
+                </button>
+              </h2>
+              <div id="q9" class="accordion-collapse collapse" data-bs-parent="#faq">
+                <div class="accordion-body body">
+                  <ul>
+                    <li>醫健通之可互通範圍是根據臨床需要，以及個別醫護機構的醫療電腦系統所載資料是否準備妥當而界定的。</li>
+                    <li>這些可互通範圍內的資料是向病人提供醫護服務時必需的。</li>
+                    <li>可互通資料範圍是由數碼健康督導委員會所設的專案小組界定。專案小組成員包括不同持份者和專業的代表，他們會不時檢討可互通資料的範圍。</li>
+                    <li>目前，內窺鏡檢查紀錄可在檢驗報告的範圍內互通。</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#q10">
+                    06. 有哪些中醫藥資料正於醫健通內互通？
+                  </button>
+                </h2>
+                <div id="q10" class="accordion-collapse collapse" data-bs-parent="#faq">
+                  <div class="accordion-body body">
+                    現階段，以下中醫藥資料已可透過醫健通於中醫之間互通：
+                    <ul>
+                      <li>中醫診斷</li>
+                      <li>中醫療法</li>
+                      <li>中藥處方</li>
+                      <li>中藥配發</li>
+                      <li>預約及到診紀錄</li>
+                      <li>敏感</li>
+                      <li>中藥不良反應</li>
+                    </ul>
+                  </div>
+                </div>
+
+              </div>
+              <!-- faq end -->
+
+<!-- faq: access limits -->
+              <div class="item_subtitle">取覽限制</div>
+              <div class="accordion accordion-flush" id="faq1">
+
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                      data-bs-target="#q11">
+                      01. 是否設有取覽權限？誰可查閱病人的資料？病人的哪些資料可供查閱？
+                    </button>
+                  </h2>
+                  <div id="q11" class="accordion-collapse collapse" data-bs-parent="#faq">
+                    <div class="accordion-body body">
+                      醫護機構只可取覽正接受其護理的病人的健康紀錄，並須事先取得有關病人的同意。醫健通會按不同醫護人員的臨床需要和職能來設定取覽權限。一般而言，只有醫護專業人員可以取覽有關病人於醫健通內的健康資料。行政人員只能有限度查閱病人作登記用的個人資料，而不得查閱病人的健康紀錄。
+                    </div>
+                  </div>
+                </div>
+
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                      data-bs-target="#q12">
+                      02. 可如何授權予診所／醫院／醫療機構轄下的醫護專業人員，讓他們可以取覽醫健通內的資料？
+                    </button>
+                  </h2>
+                  <div id="q12" class="accordion-collapse collapse" data-bs-parent="#faq">
+                    <div class="accordion-body body">
+                      <ul>
+                        <li>所有需要取覽病人健康資料的醫護專業人員，都必須透過所屬的醫護機構於醫健通內開立一個使用者帳戶，並維持其於相關管理局及委員會認可的、有效的專業註冊資格。</li>
+                        <li>有關的取覽權限由各醫護機構發放予獲授權的使用者。</li>
+                        <li>任何醫護專業人員都須依照「有需要知道」的原則，按其職能來取覽醫健通內的資料。</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q13">
+                        03. 甚麼是按職能設定取覽限制？
+                      </button>
+                    </h2>
+                    <div id="q13" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        保障病人私隱和資料安全一向是醫健通運作的首要關注點。
+                        <br><br>
+                        按職能設定取覽限制是一個私隱保護機制，根據不同醫護專業人員在機構內的臨床需要及職能而制定其可取覽的電子健康紀錄類別。獲授權的醫護專業人員會被預設不同的取覽權限。
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q14">
+                        04. 屬於「一般取覽限制」和「特殊取覽限制」的電子健康紀錄有何分別？不同類別的醫護專業人員有甚麼取覽權限？
+                      </button>
+                    </h2>
+                    <div id="q14" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        屬「一般取覽限制」的電子健康紀錄，是指有關類別的醫護專業人員在查閱時，並沒有加以額外限制的資料範疇，而屬「特殊取覽限制」的則會受某些取覽限制（例如病人的額外同意）。不同的取覽限制是按着不同類別醫護專業人員在機構內的臨床需要和職能劃分和界定。
+                        <br><br>
+                        請瀏覽醫健通網頁以了解更多有關不同類別醫護專業人員的取覽權限。
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q15">
+                        05. 為甚麼醫護專業人員會取覽我受特殊限制的電子健康紀錄？如他們取覽這些紀錄，我會被通知嗎？
+                      </button>
+                    </h2>
+                    <div id="q15" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        正在為你提供醫護服務的醫護專業人員在「有需要知道」的情況下，或會要求查閱你受特殊取覽限制的電子健康紀錄，從而掌握更多所需資料以為你提供適切的醫護服務。他們需要向你提供和解釋取覽的原因，及取得你的額外同意<sup>1</sup>，方可取覽有關紀錄。你可以使用香港智能身份證或由系統發出的一次性有效密碼授權該次取覽<sup>1</sup>。你亦會透過所選的通訊方式收到額外的取覽通知<sup>1</sup>。所有取覽活動會被記錄，以作審核和檢查。
+                        <br>
+                        <div class="footnote">
+                          <sup>1</sup> 只適用於社區執業的醫護專業人員的取覽
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q16">
+                        06. 我的子女未滿16歲。若醫護專業人員需要取覽他／她受特殊限制的電子健康紀錄，我應該怎麼辦？
+                      </button>
+                    </h2>
+                    <div id="q16" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        如你是子女的代決人，醫護專業人員需要向你提供和解釋取覽的原因，及取得你的額外同意<sup>1</sup>，方可取覽有關紀錄。你可以提供由系統發出的一次性有效密碼授權該次取覽<sup>1</sup>。系統亦會透過所選的通訊方式發出額外的取覽通知<sup>1</sup>。
+                        <br>
+                        請參閱題「我應如何為我未滿16歲的子女或沒有能力給予同意的親人作出登記？」以了解更多關於代決人的資料。
+                        <div class="footnote">
+                          <sup>1</sup> 只適用於社區執業的醫護專業人員的取覽
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q17">
+                        07. 中醫可以在醫健通內取覽病人的哪些資料？
+                      </button>
+                    </h2>
+                    <div id="q17" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        現階段，中醫可在醫健通內取覽以下資料：
+                        <ul>
+                          <li>個人資料</li>
+                          <li>敏感及藥物不良反應 *</li>
+                          <li>診斷 *</li>
+                          <li>療法、手術及其他醫療程序 *</li>
+                          <li>藥物 *</li>
+                          <li>預約及到診紀錄</li>
+                          <li>臨床摘要</li>
+                          <li>出生紀錄</li>
+                          <li>防疫接種紀錄</li>
+                          <li>化驗報告</li>
+                          <li>放射報告</li>
+                          <li>其他檢查報告</li>
+                          <li>醫療轉介資料</li>
+                          <li>觀察（如血壓及血糖紀錄）及生活方式（如吸煙及飲酒習慣）紀錄</li>
+                        </ul>
+                        * 包括中西醫紀錄
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+                <!-- faq end -->
+
+<!-- faq: security -->
+                <div class="item_subtitle">保安及私隱</div>
+                <div class="accordion accordion-flush" id="faq1">
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q18">
+                        01. 如何保障醫健通內資料私隱及確保系統保安？
+                      </button>
+                    </h2>
+                    <div id="q18" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        鑑於健康資料的性質敏感，我們高度重視醫健通資料的私隱及系統的保安。我們從法律，技術及運作／工作流程等多方面著手:
+                        <br><br>
+                        法律方面
+                        <br>
+                        1. 除了現行《個人資料（私隱）條例》（第486章） （《私隱條例》），
+                        我們制訂了《電子健康系統條例》（第625章），當中訂明了電子健康紀錄可用作的用途、向個別醫護機構給予或撤回「互通同意」的機制、取覽健康紀錄須遵守的「有需要知道」原則，及訂明針對使用電子健康紀錄作直接促銷用途等行為的罰則等。
+                        <br><br>
+                        技術方面
+                        <br>
+                        1. 我們制訂了保安政策和控制的程序，採用適當技術及措施 （例如病人身份認證、醫護人員專業註冊核證、防火牆、防毒軟件、數據加密、取覽控制、取覽紀錄及審核和取覽通知），以確保系統的保安。
+                        <br><br>
+                        運作／工作流程方面
+                        <br>
+                        1. 於電子健康紀錄的使用方面，我們制定了實務守則、登記條件、參與者須知、程序及指引，建議使用者應採取的保障措施及最佳做法。
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q19">
+                        02. 甚麼是「病人正接受其護理」 原則？
+                      </button>
+                    </h2>
+                    <div id="q19" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        <ul>
+                          <li>任何醫健通使用者只可取覽正接受其護理的病人的資料。</li>
+                          <li>「護理」包括醫護專業人員為評估、記錄、維持或改善該病人健康、診斷，及治療病人而進行的活動。</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q20">
+                        03. 甚麼是「有需要知道」 原則？
+                      </button>
+                    </h2>
+                    <div id="q20" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        <ul>
+                          <li>在照顧病人時，任何獲授權人士只可取覽於其時有需要知道的病人資料。</li>
+                          <li>應按不同使用者在照顧病人方面的職能來衡量他們是否符合「有需要知道」的原則。</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q21">
+                        04. 甚麼是知情的同意？
+                      </button>
+                    </h2>
+                    <div id="q21" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        透過採取下列各項合理的程序，就關於醫健通而所作的決定，取得病人或其代決人的知情同意：
+                        <ul>
+                          <li>向有關人士提供足夠、相關和清晰易明的資料（例如參與者通知書、小冊子和海報）；</li>
+                          <li>如病人無能力給予同意，則須取得其代決人的同意；以及</li>
+                          <li>與病人或其代決人確認他們是自願給予同意的。</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q22">
+                        05. 誰可查閱我的電子健康紀錄？他們可取覽哪些資料？
+                      </button>
+                    </h2>
+                    <div id="q22" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        <ul>
+                          <li>
+                            只有那些已取得閣下互通同意的醫護機構，其轄下員工為閣下提供醫護服務時，在「有需要知道」的情況下，方可取覽閣下的健康資料。所有取覽都會被記錄，而每當有人取覽閣下的電子健康紀錄時，醫健通都會以閣下選擇的通訊方式通知閣下。
+                          </li>
+                          <li>只有正在為閣下提供醫護服務的醫護專業人員，在「有需要知道」的情況下，方可取覽閣下的健康紀錄。</li>
+                          <li>行政人員不得查閱病人的健康紀錄，只能有限度查閱病人作登記用的個人資料。</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q23">
+                        06. 當局採取了甚麼措施來確保系統的安全性？
+                      </button>
+                    </h2>
+                    <div id="q23" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        <ul>
+                          <li>設有技術措施，為醫健通提供所需保護（例如防毒軟件、入侵偵測／防禦、防火牆、數據加密、使用者認證和數碼證書等）。</li>
+                          <li>醫健通會記錄所有登入活動，以偵測和追查不當的查閱資料活動。</li>
+                          <li>制訂保安政策和控制程序，並採用適當技術，確保資料安全，盡量減少個人健康資料外泄的風險。</li>
+                          <li>為醫健通安排進行保安風險評估及審計，確保醫健通得到妥善保護，可抵禦其時之安全威脅。</li>
+                          <li>醫護機構的電子醫療／電子病歷紀錄系統必須先登記，並符合有關連接醫健通的保安規定。</li>
+                          <li>當局提供實務守則、程序、指引及簡報予醫護機構及他們轄下的員工，以確保其系統安全意識，並協助他們適當地取覽和使用病人的資料。</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q24">
+                        07. 如果病人過身，他／她的電子健康紀錄會被如何處置？
+                      </button>
+                    </h2>
+                    <div id="q24" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        <ul>
+                          <li>於病人過身後，任何醫護機構都不能取覽該病人的電子健康紀錄。</li>
+                          <li>根據醫健通資料保留政策，有關的電子健康紀錄將被保留及得到保護。</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q25">
+                        08. 我參與醫健通後，政府能否閱覽我於個別系統內的所有臨床紀錄？
+                      </button>
+                    </h2>
+                    <div id="q25" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        不能。連接醫健通並不代表把閣下的系統權限開放給政府或其他醫健通的使用者，讓他們查閱閣下的系統內的所有電子醫療紀錄。
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q26">
+                        09. 醫健通會在甚麼時侯會向病人發出查閱通知短訊？
+                      </button>
+                    </h2>
+                    <div id="q26" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        除非病人明示不需要，否則每當有人查閱他們的電子健康紀錄時，醫健通都會透過短訊或電郵通知他們。這可令病人提高警覺，留意是否有人在未獲授權下取覽其電子健康紀錄。
+                        <ul>
+                          <li>如查閱電子健康紀錄的是衞生署／醫院管理局／香港中醫醫院／私家醫院，系統會在指定時間（例如晚上七時），通知病人該醫護機構在過去24小時內，查閱其電子健康紀錄。</li>
+                          <li>如查閱電子健康紀錄的是其他醫護機構，系統會在有關紀錄被取覽後通知病人。</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+                <!-- faq end -->
+
+<!-- faq: ordinance -->
+                <div class="item_subtitle">條例</div>
+                <div class="accordion accordion-flush" id="faq1">
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q27">
+                        01. 《電子健康系統條例》（第625章）的目的是甚麼？
+                      </button>
+                    </h2>
+                    <div id="q27" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        <ul>
+                          <li>為醫健通的設立訂定條文</li>
+                          <li>就醫健通所載資料和資訊的互通及使用提供法律依據</li>
+                          <li>訂明保護醫健通、資料和資訊方面的法律要求</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q28">
+                        02. 是否有其他國家／地方像香港般就電子健康紀錄實施類似的法例？
+                      </button>
+                    </h2>
+                    <div id="q28" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        <ul>
+                          <li>世界各地的電子健康紀錄一般都受到各地有關私隱的法律所保障</li>
+                          <li>有些國家把有關修訂納入了與保健醫療相關的法律（英國的《2012年健康和社會保健法案》）</li>
+                          <li>有些國家實施了特定的健康資料法案（加拿大艾伯塔省的《2001年健康資訊法令》），並把相關修訂納入有關私隱的法律（加拿大卑詩省的《個人資訊法令》）</li>
+                          <li>有些國家為其電子健康紀錄系統制定了專門的法例（如澳洲的個人管理電子健康紀錄系統），即《2012年個人管理電子健康紀錄條例》</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q29">
+                        03. 醫健通的資料的運作和使用是否受《個人資料（私隱）條例》（第486章） （《私隱條例》）規管？《私隱條例》與《電子健康系統條例》兩者的規定又有甚麼差異？
+                      </button>
+                    </h2>
+                    <div id="q29" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        <ul>
+                          <li>《私隱條例》適用於醫健通所載的個人資料。</li>
+                          <li>根據《電子健康系統條例》的定義，「幼年人」是指未滿16歲的人，而在《私隱條例》中，「未成年人」是指未滿18歲的人。</li>
+                          <li>有些國家實施了特定的健康資料法案（加拿大艾伯塔省的《2001年健康資訊法令》），並把相關修訂納入有關私隱的法律（加拿大卑詩省的《個人資訊法令》）</li>
+                          <li>
+                            根據《私隱條例》處理改正資料要求的規定，《電子健康系統條例》進一步訂明，如向醫健通提供被要求改正的資料的醫護機構未能遵守《私隱條例》回應資料改正要求，則電子健康紀錄專員須履行其職責，於醫健通中為有關資料作附註。
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q30">
+                        04. 根據《電子健康系統條例》，市民在甚麼情況下會遭當局循法律程序追究責任？
+                      </button>
+                    </h2>
+                    <div id="q30" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        任何人如干犯以下任何一項罪行，可能會遭當局循法律程序追究責任：
+                        <ul>
+                          <li>明知而在未獲授權下，取覽、損毀或更改電子健康紀錄所載的資料或資訊</li>
+                          <li>明知而損害醫健通的運作</li>
+                          <li>更改、捏改或銷毀電子健康紀錄所載的資料或資訊，以規避某查閱資料要求或改正資料要求</li>
+                          <li>明知而作出不真實陳述，以令自己能夠給予參與同意或互通同意</li>
+                          <li>明知而違反研究或統計的條件</li>
+                          <li>把另一人的電子健康紀錄所載的資料或資訊，或該資料或資訊的複本，用於直接促銷</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q31">
+                        05. 干犯《電子健康系統條例》所訂罪行的罰則為何？
+                      </button>
+                    </h2>
+                    <div id="q31" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        <ul>
+                          <li>明知而在未獲授權下，取覽、損毀或更改電子健康紀錄所載的資料或資訊</li>
+                          <ul>
+                            <li>在未獲授權下，取覽電子健康紀錄所載的資料；罰款港幣10萬元</li>
+                            <li>損毀或更改電子健康紀錄所載的資料；監禁兩年</li>
+                            <li>有犯罪或不誠實意圖，在未獲授權下，取覽、更改電子健康紀錄所載的資料，或損害有關資料的取覽、可靠性、保安或處理；監禁五年</li>
+                          </ul>
+                          <li>明知而損害醫健通的運作；監禁10年</li>
+                          <li>更改、捏改或銷毀電子健康紀錄所載的資料或資訊，以規避某查閱資料要求或改正資料要求；罰款港幣10萬元</li>
+                          <li>明知而作出不真實陳述，以令自己能夠給予參與同意或互通同意；罰款港幣10萬元</li>
+                          <li>明知而違反研究或統計的條件；罰款港幣10萬元</li>
+                          <li>把另一人的電子健康紀錄所載的資料或資訊，或該資料或資訊的複本，用於直接促銷</li>
+                          <ul>
+                            <li>直接促銷—使用；罰款港幣50萬元及監禁三年</li>
+                            <li>直接促銷—提供；並非為得益者，罰款港幣50萬元及監禁三年，為得益者，罰款港幣100萬元及監禁五年</li>
+                          </ul>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q32">
+                        06. 簡化同意機制有什麼好處?
+                      </button>
+                    </h2>
+                    <div id="q32" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        <ul>
+                          <li>簡化同意機制能便利私營醫護機構存放健康資料到巿民的個人醫健通戶，為他們建立更完整的電子健康紀錄。</li>
+                          <li>市民繼續保留個人資料的自主控制權，自行決定是否容許個別私營醫護機構取覽其醫健通紀錄。</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q33">
+                        07. 市民在《修訂條例》生效前所給予的「參與同意」和「互通同意」會否受到影響？
+                      </button>
+                    </h2>
+                    <div id="q33" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        <ul>
+                          <li>市民在《修訂條例》生效前所給予的「參與同意」和「互通同意」仍然有效。</li>
+                          <li>市民可在《修訂條例》生效後給予新的「參與同意」，啟用簡化同意機制。</li>
+                          <li>市民可透過醫健通流動應用程式、為其提供醫護服務的醫護機構，及電子健康紀錄登記站等渠道，啟用簡化同意機制。</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q34">
+                        08. 已參加醫健通市民如何給予修訂條例下的「參與同意」及「互通同意」?
+                      </button>
+                    </h2>
+                    <div id="q34" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        已參加醫健通市民市民可透過醫健通流動應用程式、郵寄、傳真、親身前往電子健康紀錄申請及諮詢中心及有關醫護機構給予修訂條例下的「參與同意」及「互通同意」。
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q35">
+                        09. 如果市民不同意簡化同意機制，會不會影響他們接受醫療服務？
+                      </button>
+                    </h2>
+                    <div id="q35" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        <ul>
+                          <li>如市民不同意簡化同意機制，並不會妨礙其接受醫療服務。</li>
+                          <li>簡化同意機制不僅便利市民管理個人電子健康紀錄，還能促使醫護機構掌握更完整及即時的醫療資訊，提升診症的準確性和安全性，最終為市民帶來更優質及個人化的醫療服務體驗。</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q36">
+                        10. 醫護機構如何配合簡化同意機制？
+                      </button>
+                    </h2>
+                    <div id="q36" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        <ul>
+                          <li>我們已做好技術準備，在醫健通系統及/或相關電子醫療紀錄系統新設功能，便利醫護機構識別巿民已否同意個別私營醫護機構存放及／或取覽他們的醫健通紀錄。</li>
+                          <li>私營醫護機構可向電子醫療紀錄系統供應商查詢有關功能設置。</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q37">
+                        11. 當《修訂條例》生效後，醫護提供者在為醫護接受者/其代決人（如適用）處理醫健通登記或相關事宜時，有甚麼需要注意？
+                      </button>
+                    </h2>
+                    <div id="q37" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        當《修訂條例》生效後，醫健通會更新相關文件，醫護提供者應使用最新的醫健通表格（如適用）、「參與者須知」及「收集個人資料聲明」，確保醫護接受者/其代決人（如適用）參閱及明白已更新的文件。
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q38">
+                        12. 醫護機構是否必須在2025月12月1日《修訂條例》生效後，將巿民的電子健康紀錄存入醫健通？
+                      </button>
+                    </h2>
+                    <div id="q38" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        <ul>
+                          <li>
+                            《修訂條例》於2025年12月1日生效後，將賦權醫務衞生局局長可要求指明醫護機構，將重要的指明健康資料存入市民的醫健通個人戶口。有關指明健康資料、指明醫護提供者及指明提供健康資料的期間將會日後以附屬法例形式訂立。
+                          </li>
+                          <li>如有需要實施此安排，我們會確保技術配套完備，並就詳細實施安排與相關持份者充分溝通。</li>
+                          <li>我們鼓勵私營醫護機構儘早採用或更新至已對接醫健通的電子醫療紀錄系統，為市民存入電子健康紀錄至醫健通戶口，便利市民查閲、管理及使用於醫療護理流程。</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q39">
+                        13. 政府將如何界定指明健康資料？如何確保醫護機構上載資料的準確性及時效性？
+                      </button>
+                    </h2>
+                    <div id="q39" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        <ul>
+                          <li>我們會參考相關海外經驗、現有醫健通的資料種類、有關醫護及病人的需求，並諮詢持分者，以界定指明健康資料。</li>
+                          <li>我們日後在有需要時會修訂《使用電子健康紀錄作醫護服務用途的實務守則》，為醫護機構提供詳細的指引。</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q40">
+                        14. 政府如何協助私營醫護機構遵從有關提供指明健康資料至醫健通的要求？
+                      </button>
+                    </h2>
+                    <div id="q40" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        <ul>
+                          <li>提供技術支援，與電子醫療紀錄系統供應商及其他醫護機構協作進行系統改良，實現私營醫護系統與醫健通的無縫互通。</li>
+                          <li>推出「醫健通+連通支援計劃」，鼓勵私營醫護機構採用已連通醫健通的電子醫療紀錄系統，在獲得市民授權後將其電子健康紀錄無縫存放至醫健通。</li>
+                          <li>推出「醫健通+連通認證計劃」」，方便市民辨認醫護提供者為市民存放紀錄至醫健通的能力，選擇合適的醫護提供者。</li>
+                          <li>研究為部分電子化準備程度較為不足的醫護機構和專業人員，提供簡化技術方案。</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q41">
+                        15. 市民是否可以要求醫護機構不存入指明電子健康紀錄至醫健通？
+                      </button>
+                    </h2>
+                    <div id="q41" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        <ul>
+                          <li>
+                            現時被存入到醫健通的可互通範圍內的資料，是經過諮詢有關專業的代表和持份者後所訂定的。為確保醫療質素及病人安全，我們鼓勵屬於可互通範圍內、並備妥可供隨時查閱及符合有關標準規定的資料，均存入至市民的醫健通戶口，以便利市民及其授權的醫護機構可在有需要時取覽。巿民可自行決定是否容許個別私營醫護機構取覽其醫健通紀錄。
+                          </li>
+                          <li>
+                            政府已推出「醫健通+連通認證計劃」，便利市民分辨醫護機構存放紀錄至醫健通的能力及所涉資料的程度。市民可在參考有關資訊後選擇合適的醫護機構，以確保自己的醫療紀錄能夠存放在個人醫健通戶口。
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q42">
+                        16. 《修訂條例》怎樣擴展可取覽醫健通資料的醫護專業人員類別？
+                      </button>
+                    </h2>
+                    <div id="q42" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        <ul>
+                          <li>目前已有13類法定註冊醫護專業人員可在市民同意下在醫健通存取電子健康紀錄，涵蓋藥劑師、醫生、護士、助產士、醫務化驗師、職業治療師、視光師、放射技師、物理治療師、脊醫及中醫。
+                          </li>
+                          <li>
+                            根據《修訂條例》，醫健通將擴展醫護專業人員類別，納入由衞生署「認可醫療專業註冊計劃」下認可專業團體所註冊的醫護專業人員，包括言語治療師、臨床心理學家、教育心理學家、聽力學家及營養師，和在政府、醫管局或醫管局附屬法團控制或管理的醫療機構提供
+                            醫護服務，以及由電子健康紀錄專員指明的醫護提供者聘用的指明醫護專業人員，例如在地區康健中心提供基層醫療服務的專業人員。</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q43">
+                        17. 《修訂條例》如何支援及規管跨境醫療資料互通？
+                      </button>
+                    </h2>
+                    <div id="q43" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        <ul>
+                          <li>政府將以符合法規、保障數據安全及病人私隱的前提下，認可個別境外的醫護提供者及公共健康紀錄系統，讓市民可以更便捷和安全地跨境使用電子健康紀錄。</li>
+                          <li>
+                            若個別市民到訪已獲認可的境外醫護提供者使用服務，可選擇授權該醫護提供者透過安全連結取覽其醫健通紀錄及將其使用服務後的健康紀錄存入個人醫健通戶口，以提升跨境醫護服務的質量安全。境外醫護提供者只有當參與醫健通的市民使用其服務時，並在明確授權下，方可取覽及存放市民的醫健通紀錄，其他任何情況下醫健通紀錄均不會跨境傳送。
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#q44">
+                        18. 電子醫療證書在修訂條例下有何法律地位？是否規範電子醫療證書的簽發和使用？
+                      </button>
+                    </h2>
+                    <div id="q44" class="accordion-collapse collapse" data-bs-parent="#faq">
+                      <div class="accordion-body body">
+                        <ul>
+                          <li>《修訂條例》提供法律框架，支持電子醫療文件（例如醫 生證明書、藥物處方和醫護轉介等）的電子簽發和管理，確保這些電子文件具有與紙本文件相同的法律效力。</li>
+                          <li>政府可指定醫健通作為某些醫療文件的唯一簽發平台，集中管理相關電子醫療文件，簡化使用流程並提升數據完整性及安全性。</li>
+                          <li>政府將明確規範電子醫療證書簽發流程，確保由合資格醫護專業人員透過醫健通簽發，並採用電子簽名技術保障文件真實性和完整性。</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+                <!-- faq end -->
+
+                <div class="row">
+                  <div class="row">
+                    <!-- section: you and family -->
+                    <h4 class="item_title" id="family" style="color: #000000;">你和家人</h4>
+
+<!-- faq: overview -->
+                    <div class="item_subtitle">概覽</div>
+                    <div class="accordion accordion-flush" id="faq1">
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q45">
+                            01. 為何我在醫健通內的電子健康紀錄並不一定完整齊備？
+                          </button>
+                        </h2>
+                        <div id="q45" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            <ul>
+                              <li>參與醫健通的醫護機構在取得登記病人的互通同意後，只可把該病人屬於可互通範圍內的資料存放到醫健通。這不包括該醫護機構的醫療紀錄內的其他資料。</li>
+                              <li>沒有參與醫健通的醫護機構，其所持有的資料不會被存放到醫健通。</li>
+                              <li>訂明醫護機構如未取得病人的互通同意，其所持有關於該病人的資料不會被存放到醫健通。</li>
+                              <li>參與醫健通純屬自願性質，已登記的病人可隨時退出醫健通。於病人退出後，參與的醫護機構將不能繼續存放及更新有關病人於醫健通內的資料。</li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+
+                    </div>
+                    <!-- faq end -->
+
+<!-- faq: registration -->
+                    <div class="item_subtitle">如何登記？</div>
+                    <div class="accordion accordion-flush" id="faq1">
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q46">
+                            01. 我想參與電子健康系統（醫健通），應怎麼辦？
+                          </button>
+                        </h2>
+                        <div id="q46" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            病人參與醫健通屬自願性質。閣下可以親身到位於衞生署、醫院管理局之電子健康紀錄登記站、電子健康紀錄申請及諮詢中心（申請及諮詢中心），或為閣下提供醫護服務的醫護機構之電子健康紀錄登記站，登記醫健通。閣下亦可透過網上遞交申請，或以書面方式，透過傳真、郵寄，或設於申請及諮詢中心的投遞箱遞交登記表格，並於下一次接受醫護服務時，於有關已註冊的私營醫護機構核實身份；閣下亦可到醫院管理局或衞生署的電子健康紀錄登記站，或申請及諮詢中心，核實身份。此外，閣下可於網上遞交申請時登入「智方便」填表通填寫你的個人資料並同時核實身份。
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q47">
+                            02. 如果我不是香港居民，並不持有香港身份證，可否參與醫健通？
+                          </button>
+                        </h2>
+                        <div id="q47" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            病人如未持有香港身份證，但持有其他在《電子健康系統條例》（第625章）下允許的身份證明文件，都可參與醫健通:
+                            <ul>
+                              <li>領養證明書</li>
+                              <li>香港出生證明書</li>
+                              <li>豁免登記證明書</li>
+                              <li>中華人民共和國或其他國家/地區發出之旅遊證件</li>
+                              <li>中華人民共和國前往港澳通行證(單程證)</li>
+                              <li>中華人民共和國往來港澳通行證(雙程證)</li>
+                              <li>擔保書(行街紙)</li>
+                              <li>澳門身份證</li>
+                              <li>回港證*</li>
+                              <li>簽證身份書*</li>
+                              <li>領事團身份證</li>
+                            </ul>
+                            *註：只適用於12歲或以下並未持有香港身份證或香港出生證明書的兒童
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q48">
+                            03. 我的登記會於何時生效？提交申請後我需要「啟動」我的電子健康紀錄嗎？
+                          </button>
+                        </h2>
+                        <div id="q48" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            <ul>
+                              <li>如閣下是親身申請登記的話，閣下的電子健康紀錄將可以在閣下的登記生效後存放到醫健通（即毋需進行啟動）。</li>
+                              <li>
+                                如閣下是透過網上遞交申請，或透過郵寄、傳真，或設於申請及諮詢中心的投遞箱遞交書面登記表格，則請閣下於下一次前往已註冊醫健通的私營醫護機構接受醫護服務時，攜同閣下的有效身份證明文件（例如香港身份證）核實身份。閣下亦可到醫院管理局或衞生署轄下的電子健康紀錄登記站，或申請及諮詢中心，核實身份。如閣下於網上遞交申請時使用「智方便」填表通填寫你的個人資料，你的身份亦同時被核實。請注意，核實身份是保障閣下的私隱的重要措施，用以驗證申請者的身份。驗證後，閣下於系統內的電子健康紀錄方會互通。當閣下的電子健康紀錄被核實，表示閣下已成功登記電子健康系統，而閣下亦會收到有關成功登記的通知。
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q49">
+                            04. 當我於醫健通成功登記後，我還需要做些甚麼？我的醫療紀錄如何能夠存放到醫健通？
+                          </button>
+                        </h2>
+                        <div id="q49" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            當閣下成功登記後，閣下在醫院管理局(醫管局)、衞生署、基層醫療署、由特區政府、醫管局或醫管局附屬法團管理或控制的醫療機構及其他已登記醫健通的私營醫護機構，可存放屬於互通範圍內的資料到醫健通。
+                            <br><br>
+                            閣下保留個人資料的自主控制權，可自行決定是否容許個別私營醫護機構透過醫健通的平台，取覽閣下在互通範圍內的醫療紀錄。
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q50">
+                            05. 甚麼是代決人？誰需要代決人？
+                          </button>
+                        </h2>
+                        <div id="q50" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            (a)年齡在16歲以下（幼年人），或(b)年滿16歲並符合以下(1)至(4)任何一項說明的病人，可由合資格的代決人代其處理有關事項，惟代決人須顧及該病人在下列情況下的最佳利益：給予參與和互通同意、為互通同意續期或撤銷互通同意，及要求退出醫健通。
+                            <br><br>
+                            <ul>
+                              <li>根據《精神健康條例》（第136章）第2(1)條所界定的「精神上無行為能力」</li>
+                              <li>無能力處理其本身事務</li>
+                              <li>在有關時間無能力給予參與同意</li>
+                              <li>（a）年齡在16歲以下的病人（幼年人）</li>
+                              <ul>
+                                <li>父母</li>
+                                <li>監護人<sup>1</sup></li>
+                                <li>獲法庭委任以處理病人的事務的人士</li>
+                                <li>家人或與病人同住的人</li>
+                                <li>醫護機構</li>
+                              </ul>
+                              <li>（b）年滿16歲而無能力自行給予同意的病人</li>
+                              <ul>
+                                <li>監護人<sup>2</sup></li>
+                                <li>社會福利署署長或根據《精神健康條例》委任的任何其他人<sup>3</sup></li>
+                                <li>獲法庭委任以處理病人的事務的人</li>
+                                <li>家人或與病人同住的人</li>
+                                <li>醫護機構</li>
+                              </ul>
+                              <li>* 備註:如果閣下是為年滿16歲的人士登記，而閣下不是由法院委任的監護人或有關人士，閣下必須提供相關的醫療證明，以證明有關人士無能力自行給予同意。</li>
+                              <div class="footnote">
+                                <sup>1</sup>根據《未成年人監護條例》（第13章）委任或獲法庭委任的人
+                                <br>
+                                <sup>2</sup>根據《精神健康條例》（第136章）委任的人
+                                <br>
+                                <sup>3</sup>《精神健康條例》第44A(1)(i)、44B(2A)或59T(1)或44B(2B)或59T(2)條
+                              </div>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q51">
+                            06. 我應如何為我未滿16歲的子女或沒有能力給予同意的親人作出登記？
+                          </button>
+                        </h2>
+                        <div id="q51" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            閣下可以以代決人身份為幼年人（年齡在16歲以下）或年滿16歲並符合以下（1）至（4）任何一項說明的病人作出登記：
+                            <ul>
+                              <li>根據《精神健康條例》（第136章2（1）條）的定義所界定的精神上無行為能力者；</li>
+                              <li>無能力處理其本身事務；</li>
+                              <li>根據《電子健康系統條例》所界定在有關時間無能力給予參與同意；</li>
+                              <li>根據《電子健康系統條例》所界定在有關時間無能力給予互通同意</li>
+                            </ul>
+                            作為代決人，閣下可代表病人處理有關登記醫健通的事宜，包括：
+                            <ul>
+                              <li>給予參與及／或互通同意；</li>
+                              <li>撤銷互通同意；及</li>
+                              <li>要求退出醫健通。</li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q52">
+                            07. 作為代決人代表病人處理有關登記醫健通的事宜，我有甚麼責任？
+                          </button>
+                        </h2>
+                        <div id="q52" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            <ul>
+                              <li>閣下須就有關情況下為有關病人於醫健通的登記事宜負上全部的責任。</li>
+                              <li>閣下須確認自己是根據《電子健康系統條例》所界定合資格的代決人。</li>
+                              <li>閣下須確認有關病人是符合《電子健康系統條例》所界定需要代決人之條件。</li>
+                              <li>閣下須在有關情況下陪伴該病人並已顧及他／她的最佳利益。</li>
+                              <li>閣下須負責就醫健通登記提供及更新有關病人及閣下的資料；以及在有關病人的健康紀錄被取覧時，透過已揀選的通訊方法中接收有關通知。</li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q53">
+                            08. 我可如何以代決人身份為病人登記加入醫健通？
+                          </button>
+                        </h2>
+                        <div id="q53" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            <ul>
+                              <li>
+                                閣下可以代決人身份代表病人親身登記、透過網上遞交申請，或以書面方式透過傳真、郵寄或投遞箱遞交登記表格。在提交登記醫健通的申請時，閣下須陪伴有關病人（例如在登記站親身登記時給予參與同意時、在網上遞交申請時，或在申請表上簽字並將表格遞交到申請及諮詢中心時）。
+                              </li>
+                              <li>請留意代決人為病人處理有關醫健通的登記事宜時所須負上的責任。（請參閱上題）</li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q54">
+                            09. 如果一位父親或母親（代決人）代他／她16歲以下的子女參加了醫健通，當有關病人年滿16歲時，其父親或母親曾給予的同意會否自動失效？如果病人希望繼續或終止有關同意，應怎麼辦？
+                          </button>
+                        </h2>
+                        <div id="q54" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            <ul>
+                              <li>病人於年滿16歲或以後，當初由父母給予的有關同意仍然有效。</li>
+                              <li>年滿16歲或以上的病人，可自行決定是否對其登記作出更改（如以自己的身份作出登記或取消有關登記，或撤銷給予有關醫護機構的互通同意。）</li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+
+                    </div>
+                    <!-- faq end -->
+
+<!-- faq: consent -->
+                    <div class="item_subtitle">互通同意</div>
+                    <div class="accordion accordion-flush" id="faq1">
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q55">
+                            01. 我參與醫健通後，可否撤銷給予某一特定醫護機構的互通同意？
+                          </button>
+                        </h2>
+                        <div id="q55" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            可以。閣下可撤銷給予任何醫護機構的互通同意（衞生署、醫院管理局(醫管局)、基層醫療署、由特區政府、醫管局或醫管局附屬法團管理或控制的醫療機構除外）。
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q56">
+                            02. 我可否要求我的醫生不存入指明健康資料至醫健通？
+                          </button>
+                        </h2>
+                        <div id="q56" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            市民給予參與同意後，個別私營醫護機構會因應情況及基於合理的臨床原因（例如品質檢定）及其他技術原因（例如資料整合、檢索、檢查和封存等）而將電子健康紀錄存放到你的個人醫健通戶口。
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q57">
+                            03. 如果我要求我的醫生取覽及講解我的電子健康紀錄，他可否就有關要求收取費用？
+                          </button>
+                        </h2>
+                        <div id="q57" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            <ul>
+                              <li>醫護專業人員應根據其專業判斷為病人進行臨床評估，以及決定所需參考的資料(包括病人的病歷及健康資料)。</li>
+                              <li>
+                                醫護機構及病人，參加及使用醫健通，均屬自願和免費的。政府及醫院管理局並無向醫護機構收費，《電子健康系統條例》亦無訂明條文規定醫護機構應否就提供醫護服務而取覽病人電子健康紀錄時收費。
+                              </li>
+                              <li>
+                                我們注意到，規管醫護專業人員的組織或委員會，均有發出專業守則以供相關的人員遵守及參考。例如，據我們了解，就醫生的收費而言，香港醫務委員會(醫委會)發出的「香港註冊醫生專業守則」，訂明醫生必須因應病人的要求向其透露診金的數目，以及醫生不得定價過高或收取過高酬勞等。在決定醫生的收費是否過高時，據我們了解，醫委會會考慮有關服務的難度、成本和特殊情況，以及所需的時間、技巧和經驗，以及同類服務在香港一般的收費等。
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q58">
+                            04. 甚麼時候我會收到查閱通知短訊？
+                          </button>
+                        </h2>
+                        <div id="q58" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            <ul>
+                              <li>每當有人取覽閣下的電子健康紀錄時（可能是閣下接受醫護服務之前、正在接受醫護服務時，或是接受醫護服務之後），醫健通都會透過短訊、郵件或電郵通知閣下。</li>
+                              <li>如閣下的電子健康紀錄被衞生署／醫院管理局／香港中醫醫院／私家醫院取覽，系統會在指定時間（例如晚上七時），通知閣下該醫護機構曾在過去24小時內，查閱閣下的電子健康紀錄。
+                              </li>
+                              <li>如閣下的電子健康紀錄被其他醫護機構取覽，系統會隨即通知閣下。</li>
+                              <li>閣下可選擇不接收任何取覽通知。</li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q59">
+                            05. 如果為我存放電子健康紀錄的醫護機構退出醫健通，或我撤銷給予有關醫護機構的互通同意，那對我的電子健康紀錄會有甚麼影響？
+                          </button>
+                        </h2>
+                        <div id="q59" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            <ul>
+                              <li>在有關情況發生前存放的電子健康紀錄將會被保留，可供獲得閣下互通同意的其他醫護機構取覽。</li>
+                              <li>如閣下撤銷給予有關醫護機構的互通同意，該醫護機構將不能取覽閣下的紀錄。</li>
+                              <li>如醫護機構退出醫健通，該醫護機構將不能取覽閣下的紀錄，亦不能存放閣下的新紀錄到醫健通。</li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q60">
+                            06. 醫護機構可從醫健通下載資料嗎？
+                          </button>
+                        </h2>
+                        <div id="q60" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            醫護機構只可有限度下載病人的資料，包括人士總索引（例如姓名、身份證明文件種類及號碼、出生日期和性別），及過敏反應／藥物不良反應，及藥物等資料
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q61">
+                            07. 如果有人在未經授權下取覽我的電子健康紀錄，我可怎麼辦？
+                          </button>
+                        </h2>
+                        <div id="q61" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            現時有關的法例和實務守則設有不同的保護措施，針對未經授權的取覽行為。如閣下懷疑閣下的電子健康紀錄，在未經授權下被取覽，可向電子健康紀錄統籌處作出投訴。
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q62">
+                            08. <<2025年電子健康紀錄互通系統（修訂）條例>>（「《修訂條例》」）生效後，我應如何給予18區中醫診所暨教研中心(下稱「18區中醫診所」)互通同意?
+                          </button>
+                        </h2>
+                        <div id="q62" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            《修訂條例》生效後，市民登記醫健通即代表同時向衞生署、醫院管理局（醫管局）、基層醫療署及由特區政府、醫管局或醫管局附屬法團管理或控制的醫療機構給予「互通同意」,而18
+                            區中醫診所為醫管局附屬法團管理的醫療機構。如你希望18區中醫診所可持續存入及取覽你的醫健通紀錄，你只需同意最新的「參與者須知」。你可透過醫健通流動應用程式、為其提供醫護服務的醫護機構，及電子健康紀錄登記站等渠道，同意最新的「參與者須知」。詳情可向電子健康紀錄申請及諮詢中心查詢。
+                          </div>
+                        </div>
+                      </div>
+
+                    </div>
+                    <!-- faq end -->
+
+<!-- faq: support -->
+                    <div class="item_subtitle">支援</div>
+                    <div class="accordion accordion-flush" id="faq1">
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q63">
+                            01. 授權號碼有何用途？
+                          </button>
+                        </h2>
+                        <div id="q63" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            (1) 閣下可以使用授權號碼，管理醫護機構的互通同意（此功能並不適用於和衞生署、醫管局、基層醫療署、由特區政府、醫管局或醫管局附屬法團管理或控制的醫療機構。）包括：
+                            <ul>
+                              <li>向已註冊醫健通的醫護機構給予互通同意或</li>
+                              <li>撤銷互通同意</li>
+                            </ul>
+                            (2) 閣下可以下列方法使用授權號碼：
+                            <br>
+                            致電
+                            <br>
+                            <ul>
+                              <li>閣下可致電為閣下提供醫護服務之已註冊醫護機構，經身份驗證後以授權號碼管理該醫護機構的互通同意（例如向該醫護機構給予互通同意）。</li>
+                            </ul>
+                            透過病人查詢熱線
+                            <br>
+                            <ul>
+                              <li>閣下可致電病人查詢熱線(852) 3467 6300，透過24小時互動語音系統，經身份驗證後以授權號碼管理有關的互通同意。</li>
+                            </ul>
+                            親身
+                            <br>
+                            <ul>
+                              <li>
+                                閣下可於前往已註冊醫護機構接受醫護服務時，經身份驗證後以授權號碼管理與該醫護機構有關的互通同意。
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q64">
+                            02. 我何時會收到授權號碼？
+                          </button>
+                        </h2>
+                        <div id="q64" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            當閣下成功登記電子健康系統，或完成核實身份程序（適用於透過網上、傳真、郵寄或投遞箱遞交的申請）後，閣下將透過確認登記信及／或所選擇的通訊方式（短訊、電子郵件或郵遞信件），收到一組8位數字的授權號碼。
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q65">
+                            03. 當代決人在代表病人使用其授權號碼時須注意甚麼？
+                          </button>
+                        </h2>
+                        <div id="q65" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            代決人代表病人使用其授權號碼以管理醫護機構的互通同意時，他／她須注意及確認以下事項：
+                            <ul>
+                              <li>代決人在代表病人管理有關醫護機構的互通同意時，是陪伴該病人，並已顧及病人在有關情況下的最佳利益，代決人亦須就有關情況下為病人使用授權號碼以管理互通同意的事宜負上全部的責任；
+                              </li>
+                              <li>代決人亦應確保就他／她的所知所信，他／她在管理有關互通同意時，該病人是未滿16歲；或已年滿16歲但精神上無行為能力、無能力處理其本身事務、或無能力給予「互通同意」。
+                              </li>
+                              <li>他／她是符合《電子健康系統條例》中所列的合資格代決人。</li>
+                              <li>他／她已參閱及明白「參與者須知」，特別是「代決人為醫護接受者處理登記事宜時應注意事項」及「收集個人資料聲明」</li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q66">
+                            04. 假如我忘記了我的授權號碼，可如何獲發新的授權號碼？
+                          </button>
+                        </h2>
+                        <div id="q66" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            <ul>
+                              <li>假如閣下已忘記、遺失，或想重設授權號碼，可致電病人查詢熱線3467 6300，透過24小時互動語音系統獲發一組新的授權號碼。</li>
+                              <li>重發成功後，閣下將會透過所選擇的通訊方式（短訊、電子郵件或郵遞信件），收到該組新的授權號碼，而舊的授權號碼即會失效。</li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q67">
+                            05. 如果我更改了我的個人資料，例如名稱，應怎麼辦？
+                          </button>
+                        </h2>
+                        <div id="q67" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            閣下應該通知申請及諮詢中心、衞生署或醫院管理局轄下的電子健康紀錄登記站，或為你提供醫護服務的私營醫護機構的電子健康紀錄登記站，以更新閣下於醫健通內的登記資料。
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q68">
+                            06. 我可否退出醫健通？
+                          </button>
+                        </h2>
+                        <div id="q68" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            <ul>
+                              <li>可以。如閣下認為有需要，可隨時退出醫健通。</li>
+                              <li>有關詳情請參考此表格📄。</li>
+                              <li>閣下將透過所選擇的通訊方式收到通知，確認閣下已成功退出醫健通。</li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q69">
+                            07. 如果我退出醫健通，我的電子健康紀錄會被如何處置？
+                          </button>
+                        </h2>
+                        <div id="q69" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            <ul>
+                              <li>在閣下成功退出系統後，所有閣下曾給予醫護機構的互通同意將不再適用。</li>
+                              <li>閣下儲存於醫健通內的紀錄會受到保護，任何醫護機構均不能於醫健通內取覽閣下的資料。</li>
+                              <li>根據醫健通資料保留政策，醫健通內的各類個人資料有不同的保留期限。閣下個人資料將不會保存超過為履行使用或將會使用該資料的目的之所需時間。</li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q70">
+                            08. 我有權查閱自己於醫健通內的健康資料嗎？
+                          </button>
+                        </h2>
+                        <div id="q70" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            有。根據《個人資料（私隱）條例》（第486章）（《私隱條例》），任何人士均可查閱及索取其於醫健通內的個人資料副本，及在有需要的情況下，提出改正資料要求（即查閱資料要求及改正資料要求）。
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q71">
+                            09. 我怎樣才可取得我的電子健康紀錄副本？需時多久？要付手續費嗎？
+                          </button>
+                        </h2>
+                        <div id="q71" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            1. 閣下可於填妥查閱資料要求表格後，以郵寄、傳真、醫健通流動應用程式或親身遞交有關表格到申請及諮詢中心：
+                            <ul>
+                              <li>地址：香港九龍灣臨澤街8號啟匯11樓1102室</li>
+                              <li>熱線電話（一般查詢）：(852) 3467 6300</li>
+                              <li>傳真號碼：(852) 3467 6099</li>
+                              <li>醫健通流動應用程式</li>
+                            </ul>
+                            2. 申請及諮詢中心會於合理可行的時間內向申請人提供有關報告（於40天內）。
+                            <br>
+                            3. 請在查閱資料要求表格內，列明有關報告的格式，及所需查閱的紀錄時期。我們會按有關查閱資料的要求，收取處理費用港幣109元，及根據所索取有關報告的格式，收取適度的材料費用：
+                            <ul>
+                              <li>每支USB記憶棒（容量32GB）：港幣33.9元；或</li>
+                              <li>每張DVD光碟（容量4.7GB）：港幣2.5元；或</li>
+                              <li>紙張打印：每張A4紙港幣0.1元（不論單面或雙面打印）。</li>
+                              <li>如查閲資料要求包含放射圖像資料，有關報告只限以USB 記憶棒形式發放。</li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q72">
+                            10. 如果醫護機構向我表示，我的電子健康紀錄內資料有部分不正確，我應怎麼辦？
+                          </button>
+                        </h2>
+                        <div id="q72" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            <ul>
+                              <li>如閣下欲改正健康資料，可聯絡把有關資料存放到醫健通的醫護機構，(a)要求該機構根據其紀錄管理程序改正相關資料；或(b)根據《私隱條例》向該機構提出改正資料要求。</li>
+                              <li>如閣下欲改正個人資料，可聯絡申請及諮詢中心、醫院管理局或衞生署轄下的電子健康紀錄登記站，或為你提供醫護服務的私營醫護機構的電子健康紀錄登記站。</li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+
+                    </div>
+                    <!-- faq end -->
+
+<!-- faq: health survey -->
+                    <div class="item_subtitle">2025/26年度人口健康調查</div>
+                    <div class="accordion accordion-flush" id="faq1">
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q73">
+                            01. 我需要登記醫健通才能參與2025/26年度人口健康調查嗎？
+                        </h2>
+                        <div id="q73" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            衞生署將隨機揀選住戶並邀請其參與2025/26年度人口健康調查，被選中的住戶成員即使未登記醫健通，也可參加是次調查。但我們鼓勵參與人口健康調查的市民在參與問卷調查前先登記醫健通。
+                            <br><br>
+                            這樣，當你下載醫健通流動應用程式，並完成身份驗證後，就可以透過醫健通流動應用程式進入人口健康調查網上問卷平台，自行完成問卷調查。只有已登記並同意存放有關調查結果至醫健通的參與者，才有機會受邀參加人口健康調查的免費身體檢查，而有關檢查結果（如有）將會存放至你的醫健通賬戶。
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q74">
+                            02. 我可以在醫健通流動應用程式中記錄哪些於人口健康調查的身體檢查中所量度的健康數據？
+                        </h2>
+                        <div id="q74" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            你可以記錄於人口健康調查的身體檢查中所量度的血壓、身高、體重、腰圍、臀圍、腰臀比例和體重指數。
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#q75">
+                            03. 我該如何在醫健通流動應用程式中記錄於人口健康調查的身體檢查中所量度的健康數據？
+                        </h2>
+                        <div id="q75" class="accordion-collapse collapse" data-bs-parent="#faq">
+                          <div class="accordion-body body">
+                            你可登錄醫健通流動應用程式，進入“健康管理”頁面，然後輸入你的健康數據。
+                          </div>
+                        </div>
+                      </div>
+
+                    </div>
+                    <!-- faq end -->
+
+                    <div class="row">
+                      <!-- section: mobile app -->
+                      <h4 class="item_title" id="apps" style="color: #000000;">醫健通流動應用程式</h4>
+
+<!-- faq: questions -->
+                      <div class="item_subtitle"></div>
+                      <div class="accordion accordion-flush" id="faq1">
+
+                        <div class="accordion-item">
+                          <h2 class="accordion-header">
+                            <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                              data-bs-target="#q76">
+                              01. 我已經輸入了正確的個人資料，為甚麼我不能使用醫健通流動應用程式登入我的醫健通帳戶？
+                          </h2>
+                          <div id="q76" class="accordion-collapse collapse" data-bs-parent="#faq">
+                            <div class="accordion-body body">
+                              想透過醫健通流動應用程式管理醫健通帳戶，你必須：
+                              <ul>
+                                <li>登記參加醫健通並持有有效的醫健通帳戶；</li>
+                                <li>年滿16歲或以上；</li>
+                                <li>有能力處理自己的事務及管理有關參與醫健通的事宜；</li>
+                                <li>提供手提電話號碼或電郵地址以收取有關醫健通的通知。</li>
+                              </ul>
+                              若你符合以上條件但仍無法透過流動應用程式登入你的醫健通帳戶，請致電(852) 3467 6300與我們聯絡。
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="accordion-item">
+                          <h2 class="accordion-header">
+                            <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                              data-bs-target="#q77">
+                              02. 我可以透過醫健通流動應用程式管理我家庭成員的醫健通帳戶嗎？
+                            </button>
+                          </h2>
+                          <div id="q77" class="accordion-collapse collapse" data-bs-parent="#faq">
+                            <div class="accordion-body body">
+                              可以。你可以透過醫健通流動應用程式的「我的家庭成員」功能，向家庭成員提出成為「照顧者」的要求。有關要求獲家庭成員的接納後，你便可以透過該流動應用程式協助他們管理醫健通帳戶。
+                              <br><br>
+                              如你的家庭成員是未滿16歲的兒童，而你又是他／她的有關人士並對其負有家長的責任，你便可以透過該流動應用程式申請成為其「照顧者」以管理他／她的醫健通帳戶。
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="accordion-item">
+                          <h2 class="accordion-header">
+                            <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                              data-bs-target="#q78">
+                              03. 醫健通流動應用程式如何協助我管理我的家庭成員的健康？
+                            </button>
+                          </h2>
+                          <div id="q78" class="accordion-collapse collapse" data-bs-parent="#faq">
+                            <div class="accordion-body body">
+                              作為照顧者，你可以利用下列功能，管理你的家庭成員的健康：
+                              <ul>
+                                <li>取覽他／她的健康紀錄，例如藥物、預約紀錄及敏感紀錄；</li>
+                                <li>取覽他／她的個人資料及給予醫護機構互通同意的紀錄；</li>
+                                <li>取覽他／她所參與的政府公私營協作計劃及公眾健康計劃的紀錄（例如餘額或服務配額、使用紀錄及測試結果等）；</li>
+                                <li>使用「添加我的疫苗紀錄」、「添加針咭照片」和「針咭相簿」功能，為他／她輸入有關的疫苗紀錄；</li>
+                                <li>使用「添加我的預約紀錄」功能，為他／她輸入診症預約資料；</li>
+                                <li>使用「健康管理」功能，為他／她輸入健康數據（例如血壓及血糖紀錄和體重指數）和存放他／她的健康數據（例如血壓及血糖紀錄）到醫健通；</li>
+                                <li>如家庭成員是未滿16歲的兒童，你可</li>
+                                <ul>
+                                  <li>使用「兒童成長紀錄」功能，記錄他／她的成長數據；及</li>
+                                  <li>(如你同時是他／她的代決人) 管理他／她的醫健通帳戶，包括互通同意，通訊資料和方式。</li>
+                                </ul>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="accordion-item">
+                          <h2 class="accordion-header">
+                            <button class="accordion-button button collapsed" type="button" data-bs-toggle="collapse"
+                              data-bs-target="#q79">
+                              04. 我可如何找到更多有關醫健通流動應用程式的常見問題？
+                            </button>
+                          </h2>
+                          <div id="q79" class="accordion-collapse collapse" data-bs-parent="#faq">
+                            <div class="accordion-body body">
+                              更多有關醫健通流動應用程式的常見問題，請瀏覽此網頁。
+                            </div>
+                          </div>
+                        </div>
+                        <!-- faq end -->
+
+                        <div class="row">
+                          <!-- section: ehealth pro -->
+                          <h4 class="item_title" id="pro" style="color: #000000;">eHealth Pro</h4>
+
+<!-- faq: questions -->
+                          <div class="item_subtitle"></div>
+                          <div class="accordion accordion-flush" id="faq1">
+
+                            <div class="accordion-item">
+                              <h2 class="accordion-header">
+                                <button class="accordion-button button collapsed" type="button"
+                                  data-bs-toggle="collapse" data-bs-target="#q80">
+                                  01. 誰可以使用eHealth Pro？
+                                </button>
+                              </h2>
+                              <div id="q80" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                <div class="accordion-body body">
+                                  eHealth
+                                  Pro可供已完成醫健通流動應用程式身份驗證和已透過參加電子健康系統的醫護機構開設電子健康系統帳戶的醫護專業人員使用，包括醫生、護士、助產士、牙醫、醫務化驗師、職業治療師、第I部份視光師、藥劑師、物理治療師、放射技師、牙齒衞生員、脊醫及中醫。
+                                </div>
+                              </div>
+                            </div>
+
+                            <div class="accordion-item">
+                              <h2 class="accordion-header">
+                                <button class="accordion-button button collapsed" type="button"
+                                  data-bs-toggle="collapse" data-bs-target="#q81">
+                                  02. 我可以透過eHealth Pro查閱我的電子健康系統醫護專業人員帳戶哪些資料？
+                                </button>
+                              </h2>
+                              <div id="q81" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                <div class="accordion-body body">
+                                  你可以在「帳戶管理」功能內查閱以下資料：
+                                  <ul>
+                                    <li>你的醫護機構</li>
+                                    <li>你已參與的醫療計劃</li>
+                                    <li>個人資料</li>
+                                    <li>專業資料</li>
+                                    <li>帳戶資料</li>
+                                    <li>通訊資料</li>
+                                  </ul>
+                                </div>
+                              </div>
+                            </div>
+
+                            <div class="accordion-item">
+                              <h2 class="accordion-header">
+                                <button class="accordion-button button collapsed" type="button"
+                                  data-bs-toggle="collapse" data-bs-target="#q82">
+                                  03. 我可如何找到更多有關eHealth Pro的常見問題？
+                                </button>
+                              </h2>
+                              <div id="q82" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                <div class="accordion-body body">
+                                  更多有關eHealth Pro的常見問題，請瀏覽此網頁。
+                                </div>
+                              </div>
+                            </div>
+
+                          </div>
+                          <!-- faq end -->
+
+                          <div class="row">
+                            <!-- section: professionals -->
+                            <h4 class="item_title" id="doctor" style="color: #000000;">醫護機構和專業人員</h4>
+
+<!-- faq: registration -->
+                            <div class="item_subtitle">如何登記？</div>
+                            <div class="accordion accordion-flush" id="faq1">
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q83">
+                                    01. 我想參與電子健康系統（醫健通），應怎麼辦？
+                                  </button>
+                                </h2>
+                                <div id="q83" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>醫健通是以醫護機構為單位進行登記。</li>
+                                      <li>如閣下是診所的擁有人／獲授權人士（例如：獨立或小團體執業者），閣下可先為閣下的診所申請於醫健通內登記成為醫護機構，及後於其下開立一個使用者帳戶以使用醫健通。
+                                      </li>
+                                      <li>如閣下在醫護機構轄下工作，則有關醫護機構會授予閣下相關的取覽權限。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q84">
+                                    02. 機構如欲登記參與醫健通，應怎麼辦？
+                                  </button>
+                                </h2>
+                                <div id="q84" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    欲登記參與醫健通的醫護機構應：
+                                    <ul>
+                                      <li>向電子健康紀錄申請及諮詢中心（申請及諮詢中心）索取有關行政及技術安排的資料。</li>
+                                      <li>
+                                        閱讀《電子健康系統條例》（第625章）、《使用電子健康紀錄作醫護服務用途的實務守則》（《實務守則》）及《電子健康系統登記條件》，以了解參與醫健通須負的責任和應遵從的規定。
+                                      </li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q85">
+                                    03. 我們是一個醫療集團，在全港設有多間診所。我們可否只為部分診所登記參與醫健通？
+                                  </button>
+                                </h2>
+                                <div id="q85" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>醫健通是以醫護機構為單位進行登記。</li>
+                                      <li>醫護機構可為轄下所有或部分提供醫護服務的醫療機構／診所（或醫護服務地點）登記參與醫健通。</li>
+                                      <li>醫護機構須就其轄下醫護專業人員取覽電子健康紀錄，及透過所有已註冊的地點的臨床電腦紀錄系統互通紀錄等事宜，制訂有關的行政安排，並負責相關的監督及監察等工作。
+                                      </li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q86">
+                                    04. 我在一間個人執業的小型診所工作。雖然我支持醫健通及醫健通的概念，但我沒有額外的能力和資源在診所內設置供病人登記的設施。那麼我還可以登記參與醫健通嗎？
+                                  </button>
+                                </h2>
+                                <div id="q86" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>參與電子健康系統的醫護機構，如符合若干條件，是可設置有關設施為病人登記參與醫健通。</li>
+                                      <li>如醫護機構未能為市民登記，可指示病人透過郵寄、互聯網或親臨指定的電子健康紀錄登記站登記（點擊這裡可查閱有關登記站的名單）。</li>
+                                      <li>醫護機構不論能否為病人進行登記，均可參與醫健通。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q87">
+                                    05. 我有自己的診所，同時也是一些私家醫院的到診醫生。我應登記成為醫護機構，還是診所或有關私家醫院轄下的醫護專業人員？
+                                  </button>
+                                </h2>
+                                <div id="q87" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>醫健通是以醫護機構為單位進行登記。醫生擁有的診所（例如陳大文醫生醫務所）應登記成為醫護機構。</li>
+                                      <li>醫護機構轄下的醫護專業人員（例如醫生及護士）必須透過該醫護機構（該診所）開立及維持一個醫健通使用者帳戶，方能使用醫健通。</li>
+                                      <li>
+                                        如醫生（例如陳大文醫生）需要於另一醫護機構（例如在私家醫院以到診醫生的身份）取覽其病人的電子健康紀錄，有關醫生則必須同時於該私家醫院開立一個醫健通使用者帳戶。
+                                      </li>
+                                      <li>
+                                        儘管醫護專業人員可能會在不同的醫護機構分別擁有各自的使用者帳戶（例如在這種情況下，於診所及私家醫院擁有帳戶），為精簡電子健康紀錄認證程序，每名醫護專業人員都可使用同一組登入密碼，在不同醫護機構（即診所或醫院）內作認證。
+                                      </li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q88">
+                                    06. 我的診所並未準備好將有關紀錄存放至醫健通，那我的診所仍可參與醫健通嗎？
+                                  </button>
+                                </h2>
+                                <div id="q88" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>即使醫護機構和醫護專業人員並未使用任何電子醫療病歷系統，亦無任何電子病歷可供互通，他們都可以參與醫健通，以取覽病人在醫健通內的電子健康紀錄。</li>
+                                      <li>我們鼓勵私營醫護機構儘早採用或更新至已對接醫健通的電子醫療紀錄系統，為市民存入電子健康紀錄至醫健通戶口，便利市民查閲、管理及使用於醫療護理流程。</li>
+                                      <li>
+                                        為進一步推動私營醫療界別的健康紀錄互通，政府推出了「醫健通+連通支援計劃」，鼓勵私營醫護機構採用經認證已連通醫健通的電子醫療紀錄系統，並存入電子健康紀錄至醫健通。
+                                      </li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q89">
+                                    07. 如我的診所只有一部份醫生希望或準備好參與醫健通，那我可如何處理？我的診所仍可以登記醫健通嗎？
+                                  </button>
+                                </h2>
+                                <div id="q89" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>有關診所（醫護機構）內的獲授權人士仍可申請參與醫健通。</li>
+                                      <li>有關登記生效後，醫護機構可為轄下的醫護專業人員及行政人員，於醫健通開立相關的使用者帳戶。</li>
+                                      <li>醫護機構可根據「有需要知道」的原則，自行決定為轄下的相關醫護專業人員及行政人員開立使用者帳戶。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q90">
+                                    08. 我可否更改醫健通登記條件？
+                                  </button>
+                                </h2>
+                                <div id="q90" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    不可以。所有醫護機構所簽定的電子健康系統登記條件均由電子健康紀錄專員擬定。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q91">
+                                    09. 哪類中醫可參加醫健通以取覽電子健康紀錄？
+                                  </button>
+                                </h2>
+                                <div id="q91" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    現時，持有有效專業登記的註冊中醫、表列中醫及有限制註冊中醫，均可以向其執業並已參加醫健通的醫護機構申請開立使用者帳戶，以取覽醫健通內的電子健康紀錄。
+                                  </div>
+                                </div>
+                              </div>
+
+                            </div>
+                            <!-- faq end -->
+
+<!-- faq: requirements -->
+                            <div class="item_subtitle">技術要求</div>
+                            <div class="accordion accordion-flush" id="faq1">
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q92">
+                                    01. 我的診所沒有電子醫療病歷系統，那麼我可如何參與醫健通？
+                                  </button>
+                                </h2>
+                                <div id="q92" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>根據統籌處的技術規格規定，閣下可透過可上網的電腦來連接醫健通。</li>
+                                      <li>電腦須安裝統籌處所提供的適當軟件套裝。</li>
+                                      <li>上網功能屬一般商用級別。</li>
+                                      <li>醫護專業人員需於其所屬的醫護機構下，持有一個醫健通使用者帳戶。</li>
+                                      <li>醫護專業人員須以適當的保安和認證方法登入系統。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q93">
+                                    02. 醫護機構是否需要在電腦硬件或軟件方面投放大量資源，才可連接醫健通？
+                                  </button>
+                                </h2>
+                                <div id="q93" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>基本要求包括一部可連接上網以接通醫健通的電腦。</li>
+                                      <li>統籌處會提供獲適當認證／保安的套裝軟件（免費提供），讓醫護機構的電腦可連接醫健通。</li>
+                                      <li>統籌處會提供香港身份證讀卡器（免費提供），以用作為病人登記及給予互通同意之用。</li>
+                                      <li>醫護專業人員會獲提供適當的認證方法，如密碼，讓他們安全登入系統。</li>
+                                      <li>醫護機構如從其電子醫療紀錄系統存放健康資料至醫健通（如適用），則須符合其他電腦系統保安的規定和有關資料互通的標準。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q94">
+                                    03. 我是否必須使用由統籌處提供的臨床醫療管理系統連接部件或其他軟件，或其他電子醫療病歷系統，才可參與醫健通及其他公私營協作計劃（例如：大腸癌篩查先導計劃）？
+                                  </button>
+                                </h2>
+                                <div id="q94" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>醫健通可帶動其他公私營協作計劃的參與。</li>
+                                      <li>目前並沒有規定參與者必須先使用任何電子醫療病歷系統，才可參與醫健通或其他公私營協作計劃。而統籌處只要求參與者擁有基本的資訊科技設備。</li>
+                                      <li>有關公私營協作計劃所收集的資料（例如：大腸癌篩查計劃）會在有關計劃的平台直接存放（而非來自各電子病歷系統內）。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q95">
+                                    04. 我為病人提供家居護理服務時，可否利用可上網之筆記簿型電腦登入醫健通取覽病人資料？
+                                  </button>
+                                </h2>
+                                <div id="q95" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    可以。閣下可透過已安裝套裝軟件的筆記簿型電腦安全連接醫健通。但基於保安理由，目前流動裝置如流動電話或平板電腦等，則不能連接醫健通。如閣下並非在一般臨床環境下使用醫健通（例如是利用公共網絡接達醫健通時），閣下應特別注意及遵守有關使用醫健通的安全守則。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q96">
+                                    05. 我可以使用筆記簿型電腦或桌面電腦，於並非一般的臨床環境（如家中），取覽醫健通嗎？
+                                  </button>
+                                </h2>
+                                <div id="q96" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    閣下可使用筆記簿型電腦或桌面電腦於適當的環境下取覽醫健通。但於一般臨床環境以外下作出取覽，閣下應特別注意及遵守有關使用醫健通的安全守則。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q97">
+                                    06. 醫護機構要如何確保他們能安全地連接到醫健通？
+                                  </button>
+                                </h2>
+                                <div id="q97" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    現時醫健通有三種不同的連接模式（模式A、B及C）。參與醫健通的醫護機構可選用他們認為最合適的模式，以配合其電子醫療紀錄系統，連接到醫健通，例如：
+                                    <ul>
+                                      <li>私家醫院可選用模式A；</li>
+                                      <li>設有電子醫療紀錄系統的私家醫院及某些醫療集團／診所可選用模式B；</li>
+                                      <li>個人執業的診所可選用模式C。</li>
+                                    </ul>
+                                    如選用模式A，有關的醫護機構的電子醫療紀錄系統經認證後，須透過數據專線或虛擬專用網絡，並透過預先登記的通訊閘，及利用醫健通認可的數碼證書進行認證，以連接至醫健通。醫健通會透過電子醫療紀錄系統作有效和可靠的登入管制。而模式A可確保醫健通與電子醫療紀錄系統無縫的接合，有關的使用者亦無須再另行登入。
+                                    <br><br>
+                                    如選用模式B，有關的電子醫療紀錄系統必須透過固定的互聯網規約地址或已登記的Encapsulated Linkage Security Application
+                                    （ELSA）保安組件，以連接醫健通。電子醫療紀錄系統和醫健通兩者都會進行使用者認證。由於使用者須透過第二重認證方可登入醫健通，故模式B在整合醫健通與電子醫療紀錄系統的接合屬一般程度。
+                                    <br><br>
+                                    如選用模式C，使用者的工作站必須透過固定的互聯網規約地址、ELSA保安組件或下載醫健通安全連線電子證書以連接醫健通。使用者認證程序只於醫健通進行。選用模式C的使用者須輸入使用者名稱和密碼，並採用自選的第二重認證方式（例如以短訊發送的一次性密碼）登入。在醫健通推行初期，大多數個人執業的診所可能沒有兼容的電子醫療紀錄系統可與醫健通平台連接，因此他們可採用模式C連接醫健通。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q98">
+                                    07. 醫護機構是否須定期對其電子醫療／電子病歷紀錄系統進行保安審計？
+                                  </button>
+                                </h2>
+                                <div id="q98" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    透過不同模式連接醫健通的醫護機構須遵從下述保安規定：
+                                    <ul>
+                                      <li>選用模式A連接系統的醫護機構須每年提交保安評估核對表，並每兩年提交保安風險評估審計報告；</li>
+                                      <li>選用模式B連接系統的醫護機構須每年提交保安評估核對表；以及</li>
+                                      <li>選用模式C連接系統的醫護機構須遵從《實務守則》的規定。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q99">
+                                    08. 每天都有病人到我們的診所求診，而我們每天都可能需要使用電腦系統處理事務。因此，我們擔心如果統籌處按需要或定期派員到診所進行保安審計，診所的運作可能會受影響。
+                                  </button>
+                                </h2>
+                                <div id="q99" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>《實務守則》及《電子健康系統登記條件》已明確規定，就任何連接到醫健通以進行資料互通的電腦系統進行保安審計乃一般規定。</li>
+                                      <li>統籌處會在有需要時（多數是在接獲投訴及進行調查的情況）進行這類審計工作。</li>
+                                      <li>電子健康紀錄專員會盡可能減少審計工作對醫護機構運作所造成的影響。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q100">
+                                    09. 我是否需要升級電腦才能在醫健通中查看放射圖像？
+                                  </button>
+                                </h2>
+                                <div id="q100" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    如果閣下的電腦已經滿足醫健通的最低硬件及軟件要求，查看放射圖像則不需要額外的更新。請注意，穩定的互聯網對於流暢地觀看圖像很重要，建議頻帶寬度至少為 50Mbps。
+                                  </div>
+                                </div>
+                              </div>
+
+                            </div>
+                            <!-- faq end -->
+
+<!-- faq: code of practice -->
+                            <div class="item_subtitle">資源 - 實務守則</div>
+                            <div class="accordion accordion-flush" id="faq1">
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q101">
+                                    01. 制定《使用電子健康紀錄作醫護服務用途的實務守則》（《實務守則》）的目的為何？
+                                  </button>
+                                </h2>
+                                <div id="q101" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>提供實用、技術性及運作方面的建議</li>
+                                      <li>建議應採取的措施，以保障電子健康系統（醫健通）的安全和資料私隱</li>
+                                      <li>說明使用醫健通的原則和最佳做法</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q102">
+                                    02. 《實務守則》的性質為何？
+                                  </button>
+                                </h2>
+                                <div id="q102" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    電子健康紀錄專員根據《電子健康系統條例》（第625章）發出的《實務守則》屬行政性質，並非附屬法例。
+                                    <br><br>
+                                    《實務守則》旨在協助醫健通參與者（包括醫護機構、獲授權人士和研究人員）了解就系統運作所訂立的規定，並提供實務指引和最佳做法的例子，說明如何安全和妥善地使用醫健通。其他國家如英國、澳洲和加拿大都有發出類似的《實務守則》。
+                                    <br><br>
+                                    雖然當局鼓勵有關人士遵守《實務守則》的規定，其他符合有關原則的合理做法（已於《實務守則》訂明的方式以外的做法）也是可以接受的。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q103">
+                                    03. 誰應閱讀《實務守則》？
+                                  </button>
+                                </h2>
+                                <div id="q103" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    於醫護機構內工作，而有意參與醫健通或使用電子健康紀錄的下列人員都應該閱讀《實務守則》：
+                                    <ul>
+                                      <li>管理人員</li>
+                                      <li>行政人員</li>
+                                      <li>技術人員</li>
+                                      <li>醫護專業人員</li>
+                                    </ul>
+                                    醫護機構的管理人員須了解醫護機構在機構層面的職能和責任，並須確保其員工及有關獲授權人士（包括行政、技術和醫護專業人員）遵守《實務守則》所載的各項規定。
+                                    <br><br>
+                                    《實務守則》也提議了一些最佳做法予醫護專業人員參考，讓他們了解如何透過醫健通取覽和互通病人的臨床紀錄。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q104">
+                                    04. 《實務守則》）是如何制訂的？
+                                  </button>
+                                </h2>
+                                <div id="q104" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>《實務守則》是由醫務衞生局轄下的電子健康紀錄統籌處（統籌處）制訂。</li>
+                                      <li>有關的參考資料如下：</li>
+                                      <ul>
+                                        <li>多項本地和海外規例</li>
+                                        <li>知名機構就電子健康紀錄發出的實務守則／指引</li>
+                                      </ul>
+                                      <li>在制訂《實務守則》時，統籌處已考慮到業界和醫護專業人員的自主權、文化和現行常規。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q105">
+                                    05. 《實務守則》經過了甚麼諮詢程序？
+                                  </button>
+                                </h2>
+                                <div id="q105" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>《實務守則》是由醫務衞生局轄下的電子健康紀錄統籌處制訂的。</li>
+                                      <li>在制訂《實務守則》期間，當局已徵詢各主要的持分者，包括醫院管理局、衞生署、私營醫療界別、律政司、個人資料私隱專員公署和各病人團體等的意見。</li>
+                                      <li>《實務守則》在獲得認許和核准前，初稿已於統籌處所成立的多個工作小組、專業團體和醫療機構間傳閱，以收集有關各方的意見。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q106">
+                                    06. 《電子健康系統條例》與《實務守則》有甚麼關係？
+                                  </button>
+                                </h2>
+                                <div id="q106" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>《實務守則》提供實用的建議，而《電子健康系統條例》則訂定了各項法律要求。</li>
+                                      <li>醫護機構及獲授權使用醫健通的人士，可採用其他做法及採取其他方式以符合有關規定。但如他們沒有採取任何做法或跟從有關建議，則有機會違反相關法例。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q107">
+                                    07. 《電子健康系統條例》與《實務守則》在遵守標準上有甚麼分別？
+                                  </button>
+                                </h2>
+                                <div id="q107" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>遵行《電子健康系統條例》是有關各方應履行的法律責任。</li>
+                                      <li>《實務守則》是一套從專業、操守及行政角度建議的最佳做法。</li>
+                                      <li>《實務守則》旨在協助有關人士理解和遵守《電子健康系統條例》的規定。而所有現行的相關條例和規例仍然適用。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q108">
+                                    08. 電子健康紀錄專員發出的《實務守則》、醫務委員會的專業守則，與個人資料私隱專員發出的實務守則有何不同？
+                                  </button>
+                                </h2>
+                                <div id="q108" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    1. 電子健康紀錄專員發出的《實務守則》：
+                                    <ul>
+                                      <li>電子健康紀錄專員根據《電子健康系統條例》發出的《實務守則》屬行政性質，並非附屬法例。</li>
+                                      <li>
+                                        《實務守則》協助醫健通參與者（包括醫護機構、醫療人員和技術人員等獲授權人士）了解有關規例的規定，並提供實務指引和最佳做法的建議，說明如何安全和妥善地使用系統。
+                                      </li>
+                                      <li>一如《電子健康系統條例》訂明，電子健康紀錄專員如合理地懷疑醫護機構違反《實務守則》，可暫時吊銷／取消該醫護機構的登記。但只違反《實務守則》本身並不構成罪行。
+                                      </li>
+                                    </ul>
+                                    2. 醫務委員會的專業守則：
+                                    <ul>
+                                      <li>醫務委員會發出的專業守則，乃作為醫生的專業道德操守指引。</li>
+                                      <li>專業守則並非法律文件，但可供醫務委員會在研訊時作為參考。</li>
+                                      <li>儘管違反專業守則本身並不構成罪行，但違反守則的醫生須接受醫務委員會的研訊，其專業註冊資格可能會被醫務委員會取消。</li>
+                                    </ul>
+                                    3. 個人資料私隱專員發出的實務守則：
+                                    <ul>
+                                      <li>一如《私隱條例》所載，當局可公布實務守則，就《私隱條例》的任何規定提供指引。</li>
+                                      <li>《私隱條例》第13條訂明，資料使用者如違反實務守則，會被視作違反《私隱條例》下任何法律程序下資料使用者的責任。</li>
+                                      <li>
+                                        如有關人士違反了相關的實務守則，而該條文與《私隱條例》某項條文是相關的，而有關人士並沒有透過其他途徑以遵行該有關《私隱條例》條文，則可被視作違反有關《私隱條例》。
+                                      </li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q109">
+                                    09. 醫護專業發出的專業守則／實務守則，與當局就醫健通發出的《實務守則》有何分別？
+                                  </button>
+                                </h2>
+                                <div id="q109" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>《實務守則》是由電子健康紀錄專員發出的行政文件，供參加醫健通的醫護機構轄下的醫護人員參考，以了解如何恰當使用醫健通。</li>
+                                      <li>任何由各醫療專業委員會和理事會所發出的專業守則／實務守則一律適用於所有情況。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q110">
+                                    10. 不遵守《實務守則》會有甚麼後果？
+                                  </button>
+                                </h2>
+                                <div id="q110" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>《實務守則》屬行政性質，不具法律約束力。不遵守《實務守則》並不構成在《電子健康系統條例》下之罪行。</li>
+                                      <li>若有關人士違反了《實務守則》的規定，根據有關事實及行為，電子健康紀錄專員有權對有關人士採取紀律處分，包括暫時吊銷和取消醫護機構在醫健通的登記。</li>
+                                      <li>任何人士如不履行一般要求，例如不遵從某些電腦保安建議，則該人士或須承擔風險，及或會被要求採取相應的措施和修正。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q111">
+                                    11. 最新版本的《實務守則》可在哪裏找到？
+                                  </button>
+                                </h2>
+                                <div id="q111" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>統籌處會不時更新《實務守則》，供市民查閱。</li>
+                                      <li>最新版本的《實務守則》載於醫健通網站。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                            </div>
+                            <!-- faq end -->
+
+<!-- faq: patient consent -->
+                            <div class="item_subtitle">為病人提供支援 - 取得病人的互通同意</div>
+                            <div class="accordion accordion-flush" id="faq1">
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q112">
+                                    01. 若我要取覽病人受特殊限制的電子健康紀錄，我應該怎麼辦？當我取覽這些紀錄，病人會收到通知嗎？
+                                  </button>
+                                </h2>
+                                <div id="q112" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    如病人為16歲或以上並有能力給予同意的人士，你應該
+                                    <ul>
+                                      <li>向病人解釋取覽的原因及取得他/她的額外同意<sup>1</sup>，方可取覽有關紀錄；</li>
+                                      <li>請病人將他/她的香港智能身份證插入讀卡器，或輸入由系統發出予病人的一次性有效密碼以授權取覽<sup>1</sup>；</li>
+                                      <li>於系統選擇你欲取覽的資料範疇和輸入取覽原因。</li>
+                                    </ul>
+                                    如病人為16歲以下，或是16歲或以上但無能力給予同意的人士，你應該
+                                    <ul>
+                                      <li>向病人的代決人解釋取覽的原因及取得代決人的額外同意<sup>1</sup>;</li>
+                                      <li>輸入由系統發出予代決人的一次性有效密碼以授權取覽<sup>1</sup>；</li>
+                                      <li>於系統選擇你欲取覽的資料範疇和輸入取覽原因。</li>
+                                    </ul>
+                                    當病人的電子健康紀錄被取覽後，病人或他/她的代決人會透過已選擇的通訊方式收到通知。如屬受特殊限制的資料由社區執業的醫護專業人員所取覽，病人或他/她的代決人會透過已選擇的通訊方式收到一個額外的通知。
+                                    <br>
+                                    <div class="footnote">
+                                      <sup>1</sup>只適用於社區執業的醫護專業人員的取覽
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q113">
+                                    02. 我可如何培訓診所的員工，令他們可以更順利進行「核實病人身份」及「提供互通同意」等相關程序，以及向病人更清楚解釋甚麼是互通同意？
+                                  </button>
+                                </h2>
+                                <div id="q113" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    醫護機構的醫健通用户可登入系統閱覽有關醫健通的主要功能的培訓資料，例如：如何核實病人身份及提供互通同意。
+                                  </div>
+                                </div>
+                              </div>
+
+                            </div>
+                            <!-- faq end -->
+
+<!-- faq: patient records -->
+                            <div class="item_subtitle">為病人提供支援 - 互通及取覽電子健康紀錄</div>
+                            <div class="accordion accordion-flush" id="faq1">
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q114">
+                                    01. 在照顧病人時，如果我沒有注意到醫健通中的某些相關資料，我須承擔甚麼法律責任？
+                                  </button>
+                                </h2>
+                                <div id="q114" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>醫健通旨在提供多一個平台，讓醫護機構和醫護專業人員互通病人的資料，這與閱讀由其他機構或病人提供的手寫醫療紀錄的法律責任沒有分別。</li>
+                                      <li>根據《實務守則》（第3.3條），醫護專業人員應行使專業判斷來詮釋醫健通內的資料，並考慮取覽哪些資料作參考之用。</li>
+                                      <li>有關判斷應就每個個案的不同情況作出，並需根據提供予有關病人的護理而定。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q115">
+                                    02. 我沒有時間閱覽每名病人所有的電子健康紀錄。我可否拒絕病人向我提出取覽其電子健康紀錄的要求？
+                                  </button>
+                                </h2>
+                                <div id="q115" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>醫護專業人員有責任作出專業判斷，評估是否應該透過醫健通取覽病人的資料及（如有需要）需查閱多少相關的資料。</li>
+                                      <li>醫護專業人員應根據每個個案的個別情況作出判斷。</li>
+                                      <li>電子健康紀錄只能作參考用途。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q116">
+                                    03. 病人的紀錄載有一些「機密」或「敏感」資料，他們未必想把這些資料存放至醫健通。我可否剔除這些資料不存放至醫健通？
+                                  </button>
+                                </h2>
+                                <div id="q116" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>
+                                        現時被存放到醫健通的可互通範圍內的資料，是經過諮詢有關專業的代表和持份者後所訂定的。為確保醫療質素及病人安全，任何屬於可互通範圍內、並備妥可供隨時查閱及符合有關標準規定的資料，都應存放至醫健通內。
+                                      </li>
+                                      <li>目前，醫健通未能根據病人要求，篩選其存放至系統的資料。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q117">
+                                    04. 我擔心病人的健康紀錄會給許多不懂醫療護理的人查閱，而這些人則會質疑我對病人的診治。這如何解決？
+                                  </button>
+                                </h2>
+                                <div id="q117" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>取覽醫健通是有嚴格的管制。</li>
+                                      <li>只有取得病人互通同意的獲授權醫護專業人員，方可取覽有關病人於醫健通內的資料。</li>
+                                      <li>獲授權醫護專業人員只可在符合「病人正接受其護理」及「有需要知道」的原則下取覽有關病人的資料，以便向病人提供直接的護理服務。</li>
+                                      <li>
+                                        由電子健康紀錄專員發出的《實務守則》訂明「醫護專業人員必須審慎及盡力，向病人及／或其監護人或親屬解釋透過電子健康紀錄取覽有關資料內容的原因。醫護專業人員不得利用此等資料，以任何方式質疑或批評其他醫護專業人員及／或醫護機構，以貶低或詆毀他們的專業技能、知識水平、服務或資歷」。而香港各醫護專業管理局及委員會發出的實務和專業守則，亦有強調同樣的精神。
+                                      </li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q117">
+                                    05. 我擔心病人可能會要求我查閱他們的電子健康紀錄，然後質疑其他醫護專業人員所提供的服務。我應如何回應？
+                                  </button>
+                                </h2>
+                                <div id="q117" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>閣下應向病人解釋，醫健通旨在輔助醫護專業人員為病人提供直接的護理服務，而非用作收集資料以質疑或評論其他醫護專業人員提供的服務。</li>
+                                      <li>
+                                        根據《實務守則》（第3.4條），及業界的專業守則和醫學操守，利用由醫健通取得的資料，作為質疑或批評其他醫護專業人員及／或醫護機構，以貶低或詆毀其專業技能、知識水平、服務或資歷是不恰當的行為。
+                                      </li>
+                                      <li>然而，假如對某同僚的專業操守或能力有所懷疑，則醫護專業人員不會被禁止對該同僚作出公允及誠實的評論。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q118">
+                                    06. 如發現病人的電子健康紀錄出錯，我應怎麼辦？
+                                  </button>
+                                </h2>
+                                <div id="q118" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>如閣下發現病人的電子健康紀錄出錯，而有關資料並非由閣下提供，閣下應向該病人說明，並請他／她聯絡把有關資料存放到醫健通的醫護機構。</li>
+                                      <li>如閣下發現病人的電子健康紀錄出錯，而有關資料是由閣下向醫健通提供的，閣下應立刻聯絡申請及諮詢中心作出處理。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q119">
+                                    07. 當我由我的電子醫療紀錄系統存放我的病人紀錄至醫健通後，政府能否閱覽我所有病人的臨床紀錄？
+                                  </button>
+                                </h2>
+                                <div id="q119" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>不能。只有取得病人同意的醫護專業人員，方可查閱電子健康紀錄作醫護用途。</li>
+                                      <li>政府及統籌處只是醫健通平台的擁有者，除非因調查、法律程序或相關事宜的特殊情況，否則他們不會查閱病人的紀錄。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q120">
+                                    08. 病人可否取覽醫健通內的資料？我擔心缺乏醫學知識的病人，會曲解醫健通內的健康資料。
+                                  </button>
+                                </h2>
+                                <div id="q120" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>
+                                        除專業醫護人員可取覽醫健通內的資料外，病人亦可以透過醫健通流動應用程式，取覽其於醫健通內的部份健康紀錄，例如藥物紀錄、預約紀錄、敏感及疫苗紀錄。如欲了解更多有關醫健通流動應用程式的資訊，請瀏覽以下連結（app.ehealth.gov.hk）。
+                                      </li>
+                                      <li>
+                                        根據《個人資料（私隱）條例》（第486章）（《私隱條例》），病人（資料當事人或代表他／她的相關人士）可透過提出查閱資料要求，以取得他們載於醫健通內的個人資料的副本。
+                                      </li>
+                                      <li>病人應尋求醫學意見以解讀有關他／她的健康資料。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q121">
+                                    09. 我擔心如果病人可以取覽醫健通內的資料，他們會利用有關資料向相關醫護機構/ 醫護專業人員提出法律訴訟。
+                                  </button>
+                                </h2>
+                                <div id="q121" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>
+                                        根據《私隱條例》，病人（資料當事人或代表他／她的相關人士）可透過提出查閱資料要求，以取得他們載於醫健通內的個人資料的副本。此原則同樣也適用於病人保存於任何醫護機構處的電子或非電子健康紀錄。
+                                      </li>
+                                      <li>醫健通內只儲存了那些具標準化格式及屬於可互通資料範圍內的紀錄。</li>
+                                      <li>一般情況下，如有法律訴訟，有關醫護機構會被要求透過符合《私隱條例》資料查閱的正式程序，向有關方面提交詳細的資料。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q122">
+                                    10. 如果病人要求我取覽並向他解釋其電子健康紀錄，我可以向他收取費用嗎？
+                                  </button>
+                                </h2>
+                                <div id="q122" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>醫護專業人員應根據其專業判斷為病人進行臨床評估，以及決定所需參考的資料（包括病人的病歷及健康資料）。</li>
+                                      <li>
+                                        醫護機構及病人，參加及使用醫健通，均屬自願和免費的。政府及醫院管理局並無向醫護機構收費，《電子健康系統條例》亦無訂明條文規定醫護機構應否就提供醫護服務而取覽病人電子健康紀錄時收費。
+                                      </li>
+                                      <li>
+                                        我們注意到，規管醫護專業人員的組織或委員會，均有發出專業守則以供相關的人員遵守及參考。例如，據我們了解，就醫生的收費而言，香港醫務委員會（醫委會）發出的「香港註冊醫生專業守則」，訂明醫生必須因應病人的要求向其透露診金的數目，以及醫生不得定價過高或收取過高酬勞等。在決定醫生的收費是否過高時，據我們了解，醫委會會考慮有關服務的難度、成本和特殊情況，以及所需的時間、技巧和經驗，以及同類服務在香港一般的收費等。
+                                      </li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q123">
+                                    11. 何謂及早將電子醫療紀錄系統內的有關資料，存放至醫健通？
+                                  </button>
+                                </h2>
+                                <div id="q123" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>一般而言，醫護機構在每次診症後，須於合理時間內儘快把其醫療紀錄系統內的健康資料存放至醫健通。</li>
+                                      <li>
+                                        把資料存放至醫健通所需的時間，會因應情況及基於合理的臨床原因（例如品質檢定、整理病人紀錄時須獲病人授權處理某些報告和程序）及其他技術原因（例如資料整合、檢索、檢查和封存等）而各有不同。
+                                      </li>
+                                      <li>各醫護機構可與電子健康紀錄申請及諮詢中心（熱線：(852) 3467 6230）商討及界定其資料存放時限。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q124">
+                                    12. 如我以醫護機構／醫護專業人員的身份，參加了醫健通，是否一定要存放資料？如我不存放資料，將有何後果？
+                                  </button>
+                                </h2>
+                                <div id="q124" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>有關互通資料的要求已列明於電子健康系統登記條件內。</li>
+                                      <li>多數醫護機構會在醫健通推出後繼續維持其電子醫療病歷系統。並非所有由他們保存的醫療紀錄會被存放及互通至醫健通，只有屬於可互通範圍內的資料才可經醫健通作互通。
+                                      </li>
+                                      <li>
+                                        如病人的紀錄未可透過電子方式互通，則醫護機構無須為互通紀錄負上責任。但已登記的醫護機構，如其電子醫療紀錄系統已具備存放資料至醫健通的功能，則應按與電子健康紀錄專員商定好了的時間表，存放所有在可互通範圍內的資料。
+                                      </li>
+                                      <li>
+                                        為進一步推動私營醫療界別的健康紀錄互通，政府推出了「醫健通+連通支援計劃」（「支援計劃」），鼓勵私營醫護機構採用經認證已連通醫健通的電子醫療紀錄系統，並存入電子健康紀錄至醫健通，便利市民查閲、管理及使用於醫療護理流程。
+                                      </li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q125">
+                                    13. 病人會否知道醫護機構存放其電子醫療紀錄系統中哪些資料到醫健通？
+                                  </button>
+                                </h2>
+                                <div id="q125" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    為增加透明度及以示對病人權益的尊重，各醫護機構可存放至醫健通的資料範圍，會載於醫健通網站。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q126">
+                                    14. 我是否可隨時取覽病人的資料？病人的哪些資料可供取覽？
+                                  </button>
+                                </h2>
+                                <div id="q126" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>閣下只可在該病人正接受閣下護理時查閱該病人的資料。</li>
+                                      <li>閣下應按每個個案的個別情況衡量是否有需要去取覽有關病人的資料。</li>
+                                      <li>閣下應留意每當病人的健康紀錄被取覽，該病人都會收到有關的通知。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q127">
+                                    15. 在緊急情況下，而病人又失去了意識，我是否可在未取得病人的互通同意下取覽該病人的電子健康紀錄？
+                                  </button>
+                                </h2>
+                                <div id="q127" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>於《電子健康系統條例》下醫護機構可為進行緊急拯救行動或提供緊急救助服務 ( 或在與進行該等行動或提供該等服務相關的情況下
+                                        )，使用電子健康紀錄所載的資料及資訊。</li>
+                                      <li>
+                                        只有當病人無能力向醫護機構給予互通同意（例如昏迷），同時因不能取覽其電子健康紀錄可能會導致下列情況下，則醫護機構可要求取覽其電子健康紀錄，以協助有關的緊急護理：
+                                      </li>
+                                      <ul>
+                                        <li>引致病人身體或精神健康受到嚴重損害；</li>
+                                        <li>引致其他人的身體或精神健康受到嚴重損害；或</li>
+                                        <li>損害進行緊急拯救行動或提供緊急救助服務。</li>
+                                      </ul>
+                                      <li>所有取覽和使用醫健通內載的電子健康紀錄的活動（包括緊急查閱紀錄），都必須在獲得適當授權下進行。而所有活動都會被記錄，並可作審核之用。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q128">
+                                    16. 我可以在病人入院、應診前，或已出院的情況下，使用病人的資料作入院或應診前的準備及出院後的護理嗎？
+                                  </button>
+                                </h2>
+                                <div id="q128" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>於病人接受護理前（如應診或入院前），取覽其電子健康紀錄是可以接受的，但閣下必須謹慎處理。閣下應預先通知有關病人（如在病人作預約時），閣下會取覽他／她的資料。
+                                      </li>
+                                      <li>於病人接受護理或出院後，取覽其電子健康紀錄並作出標示是可以接受的。但閣下應預先通知有關病人，閣下會取覽他／她的資料。</li>
+                                      <li>醫護專業人員要注意的是，每當病人的電子健康紀錄被取覽，該病人都會收到有關的通知。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q129">
+                                    17. 我可以利用病人的資料撰寫醫療報告嗎？
+                                  </button>
+                                </h2>
+                                <div id="q129" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>一般而言，閣下應根據你自己的臨床紀錄來撰寫病人的醫療報告。醫健通的資料只應用作參考用途。如病人的醫療報告內包括任何取自醫健通的資料，便應明確註明。</li>
+                                      <li>電子健康紀錄只用作參考用途，閣下如要使用醫健通的資料作此類用途，則應謹慎處理。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q130">
+                                    18. 我可以利用病人的資料處理有關病人的投訴嗎？
+                                  </button>
+                                </h2>
+                                <div id="q130" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    如要利用病人的電子健康紀錄處理投訴，應格外小心處理。在處理投訴的過程中，利用或向第三者透露病人的電子健康紀錄內的任何資料之前，應額外徵求有關病人或他／她的代決人的同意。閣下亦要注意，每當病人的電子健康紀錄被取覽，該病人或他／她的代決人都會收到有關的通知。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q131">
+                                    19. 我應否只單憑參考病人電子健康紀錄所載的資料而質疑其他醫護專業人員提供的治療？
+                                  </button>
+                                </h2>
+                                <div id="q131" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    不應該。根據《實務守則》（第3.4條），及業界的專業守則和醫學操守，醫護專業人員不得利用醫健通內的資料，以任何方式質疑或批評其他醫護專業人員及／或醫護機構，以貶低或詆毀其專業技能、知識水平、服務或資歷。但是，如閣下懷疑有關病人於醫健通內的資料不正確，閣下應建議病人與向醫健通提供有關資料的醫護機構作出澄清。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q132">
+                                    20. 如果病人要求我取覽他們的電子健康紀錄，然後替他們列印或下載當中所有資料，我該怎麼辦？
+                                  </button>
+                                </h2>
+                                <div id="q132" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    閣下應該告知病人，他們可根據《私隱條例》向申請及諮詢中心提出查閱資料要求，以取得其儲存在醫健通內的健康資料。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q133">
+                                    21. 如果病人的親屬／朋友／僱主要求我查閱該病人的電子健康紀錄，我該怎麼辦？
+                                  </button>
+                                </h2>
+                                <div id="q133" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>醫護專業人員必須確保所有取覽病人電子健康紀錄的活動，都符合「有需要知道」及「病人正接受其護理」的原則。</li>
+                                      <li>此外，根據《私隱條例》，閣下不能在未取得病人同意下向第三方披露任何資料。故此，在向第三方披露任何從醫健通取得的臨床資料前，必須事前取得有關病人的明確的同意。
+                                      </li>
+                                      <li>醫護專業人員必須向要求取覽資料者解釋，《電子健康系統條例》訂明只容許取覽病人的電子健康紀錄作核准用途。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q134">
+                                    22. 我可否把病人親屬的資料載於我的紀錄內？如果把有關紀錄存放到醫健通，並向病人或查閱資料要求報告內的其他人士披露，會否被視為違反《私隱條例》的規定？
+                                  </button>
+                                </h2>
+                                <div id="q134" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>《私隱條例》規定，應以合理及不超乎適度的形式收集病人資料以作紀錄。</li>
+                                      <li>病人紀錄內有關其他人士的個人資料，應以合理審慎的方式處理。</li>
+                                      <li>醫護專業人員有責任判斷於病人的紀錄內應記載多少其他人士的資訊，而且要盡可能徵得有關人士的同意。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q135">
+                                    23. 我可否列印醫健通內的資料，或從醫健通直接把資料儲存於自己的臨床紀錄內？
+                                  </button>
+                                </h2>
+                                <div id="q135" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>閣下將有關病人於醫健通內的資料，複製到其臨床紀錄時，應清楚標示有關資料的來源及取覽的日期／時間。</li>
+                                      <li>閣下亦應留意列印出來的資料可能已過時和並不全面的。</li>
+                                      <li>根據《實務守則》（第2.5條），閣下須確保把從醫健通列印出來的病人電子健康紀錄，妥為存檔和保管。閣下亦須遵守所屬醫療機構的相關紀錄管理政策。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q136">
+                                    24. 如病人提出改正資料要求，以更改醫健通中我們所提供有關他／她的資料，我們會否收到通知？
+                                  </button>
+                                </h2>
+                                <div id="q136" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    申請及諮詢中心會將提出改正資料要求的病人（根據《私隱條例》），轉介至向醫健通提供有關資料的醫護機構，作進一步的查核和決定。
+                                  </div>
+                                </div>
+                              </div>
+
+                            </div>
+                            <!-- faq end -->
+
+<!-- faq: view eHealth -->
+                            <div class="item_subtitle">技術支援 - 取覽醫健通</div>
+                            <div class="accordion accordion-flush" id="faq1">
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q137">
+                                    01. 甚麼是ELSA？
+                                  </button>
+                                </h2>
+                                <div id="q137" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    ELSA (Encapsulated Linkage Security
+                                    Application)電子健康紀錄通訊組件，讓閣下可以安全地連接閣下的電腦和「醫健通」。及讓閣下單點登錄進入「醫健通」。這個軟件是免費提供給「醫健通」的醫護機構。但安裝前須閱讀及同意ELSA的使用條款。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q138">
+                                    02. 甚麼是eSC？
+                                  </button>
+                                </h2>
+                                <div id="q138" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    eSC (eHealth Secure Connect)
+                                    電子健康紀錄安全連接電子證書，讓閣下可以安全地連接閣下的電腦和「醫健通」。這個電子證書是免費提供給「醫健通」的醫護提供者。但安裝前須閱讀及同意eSC的使用條款。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q139">
+                                    03. 我如何連接至「醫健通」？
+                                  </button>
+                                </h2>
+                                <div id="q139" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    如果閣下在私家診所工作，閣下可以透過「醫健通」提供的"ELSA" 軟件或"eSC"
+                                    電子證書或其他「醫健通」認可的電子病歷紀錄系統連接至「醫健通」。如果閣下的醫療機構有資訊科技人員，閣下可向他們查詢如何連接至「醫健通」。請聯絡電子健康紀錄申請及諮詢中心尋求進一步的協助。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q140">
+                                    04. 可以使用甚麼操作系統和瀏覽器版本？
+                                  </button>
+                                </h2>
+                                <div id="q140" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    「醫健通」已通過以下常用操作系統及瀏覽器的測試，這並不表示「醫健通」不能在其它組合的環境中使用，只是我們沒有在那些組合的環境中進行全面的測試，系統可能出現一些不符合我們所預期的表現，例如屏幕顯示可能會移位，系統表現可能會不暢順。
+                                    <br><br>
+                                    操作系統
+                                    <ul>
+                                      <li>微軟視窗 11（23H2及24H2版本）</li>
+                                      <li>MacOS 26 Tahoe</li>
+                                    </ul>
+                                    瀏覽器
+                                    <ul>
+                                      <li>微軟 Edge</li>
+                                      <li>Safari 18</li>
+                                      <li>Google（谷歌）Chrome</li>
+                                    </ul>
+                                    Java Runtime Environment (JRE)（只適用於使用ELSA）
+                                    <ul>
+                                      <li>Oracle JRE 8，8u411或以下（Mode C4.0）</li>
+                                      <li>OpenJDK 11 及 17（Mode B2.0, C4.0）</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q141">
+                                    05. 假如我的電腦不符合最低硬件要求會怎樣？
+                                  </button>
+                                </h2>
+                                <div id="q141" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    「醫健通」並不需要高階的硬件資源，而且能夠在較低階的電腦上運行。然而，假如閣下的電腦不符合最低硬件要求，在使用「醫健通」時，閣下可能會遇到系統不暢順的情況，更可能需要關閉其他應用程式。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q142">
+                                    06. 假如我的電腦不符合軟件要求會怎樣？
+                                  </button>
+                                </h2>
+                                <div id="q142" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    在大部份環境下，「醫健通」均可運行，但閣下可能會發現一些屏幕顯示移位，一些按鈕不能被點擊，或者系統不暢順等情況。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q143">
+                                    07. 可以使用微軟視窗10（或之前版本）及／或微軟INTERNET EXPLORER 11（或之前版本）嗎？
+                                  </button>
+                                </h2>
+                                <div id="q143" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    微軟已終止對相關產品的支援。換言之，微軟不會再為該產品公開發放安全更新（如需進一步資料，請參閱微軟的官方網站）。因此，閣下的電腦可能會遭到電腦病毒、間諜軟件和其他惡意軟件的入侵。此外，從系統安全性的角度來看，它們並不是「醫健通」官方支援的平台（請參考問題1有關支援的平台），我們建議閣下將電腦升級至受支援的操作系統平台，以保護閣下電腦內的寶貴資料。
+                                    <br><br>
+                                    操作系統（不支援）
+                                    <ul>
+                                      <li>微軟視窗10</li>
+                                      <li>微軟視窗8.1</li>
+                                      <li>微軟視窗8</li>
+                                      <li>微軟視窗7</li>
+                                      <li>微軟視窗Vista</li>
+                                      <li>微軟視窗XP</li>
+                                    </ul>
+                                    瀏覽器（不支援）
+                                    <ul>
+                                      <li>微軟Internet Explorer 11</li>
+                                      <li>微軟Internet Explorer 10</li>
+                                      <li>微軟Internet Explorer 9</li>
+                                      <li>微軟Internet Explorer 8</li>
+                                      <li>微軟Internet Explorer 8以下的版本</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q144">
+                                    08. 可以使用哪一個版本的MacOS和Safari？
+                                  </button>
+                                </h2>
+                                <div id="q144" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    「醫健通」已經在MacOS 26 Tahoe配合Safari 18的環境下測試及運作。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q145">
+                                    09. 圖像顯示器能支持多個螢幕顯示嗎？
+                                  </button>
+                                </h2>
+                                <div id="q145" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    是，圖像顯示器支持多個螢幕顯示。用戶可以移動彈出圖像顯示器方便查看圖像，例如一個螢幕是電子健康紀錄取覽器，另一個螢幕是圖像顯示器。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q146">
+                                    10. 甚麽是「醫承通」？ 如何申請安裝？
+                                  </button>
+                                </h2>
+                                <div id="q146" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    為了促進業界電腦化和推動中醫藥資料在醫健通互通，政府推出一站式的臨床醫療管理系統「醫承通」，以協助和支援中醫診所的日常行政及運作，並連接醫健通。
+                                    <br><br>
+                                    欲使用「醫承通」的醫護機構可向醫承通項目團隊查詢有關行政及技術安排的資料（電郵：ec-connect@ehealth.gov.hk）。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q147">
+                                    11. 使用「醫承通」有甚麼系統要求？可以使用甚麼操作系統和瀏覽器版本？
+                                  </button>
+                                </h2>
+                                <div id="q147" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    安裝「醫承通」的資訊科技要求已詳列於此文件。
+                                  </div>
+                                </div>
+                              </div>
+
+                            </div>
+                            <!-- faq end -->
+
+<!-- faq: view eHealth -->
+                            <div class="item_subtitle">技術支援 - 取覽醫健通</div>
+                            <div class="accordion accordion-flush" id="faq1">
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q148">
+                                    01. 密碼格式有何要求？
+                                  </button>
+                                </h2>
+                                <div id="q148" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    第一密碼
+                                    <ul>
+                                      <li>密碼必須由8至18位字元組成</li>
+                                      <li>不可重複使用前6次的密碼</li>
+                                      <li>最小包含以下四類字元的其中三類：</li>
+                                      <ul>
+                                        <li>大寫英文字母（A至Z）</li>
+                                        <li>小寫英文字母（a至z）</li>
+                                        <li>數字（0至9）</li>
+                                        <li>符號（ ^,()=&" ><| 除外）</li>
+                                      </ul>
+                                    </ul>
+                                    第二密碼
+                                    <ul>
+                                      <li>英文字母和數字（即英文字母（A至Z，a至z）及／或數字（0至9）</li>
+                                      <li>長度由8至20位字元組成</li>
+                                      <li>不可包含個人英文姓氏或名字</li>
+                                      <li>不可包含英文字「password」</li>
+                                      <li>不可包含登入名稱及第一密碼</li>
+                                      <li>不可包含同一字元3次或以上（如aaaaa, 888）</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                            </div>
+                            <!-- faq end -->
+
+<!-- faq: card reader -->
+                            <div class="item_subtitle">技術支援 - 香港身份證讀卡器</div>
+                            <div class="accordion accordion-flush" id="faq1">
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q149">
+                                    01. 何時及為甚麼需要使用JAVA？
+                                  </button>
+                                </h2>
+                                <div id="q149" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    需使用Java軟件來啟動"ELSA"軟件連接至「互通系統」。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q150">
+                                    02. 我的電腦已安裝微軟視窗11版本，如何檢查電腦上的JAVA版本？
+                                  </button>
+                                </h2>
+                                <div id="q150" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>按 [開始] 鍵，開啟 [控制台]。</li>
+                                      <li>選擇 [程式集]。</li>
+                                      <img style="height: 400px; width: 400px;" src="../img/faq_icon2.jpg">
+                                      <li>選擇 [Java]。</li>
+                                      <img style="height: 400px; width: 400px;" src="../img/faq_icon2.jpg">
+                                      <li>按「關於」。</li>
+                                      <img style="height: 400px; width: 400px;" src="../img/faq_icon2.jpg">
+                                      <li>顯示Java 版本資訊。</li>
+                                      <img style="height: 400px; width: 400px;" src="../img/faq_icon2.jpg">
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q151">
+                                    03. 我的電腦已安裝蘋果操作系統，如何檢查電腦上的JAVA版本？
+                                  </button>
+                                </h2>
+                                <div id="q151" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>按一下 [Mac] 按鈕，然後按 [系統偏好設定]。</li>
+                                      <li>選擇 [Java]。</li>
+                                      <img style="height: 400px; width: 400px;" src="../img/faq_icon3.jpg">
+                                      <li>按 [關於]。</li>
+                                      <img style="height: 400px; width: 400px;" src="../img/faq_icon3.jpg">
+                                      <li>顯示Java 版本資訊</li>
+                                      <img style="height: 400px; width: 400px;" src="../img/faq_icon3.jpg">
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                            </div>
+                            <!-- faq end -->
+
+<!-- faq: printing -->
+                            <div class="item_subtitle">技術支援 - 關於列印</div>
+                            <div class="accordion accordion-flush" id="faq1">
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q152">
+                                    01. 是否須要安裝JAVA才能列印？
+                                  </button>
+                                </h2>
+                                <div id="q152" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    從2016年6月23日開始，列印是不須安裝Java軟件。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q153">
+                                    02. 列印只有一頁的文件時為何會列印在兩張紙上？
+                                  </button>
+                                </h2>
+                                <div id="q153" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    「醫健通」的所有列印資料尺寸皆為A4。若閣下的印表機設定了其他紙張尺寸，列印資料便可能不符合頁面設計。閣下可以根據下列步驟設定閣下的預設紙張大小為A4。
+                                    <ul>
+                                      <li>按<開始>鍵，然後按<裝置和印表機>。</li>
+                                      <img style="height: 400px; width: 400px;" src="../img/faq_icon4.jpg">
+                                      <li>在預設的印表機的圖示（旁邊有綠色勾號的那一個）按一下滑鼠的右鍵，選擇<列印喜好設定>。</li>
+                                      <img style="height: 400px; width: 400px;" src="../img/faq_icon4.jpg">
+                                      <li>把紙張尺寸設定為<A4>然後按<套用>。請留意<列印喜好設定>內的選項版面會根據印表機型號和驅動程式而有所不同。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q154">
+                                    03. 為何頁首和頁尾會和列印資料的內容重疊？
+                                  </button>
+                                </h2>
+                                <div id="q154" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    有些瀏覽器會預設列印頁首和頁尾，它們有可能和列印資料的內容重曡。
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q155">
+                                    04. 列印只有一頁的文件時為何會列印到兩張紙上？
+                                  </button>
+                                </h2>
+                                <div id="q155" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    「醫健通」的所有列印資料尺寸皆為A4。若閣下的印表機設定了其他紙張尺寸，列印資料便可能不符合頁面設計。閣下可以根據下列步驟設定閣下的預設紙張大小為A4。
+                                    <ul>
+                                      <li>按一下<Mac>按鈕，然後按<系統偏好設定>。</li>
+                                      <img style="height: 400px; width: 400px;" src="../img/faq_icon5.jpg">
+                                      <li>在<系統偏好設定>內，按<印表機與掃描器>。</li>
+                                      <img style="height: 400px; width: 400px;" src="../img/faq_icon5.jpg">
+                                      <li>在<印表機與掃描器>內，按<預設紙張大小>然後選擇<A4>。按左上角的紅色圓形按鈕離開。</li>
+                                      <img style="height: 400px; width: 400px;" src="../img/faq_icon5.jpg">
+                                      <li>關閉並重新打開所有瀏覽器。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q156">
+                                    05. 如何在SAFARI瀏覽器上移除列印資料的標頭和註腳？
+                                  </button>
+                                </h2>
+                                <div id="q156" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>點擊<檔案>，然後<打印...>菜單。</li>
+                                      <img style="height: 400px; width: 400px;" src="../img/faq_icon6.jpg">
+                                      <li>取消選擇<列印標頭和註腳>然後點擊<取消>。</li>
+                                      <img style="height: 400px; width: 400px;" src="../img/faq_icon6.jpg">
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                            </div>
+                            <!-- faq end -->
+
+<!-- faq: accounts -->
+                            <div class="item_subtitle">支援 - 帳戶管理</div>
+                            <div class="accordion accordion-flush" id="faq1">
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q157">
+                                    01. 我的診所／醫院負責文書（或護理）的同事，習慣與醫生共用其臨床系統的使用者帳戶，以取覽及打印病人的資料。我想知道他們可否共用使者帳戶以取覽醫健通內的資料？
+                                  </button>
+                                </h2>
+                                <div id="q157" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    <ul>
+                                      <li>醫健通的使用者帳戶是以個人用戶為單位的。</li>
+                                      <li>基於系統的安全性及私隱等原因，共享使用者帳戶是不被允許的。</li>
+                                      <li>醫健通每次的取覽都會被紀錄，並會接受審核。而病人亦會收到有關其紀錄被取覽的通知。</li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                  <button class="accordion-button button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#q158">
+                                    02. 假如我遺失了醫健通的保安編碼器，應該怎麼辦？
+                                  </button>
+                                </h2>
+                                <div id="q158" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                  <div class="accordion-body body">
+                                    閣下應該即時向所任職的醫護機構，或透過電子健康紀錄申請及諮詢中心的醫護人員查詢熱線(852) 3467 6230報失。（選擇語言後，請按「2」 -
+                                    管理電子健康紀錄戶口，然後輸入閣下的香港身份證號碼以核實身份，然後按「3」 - 報失保安編碼器。）
+                                    <br><br>
+                                    當完成報失程序後，該保安編碼器將不能被任何人使用。請閣下聯絡所屬醫護機構的帳戶管理人員為閣下的第二重認證方式更改為一次性密碼，並為閣下解鎖帳戶。
+                                  </div>
+                                </div>
+                              </div>
+
+                            </div>
+                            <!-- faq end -->
+
+                          </div>
+
+                        </div>
+
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- side menu -->
+      <div class="col-12 col-lg-4">
+        <div class="right_menu">
+          <div class="right_title">常見問題</div>
+          <ul>
+            <li><a href="#simple" class="active">甚麼是醫健通？</a></li>
+            <li><a href="#family" class="active">你和家人</a></li>
+            <li><a href="#apps" class="active">醫健通流動應用程式</a></li>
+            <li><a href="#pro" class="active">eHealth Pro</a></li>
+            <li><a href="#doctor" class="active">醫護機構和專業人員</a></li>
+          </ul>
+        </div>
+        <img src="../img/faq_icon7.jpg" style="height: 300px; width: 300px; object-fit: cover;">
+      </div>
+      <!-- side menu end -->
+    </div>
+  <!-- main end -->
+  </main>
+
+
+
+<!-- back to top -->
+ <a href="#" class="d-inline-flex flex-column align-items-center gap-2
+                   text-decoration-none position-fixed bottom-0 end-0 m-4">
+
+      <span class="btn btn-primary rounded-circle shadow
+               d-flex align-items-center justify-content-center" style="width: 56px; height: 56px;">
+        <span class="fs-4"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+            class="bi bi-arrow-bar-up" viewBox="0 0 16 16">
+            <path fill-rule="evenodd"
+              d="M8 10a.5.5 0 0 0 .5-.5V3.707l2.146 2.147a.5.5 0 0 0 .708-.708l-3-3a.5.5 0 0 0-.708 0l-3 3a.5.5 0 1 0 .708.708L7.5 3.707V9.5a.5.5 0 0 0 .5.5m-7 2.5a.5.5 0 0 1 .5-.5h13a.5.5 0 0 1 0 1h-13a.5.5 0 0 1-.5-.5" />
+          </svg></span>
+      </span>
+
+      <span class="small">返回頁頂</span>
+    </a>
+<!-- back to top end -->
+
+<!-- footer -->
+<footer>
+    <div class="margin">
+      <hr>
+      <div class="container-fluid">
+        <div class="row">
+          <div class="container details">
+            <div style="float: left;">
+              <div class="icons">
+                <a href="whats-new/events/20170331-ehrss-won-hkict-award-2017.html">
+                  <img
+                    src="../img/footer1.avif"
+                    alt="電子健康紀錄互通系統獲2017香港資訊及通訊科技獎" title="電子健康紀錄互通系統獲2017香港資訊及通訊科技獎" style="height: 60px;
+    width: auto;  object-fit: contain;"></a>
+                <a href="http://www.info.gov.hk/gia/general/201712/11/P2017121100684.htm" target="_blank"
+                  rel="noopener noreferrer">
+                  <img
+                    src="../img/footer2.avif"
+                    alt="電子健康紀錄互通系統獲亞太資訊及通訊科技大獎" title="電子健康紀錄互通系統獲亞太資訊及通訊科技大獎" style="height: 60px;
+    width: auto; object-fit: contain;"></a>
+                <a href="http://www.info.gov.hk/gia/general/201802/20/P2018022000285.htm" target="_blank"
+                  rel="noopener noreferrer">
+                  <img
+                    src="../img/footer3.avif"
+                    alt="互通系統獲國際資訊及通訊科技奬項" title="互通系統獲國際資訊及通訊科技奬項"
+                    style="height: 60px;  width: auto; object-fit: contain;"></a>
+              </div>
+            </div>
+            <div style="float: right;">
+              <div class="icons">
+                <a href="http://www.w3.org/WAI/WCAG2AA-Conformance" target="_blank" rel="noopener noreferrer">
+                  <img
+                    src="../img/footer4.avif"
+                    alt="符合萬維網聯盟有關無障礙網頁設計指引中2.1AA級別的要求" title="符合萬維網聯盟有關無障礙網頁設計指引中2.1AA級別的要求"
+                    style="height: 60px;  width: auto; object-fit: contain;"></a>
+                <a href="https://www.ehealth.gov.hk/tc/chatbot/index.html">
+                  <img
+                    src="../img/footer5.avif"
+                    alt="醫健通助理 - 健仔" title="醫健通助理 - 健仔" style="height: 60px;  width: auto; object-fit: contain;"></a>
+                <a href="https://www.brandhk.gov.hk/zh-hk" target="_blank" rel="noopener noreferrer">
+                  <img
+                    src="../img/footer6.avif"
+                    alt="香港品牌 - 亞洲國際都會" title="香港品牌 - 亞洲國際都會" style="height: 60px;  width: auto; object-fit: contain;">
+                </a>
+              </div>
+            </div>
+          </div>
+          <br>
+          <hr class="my-3">
+        </div>
+        <div class="row p-2">
+          <div class="container details footermenu">
+            <div style="float:left">
+              <div class="text">2020 © 醫健通 |
+                <a href="https://www.ehealth.gov.hk/tc/important-notices/index.html">重要告示</a> |
+                <a href="https://www.ehealth.gov.hk/tc/privacy-policy/index.html">私隱政策</a> |
+                <a href="https://www.ehealth.gov.hk/tc/sitemap/index.html">網頁指南</a>
+              </div>
+            </div>
+            <div style="float:right">
+              <div class="text" id="lastmodify_box">修訂日期: 2026年11月5日
+                <script nonce="3saQK8MBAEORJop6">lastmodify();</script>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  <!-- footer end -->
+  </footer><!-- body end --></body>
+
+</html>
